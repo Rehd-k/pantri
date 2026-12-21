@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'cart_item.dart';
@@ -9,6 +9,7 @@ part of 'cart_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $CartItemCopyWith<CartItem> get copyWith => _$CartItemCopyWithImpl<CartItem>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CartItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo));
+  final _this = this as CartItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CartItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.brand, _this.brand) || other.brand == _this.brand)&&(identical(other.packageLabel, _this.packageLabel) || other.packageLabel == _this.packageLabel)&&(identical(other.imageUrl, _this.imageUrl) || other.imageUrl == _this.imageUrl)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.unitPriceKobo, _this.unitPriceKobo) || other.unitPriceKobo == _this.unitPriceKobo)&&(identical(other.lineTotalKobo, _this.lineTotalKobo) || other.lineTotalKobo == _this.lineTotalKobo)&&(identical(other.retailPriceKobo, _this.retailPriceKobo) || other.retailPriceKobo == _this.retailPriceKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packId,productId,name,brand,packageLabel,imageUrl,quantity,unitPriceKobo,lineTotalKobo,retailPriceKobo);
+int get hashCode {
+  final _this = this as CartItem;
+  return Object.hash(runtimeType,_this.id,_this.packId,_this.productId,_this.name,_this.brand,_this.packageLabel,_this.imageUrl,_this.quantity,_this.unitPriceKobo,_this.lineTotalKobo,_this.retailPriceKobo);
+}
 
 @override
 String toString() {
-  return 'CartItem(id: $id, packId: $packId, productId: $productId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo, retailPriceKobo: $retailPriceKobo)';
+  final _this = this as CartItem;
+  return 'CartItem(id: ${_this.id}, packId: ${_this.packId}, productId: ${_this.productId}, name: ${_this.name}, brand: ${_this.brand}, packageLabel: ${_this.packageLabel}, imageUrl: ${_this.imageUrl}, quantity: ${_this.quantity}, unitPriceKobo: ${_this.unitPriceKobo}, lineTotalKobo: ${_this.lineTotalKobo}, retailPriceKobo: ${_this.retailPriceKobo})';
 }
 
 
@@ -66,7 +72,7 @@ class _$CartItemCopyWithImpl<$Res>
 /// Create a copy of CartItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? packId = null,Object? productId = null,Object? name = null,Object? brand = null,Object? packageLabel = null,Object? imageUrl = null,Object? quantity = null,Object? unitPriceKobo = null,Object? lineTotalKobo = null,Object? retailPriceKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(CartItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,packId: null == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CartItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CartItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packId,productId,name,brand,packageLabel,imageUrl,quantity,unitPriceKobo,lineTotalKobo,retailPriceKobo);
+int get hashCode {
+    return Object.hash(runtimeType,id,packId,productId,name,brand,packageLabel,imageUrl,quantity,unitPriceKobo,lineTotalKobo,retailPriceKobo);
+}
 
 @override
 String toString() {
-  return 'CartItem(id: $id, packId: $packId, productId: $productId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo, retailPriceKobo: $retailPriceKobo)';
+    return 'CartItem(id: $id, packId: $packId, productId: $productId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo, retailPriceKobo: $retailPriceKobo)';
 }
 
 

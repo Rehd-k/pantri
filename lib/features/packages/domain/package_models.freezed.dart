@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'package_models.dart';
@@ -9,6 +9,7 @@ part of 'package_models.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $DiscountTierCopyWith<DiscountTier> get copyWith => _$DiscountTierCopyWithImpl<D
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DiscountTier&&(identical(other.id, id) || other.id == id)&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+  final _this = this as DiscountTier;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DiscountTier&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.minSpendKobo, _this.minSpendKobo) || other.minSpendKobo == _this.minSpendKobo)&&(identical(other.discountPercent, _this.discountPercent) || other.discountPercent == _this.discountPercent)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+  final _this = this as DiscountTier;
+  return Object.hash(runtimeType,_this.id,_this.label,_this.minSpendKobo,_this.discountPercent,_this.sortOrder,_this.isActive);
+}
 
 @override
 String toString() {
-  return 'DiscountTier(id: $id, label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+  final _this = this as DiscountTier;
+  return 'DiscountTier(id: ${_this.id}, label: ${_this.label}, minSpendKobo: ${_this.minSpendKobo}, discountPercent: ${_this.discountPercent}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive})';
 }
 
 
@@ -66,7 +72,7 @@ class _$DiscountTierCopyWithImpl<$Res>
 /// Create a copy of DiscountTier
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? label = null,Object? minSpendKobo = null,Object? discountPercent = null,Object? sortOrder = null,Object? isActive = null,}) {
-  return _then(_self.copyWith(
+  return _then(DiscountTier(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
 as String,minSpendKobo: null == minSpendKobo ? _self.minSpendKobo : minSpendKobo // ignore: cast_nullable_to_non_nullable
@@ -237,16 +243,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DiscountTier&&(identical(other.id, id) || other.id == id)&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DiscountTier&&(identical(other.id, id) || other.id == id)&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+    return Object.hash(runtimeType,id,label,minSpendKobo,discountPercent,sortOrder,isActive);
+}
 
 @override
 String toString() {
-  return 'DiscountTier(id: $id, label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+    return 'DiscountTier(id: $id, label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
 }
 
 
@@ -306,16 +314,21 @@ $PackagePricingCopyWith<PackagePricing> get copyWith => _$PackagePricingCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackagePricing&&(identical(other.wholesaleSubtotalKobo, wholesaleSubtotalKobo) || other.wholesaleSubtotalKobo == wholesaleSubtotalKobo)&&(identical(other.retailSubtotalKobo, retailSubtotalKobo) || other.retailSubtotalKobo == retailSubtotalKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.savingsKobo, savingsKobo) || other.savingsKobo == savingsKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.appliedTier, appliedTier) || other.appliedTier == appliedTier)&&(identical(other.nextTier, nextTier) || other.nextTier == nextTier)&&(identical(other.nextTierProgress, nextTierProgress) || other.nextTierProgress == nextTierProgress)&&(identical(other.nextTierRemainingKobo, nextTierRemainingKobo) || other.nextTierRemainingKobo == nextTierRemainingKobo));
+  final _this = this as PackagePricing;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackagePricing&&(identical(other.wholesaleSubtotalKobo, _this.wholesaleSubtotalKobo) || other.wholesaleSubtotalKobo == _this.wholesaleSubtotalKobo)&&(identical(other.retailSubtotalKobo, _this.retailSubtotalKobo) || other.retailSubtotalKobo == _this.retailSubtotalKobo)&&(identical(other.discountPercent, _this.discountPercent) || other.discountPercent == _this.discountPercent)&&(identical(other.savingsKobo, _this.savingsKobo) || other.savingsKobo == _this.savingsKobo)&&(identical(other.totalKobo, _this.totalKobo) || other.totalKobo == _this.totalKobo)&&(identical(other.appliedTier, _this.appliedTier) || other.appliedTier == _this.appliedTier)&&(identical(other.nextTier, _this.nextTier) || other.nextTier == _this.nextTier)&&(identical(other.nextTierProgress, _this.nextTierProgress) || other.nextTierProgress == _this.nextTierProgress)&&(identical(other.nextTierRemainingKobo, _this.nextTierRemainingKobo) || other.nextTierRemainingKobo == _this.nextTierRemainingKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,wholesaleSubtotalKobo,retailSubtotalKobo,discountPercent,savingsKobo,totalKobo,appliedTier,nextTier,nextTierProgress,nextTierRemainingKobo);
+int get hashCode {
+  final _this = this as PackagePricing;
+  return Object.hash(runtimeType,_this.wholesaleSubtotalKobo,_this.retailSubtotalKobo,_this.discountPercent,_this.savingsKobo,_this.totalKobo,_this.appliedTier,_this.nextTier,_this.nextTierProgress,_this.nextTierRemainingKobo);
+}
 
 @override
 String toString() {
-  return 'PackagePricing(wholesaleSubtotalKobo: $wholesaleSubtotalKobo, retailSubtotalKobo: $retailSubtotalKobo, discountPercent: $discountPercent, savingsKobo: $savingsKobo, totalKobo: $totalKobo, appliedTier: $appliedTier, nextTier: $nextTier, nextTierProgress: $nextTierProgress, nextTierRemainingKobo: $nextTierRemainingKobo)';
+  final _this = this as PackagePricing;
+  return 'PackagePricing(wholesaleSubtotalKobo: ${_this.wholesaleSubtotalKobo}, retailSubtotalKobo: ${_this.retailSubtotalKobo}, discountPercent: ${_this.discountPercent}, savingsKobo: ${_this.savingsKobo}, totalKobo: ${_this.totalKobo}, appliedTier: ${_this.appliedTier}, nextTier: ${_this.nextTier}, nextTierProgress: ${_this.nextTierProgress}, nextTierRemainingKobo: ${_this.nextTierRemainingKobo})';
 }
 
 
@@ -344,7 +357,7 @@ class _$PackagePricingCopyWithImpl<$Res>
 /// Create a copy of PackagePricing
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? wholesaleSubtotalKobo = null,Object? retailSubtotalKobo = null,Object? discountPercent = null,Object? savingsKobo = null,Object? totalKobo = null,Object? appliedTier = freezed,Object? nextTier = freezed,Object? nextTierProgress = null,Object? nextTierRemainingKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(PackagePricing(
 wholesaleSubtotalKobo: null == wholesaleSubtotalKobo ? _self.wholesaleSubtotalKobo : wholesaleSubtotalKobo // ignore: cast_nullable_to_non_nullable
 as int,retailSubtotalKobo: null == retailSubtotalKobo ? _self.retailSubtotalKobo : retailSubtotalKobo // ignore: cast_nullable_to_non_nullable
 as int,discountPercent: null == discountPercent ? _self.discountPercent : discountPercent // ignore: cast_nullable_to_non_nullable
@@ -545,16 +558,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackagePricing&&(identical(other.wholesaleSubtotalKobo, wholesaleSubtotalKobo) || other.wholesaleSubtotalKobo == wholesaleSubtotalKobo)&&(identical(other.retailSubtotalKobo, retailSubtotalKobo) || other.retailSubtotalKobo == retailSubtotalKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.savingsKobo, savingsKobo) || other.savingsKobo == savingsKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.appliedTier, appliedTier) || other.appliedTier == appliedTier)&&(identical(other.nextTier, nextTier) || other.nextTier == nextTier)&&(identical(other.nextTierProgress, nextTierProgress) || other.nextTierProgress == nextTierProgress)&&(identical(other.nextTierRemainingKobo, nextTierRemainingKobo) || other.nextTierRemainingKobo == nextTierRemainingKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackagePricing&&(identical(other.wholesaleSubtotalKobo, wholesaleSubtotalKobo) || other.wholesaleSubtotalKobo == wholesaleSubtotalKobo)&&(identical(other.retailSubtotalKobo, retailSubtotalKobo) || other.retailSubtotalKobo == retailSubtotalKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.savingsKobo, savingsKobo) || other.savingsKobo == savingsKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.appliedTier, appliedTier) || other.appliedTier == appliedTier)&&(identical(other.nextTier, nextTier) || other.nextTier == nextTier)&&(identical(other.nextTierProgress, nextTierProgress) || other.nextTierProgress == nextTierProgress)&&(identical(other.nextTierRemainingKobo, nextTierRemainingKobo) || other.nextTierRemainingKobo == nextTierRemainingKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,wholesaleSubtotalKobo,retailSubtotalKobo,discountPercent,savingsKobo,totalKobo,appliedTier,nextTier,nextTierProgress,nextTierRemainingKobo);
+int get hashCode {
+    return Object.hash(runtimeType,wholesaleSubtotalKobo,retailSubtotalKobo,discountPercent,savingsKobo,totalKobo,appliedTier,nextTier,nextTierProgress,nextTierRemainingKobo);
+}
 
 @override
 String toString() {
-  return 'PackagePricing(wholesaleSubtotalKobo: $wholesaleSubtotalKobo, retailSubtotalKobo: $retailSubtotalKobo, discountPercent: $discountPercent, savingsKobo: $savingsKobo, totalKobo: $totalKobo, appliedTier: $appliedTier, nextTier: $nextTier, nextTierProgress: $nextTierProgress, nextTierRemainingKobo: $nextTierRemainingKobo)';
+    return 'PackagePricing(wholesaleSubtotalKobo: $wholesaleSubtotalKobo, retailSubtotalKobo: $retailSubtotalKobo, discountPercent: $discountPercent, savingsKobo: $savingsKobo, totalKobo: $totalKobo, appliedTier: $appliedTier, nextTier: $nextTier, nextTierProgress: $nextTierProgress, nextTierRemainingKobo: $nextTierRemainingKobo)';
 }
 
 
@@ -641,16 +656,21 @@ $PackageCreatorCopyWith<PackageCreator> get copyWith => _$PackageCreatorCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageCreator&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
+  final _this = this as PackageCreator;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageCreator&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,firstName,lastName);
+int get hashCode {
+  final _this = this as PackageCreator;
+  return Object.hash(runtimeType,_this.id,_this.firstName,_this.lastName);
+}
 
 @override
 String toString() {
-  return 'PackageCreator(id: $id, firstName: $firstName, lastName: $lastName)';
+  final _this = this as PackageCreator;
+  return 'PackageCreator(id: ${_this.id}, firstName: ${_this.firstName}, lastName: ${_this.lastName})';
 }
 
 
@@ -679,7 +699,7 @@ class _$PackageCreatorCopyWithImpl<$Res>
 /// Create a copy of PackageCreator
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? firstName = null,Object? lastName = null,}) {
-  return _then(_self.copyWith(
+  return _then(PackageCreator(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
 as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
@@ -844,16 +864,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageCreator&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageCreator&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,firstName,lastName);
+int get hashCode {
+    return Object.hash(runtimeType,id,firstName,lastName);
+}
 
 @override
 String toString() {
-  return 'PackageCreator(id: $id, firstName: $firstName, lastName: $lastName)';
+    return 'PackageCreator(id: $id, firstName: $firstName, lastName: $lastName)';
 }
 
 
@@ -910,16 +932,21 @@ $PackageItemCopyWith<PackageItem> get copyWith => _$PackageItemCopyWithImpl<Pack
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.lineWholesaleKobo, lineWholesaleKobo) || other.lineWholesaleKobo == lineWholesaleKobo)&&(identical(other.lineRetailKobo, lineRetailKobo) || other.lineRetailKobo == lineRetailKobo));
+  final _this = this as PackageItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.brand, _this.brand) || other.brand == _this.brand)&&(identical(other.packageLabel, _this.packageLabel) || other.packageLabel == _this.packageLabel)&&(identical(other.imageUrl, _this.imageUrl) || other.imageUrl == _this.imageUrl)&&(identical(other.priceKobo, _this.priceKobo) || other.priceKobo == _this.priceKobo)&&(identical(other.retailPriceKobo, _this.retailPriceKobo) || other.retailPriceKobo == _this.retailPriceKobo)&&(identical(other.lineWholesaleKobo, _this.lineWholesaleKobo) || other.lineWholesaleKobo == _this.lineWholesaleKobo)&&(identical(other.lineRetailKobo, _this.lineRetailKobo) || other.lineRetailKobo == _this.lineRetailKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packId,productId,quantity,sortOrder,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,lineWholesaleKobo,lineRetailKobo);
+int get hashCode {
+  final _this = this as PackageItem;
+  return Object.hash(runtimeType,_this.id,_this.packId,_this.productId,_this.quantity,_this.sortOrder,_this.name,_this.brand,_this.packageLabel,_this.imageUrl,_this.priceKobo,_this.retailPriceKobo,_this.lineWholesaleKobo,_this.lineRetailKobo);
+}
 
 @override
 String toString() {
-  return 'PackageItem(id: $id, packId: $packId, productId: $productId, quantity: $quantity, sortOrder: $sortOrder, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, lineWholesaleKobo: $lineWholesaleKobo, lineRetailKobo: $lineRetailKobo)';
+  final _this = this as PackageItem;
+  return 'PackageItem(id: ${_this.id}, packId: ${_this.packId}, productId: ${_this.productId}, quantity: ${_this.quantity}, sortOrder: ${_this.sortOrder}, name: ${_this.name}, brand: ${_this.brand}, packageLabel: ${_this.packageLabel}, imageUrl: ${_this.imageUrl}, priceKobo: ${_this.priceKobo}, retailPriceKobo: ${_this.retailPriceKobo}, lineWholesaleKobo: ${_this.lineWholesaleKobo}, lineRetailKobo: ${_this.lineRetailKobo})';
 }
 
 
@@ -948,7 +975,7 @@ class _$PackageItemCopyWithImpl<$Res>
 /// Create a copy of PackageItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? packId = null,Object? productId = null,Object? quantity = null,Object? sortOrder = null,Object? name = null,Object? brand = null,Object? packageLabel = null,Object? imageUrl = null,Object? priceKobo = null,Object? retailPriceKobo = null,Object? lineWholesaleKobo = null,Object? lineRetailKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(PackageItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,packId: null == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
@@ -1133,16 +1160,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.lineWholesaleKobo, lineWholesaleKobo) || other.lineWholesaleKobo == lineWholesaleKobo)&&(identical(other.lineRetailKobo, lineRetailKobo) || other.lineRetailKobo == lineRetailKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageItem&&(identical(other.id, id) || other.id == id)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.lineWholesaleKobo, lineWholesaleKobo) || other.lineWholesaleKobo == lineWholesaleKobo)&&(identical(other.lineRetailKobo, lineRetailKobo) || other.lineRetailKobo == lineRetailKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packId,productId,quantity,sortOrder,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,lineWholesaleKobo,lineRetailKobo);
+int get hashCode {
+    return Object.hash(runtimeType,id,packId,productId,quantity,sortOrder,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,lineWholesaleKobo,lineRetailKobo);
+}
 
 @override
 String toString() {
-  return 'PackageItem(id: $id, packId: $packId, productId: $productId, quantity: $quantity, sortOrder: $sortOrder, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, lineWholesaleKobo: $lineWholesaleKobo, lineRetailKobo: $lineRetailKobo)';
+    return 'PackageItem(id: $id, packId: $packId, productId: $productId, quantity: $quantity, sortOrder: $sortOrder, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, lineWholesaleKobo: $lineWholesaleKobo, lineRetailKobo: $lineRetailKobo)';
 }
 
 
@@ -1209,16 +1238,21 @@ $PackageListItemCopyWith<PackageListItem> get copyWith => _$PackageListItemCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy));
+  final _this = this as PackageListItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageListItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.coverImageUrl, _this.coverImageUrl) || other.coverImageUrl == _this.coverImageUrl)&&(identical(other.isPopular, _this.isPopular) || other.isPopular == _this.isPopular)&&(identical(other.visibility, _this.visibility) || other.visibility == _this.visibility)&&(identical(other.shareSlug, _this.shareSlug) || other.shareSlug == _this.shareSlug)&&(identical(other.shareUrl, _this.shareUrl) || other.shareUrl == _this.shareUrl)&&(identical(other.itemSummary, _this.itemSummary) || other.itemSummary == _this.itemSummary)&&(identical(other.itemCount, _this.itemCount) || other.itemCount == _this.itemCount)&&(identical(other.pricing, _this.pricing) || other.pricing == _this.pricing)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,kind,name,description,coverImageUrl,isPopular,visibility,shareSlug,shareUrl,itemSummary,itemCount,pricing,createdBy);
+int get hashCode {
+  final _this = this as PackageListItem;
+  return Object.hash(runtimeType,_this.id,_this.kind,_this.name,_this.description,_this.coverImageUrl,_this.isPopular,_this.visibility,_this.shareSlug,_this.shareUrl,_this.itemSummary,_this.itemCount,_this.pricing,_this.createdBy);
+}
 
 @override
 String toString() {
-  return 'PackageListItem(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, itemSummary: $itemSummary, itemCount: $itemCount, pricing: $pricing, createdBy: $createdBy)';
+  final _this = this as PackageListItem;
+  return 'PackageListItem(id: ${_this.id}, kind: ${_this.kind}, name: ${_this.name}, description: ${_this.description}, coverImageUrl: ${_this.coverImageUrl}, isPopular: ${_this.isPopular}, visibility: ${_this.visibility}, shareSlug: ${_this.shareSlug}, shareUrl: ${_this.shareUrl}, itemSummary: ${_this.itemSummary}, itemCount: ${_this.itemCount}, pricing: ${_this.pricing}, createdBy: ${_this.createdBy})';
 }
 
 
@@ -1247,7 +1281,7 @@ class _$PackageListItemCopyWithImpl<$Res>
 /// Create a copy of PackageListItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? kind = null,Object? name = null,Object? description = null,Object? coverImageUrl = null,Object? isPopular = null,Object? visibility = null,Object? shareSlug = null,Object? shareUrl = null,Object? itemSummary = null,Object? itemCount = null,Object? pricing = null,Object? createdBy = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackageListItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -1453,16 +1487,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,kind,name,description,coverImageUrl,isPopular,visibility,shareSlug,shareUrl,itemSummary,itemCount,pricing,createdBy);
+int get hashCode {
+    return Object.hash(runtimeType,id,kind,name,description,coverImageUrl,isPopular,visibility,shareSlug,shareUrl,itemSummary,itemCount,pricing,createdBy);
+}
 
 @override
 String toString() {
-  return 'PackageListItem(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, itemSummary: $itemSummary, itemCount: $itemCount, pricing: $pricing, createdBy: $createdBy)';
+    return 'PackageListItem(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, itemSummary: $itemSummary, itemCount: $itemCount, pricing: $pricing, createdBy: $createdBy)';
 }
 
 
@@ -1550,16 +1586,21 @@ $PantryPackageCopyWith<PantryPackage> get copyWith => _$PantryPackageCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PantryPackage&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.shareBannerUrl, shareBannerUrl) || other.shareBannerUrl == shareBannerUrl)&&(identical(other.createdByUserId, createdByUserId) || other.createdByUserId == createdByUserId)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as PantryPackage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PantryPackage&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.coverImageUrl, _this.coverImageUrl) || other.coverImageUrl == _this.coverImageUrl)&&(identical(other.isPopular, _this.isPopular) || other.isPopular == _this.isPopular)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&(identical(other.visibility, _this.visibility) || other.visibility == _this.visibility)&&(identical(other.shareSlug, _this.shareSlug) || other.shareSlug == _this.shareSlug)&&(identical(other.shareUrl, _this.shareUrl) || other.shareUrl == _this.shareUrl)&&(identical(other.shareBannerUrl, _this.shareBannerUrl) || other.shareBannerUrl == _this.shareBannerUrl)&&(identical(other.createdByUserId, _this.createdByUserId) || other.createdByUserId == _this.createdByUserId)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.itemSummary, _this.itemSummary) || other.itemSummary == _this.itemSummary)&&(identical(other.itemCount, _this.itemCount) || other.itemCount == _this.itemCount)&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.pricing, _this.pricing) || other.pricing == _this.pricing)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,kind,name,description,coverImageUrl,isPopular,sortOrder,isActive,visibility,shareSlug,shareUrl,shareBannerUrl,createdByUserId,createdBy,itemSummary,itemCount,const DeepCollectionEquality().hash(items),pricing,createdAt,updatedAt]);
+int get hashCode {
+  final _this = this as PantryPackage;
+  return Object.hashAll([runtimeType,_this.id,_this.kind,_this.name,_this.description,_this.coverImageUrl,_this.isPopular,_this.sortOrder,_this.isActive,_this.visibility,_this.shareSlug,_this.shareUrl,_this.shareBannerUrl,_this.createdByUserId,_this.createdBy,_this.itemSummary,_this.itemCount,const DeepCollectionEquality().hash(_this.items),_this.pricing,_this.createdAt,_this.updatedAt]);
+}
 
 @override
 String toString() {
-  return 'PantryPackage(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, shareBannerUrl: $shareBannerUrl, createdByUserId: $createdByUserId, createdBy: $createdBy, itemSummary: $itemSummary, itemCount: $itemCount, items: $items, pricing: $pricing, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as PantryPackage;
+  return 'PantryPackage(id: ${_this.id}, kind: ${_this.kind}, name: ${_this.name}, description: ${_this.description}, coverImageUrl: ${_this.coverImageUrl}, isPopular: ${_this.isPopular}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive}, visibility: ${_this.visibility}, shareSlug: ${_this.shareSlug}, shareUrl: ${_this.shareUrl}, shareBannerUrl: ${_this.shareBannerUrl}, createdByUserId: ${_this.createdByUserId}, createdBy: ${_this.createdBy}, itemSummary: ${_this.itemSummary}, itemCount: ${_this.itemCount}, items: ${_this.items}, pricing: ${_this.pricing}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -1588,7 +1629,7 @@ class _$PantryPackageCopyWithImpl<$Res>
 /// Create a copy of PantryPackage
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? kind = null,Object? name = null,Object? description = null,Object? coverImageUrl = null,Object? isPopular = null,Object? sortOrder = null,Object? isActive = null,Object? visibility = null,Object? shareSlug = null,Object? shareUrl = null,Object? shareBannerUrl = null,Object? createdByUserId = freezed,Object? createdBy = freezed,Object? itemSummary = null,Object? itemCount = null,Object? items = null,Object? pricing = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(PantryPackage(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -1771,7 +1812,7 @@ return $default(_that.id,_that.kind,_that.name,_that.description,_that.coverImag
 @JsonSerializable()
 
 class _PantryPackage implements PantryPackage {
-  const _PantryPackage({required this.id, required this.kind, required this.name, required this.description, required this.coverImageUrl, required this.isPopular, required this.sortOrder, required this.isActive, required this.visibility, required this.shareSlug, required this.shareUrl, required this.shareBannerUrl, this.createdByUserId, this.createdBy, required this.itemSummary, required this.itemCount, required final  List<PackageItem> items, required this.pricing, required this.createdAt, required this.updatedAt}): _items = items;
+  const _PantryPackage({required this.id, required this.kind, required this.name, required this.description, required this.coverImageUrl, required this.isPopular, required this.sortOrder, required this.isActive, required this.visibility, required this.shareSlug, required this.shareUrl, required this.shareBannerUrl, this.createdByUserId, this.createdBy, required this.itemSummary, required this.itemCount, required  List<PackageItem> items, required this.pricing, required this.createdAt, required this.updatedAt}): _items = items;
   factory _PantryPackage.fromJson(Map<String, dynamic> json) => _$PantryPackageFromJson(json);
 
 @override final  String id;
@@ -1814,16 +1855,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PantryPackage&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.shareBannerUrl, shareBannerUrl) || other.shareBannerUrl == shareBannerUrl)&&(identical(other.createdByUserId, createdByUserId) || other.createdByUserId == createdByUserId)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PantryPackage&&(identical(other.id, id) || other.id == id)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&(identical(other.shareSlug, shareSlug) || other.shareSlug == shareSlug)&&(identical(other.shareUrl, shareUrl) || other.shareUrl == shareUrl)&&(identical(other.shareBannerUrl, shareBannerUrl) || other.shareBannerUrl == shareBannerUrl)&&(identical(other.createdByUserId, createdByUserId) || other.createdByUserId == createdByUserId)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.itemSummary, itemSummary) || other.itemSummary == itemSummary)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.pricing, pricing) || other.pricing == pricing)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,kind,name,description,coverImageUrl,isPopular,sortOrder,isActive,visibility,shareSlug,shareUrl,shareBannerUrl,createdByUserId,createdBy,itemSummary,itemCount,const DeepCollectionEquality().hash(_items),pricing,createdAt,updatedAt]);
+int get hashCode {
+    return Object.hashAll([runtimeType,id,kind,name,description,coverImageUrl,isPopular,sortOrder,isActive,visibility,shareSlug,shareUrl,shareBannerUrl,createdByUserId,createdBy,itemSummary,itemCount,const DeepCollectionEquality().hash(_items),pricing,createdAt,updatedAt]);
+}
 
 @override
 String toString() {
-  return 'PantryPackage(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, shareBannerUrl: $shareBannerUrl, createdByUserId: $createdByUserId, createdBy: $createdBy, itemSummary: $itemSummary, itemCount: $itemCount, items: $items, pricing: $pricing, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'PantryPackage(id: $id, kind: $kind, name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, visibility: $visibility, shareSlug: $shareSlug, shareUrl: $shareUrl, shareBannerUrl: $shareBannerUrl, createdByUserId: $createdByUserId, createdBy: $createdBy, itemSummary: $itemSummary, itemCount: $itemCount, items: $items, pricing: $pricing, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -1918,16 +1961,21 @@ $PackageSubscriptionCopyWith<PackageSubscription> get copyWith => _$PackageSubsc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageSubscription&&(identical(other.id, id) || other.id == id)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.packageName, packageName) || other.packageName == packageName)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.snapshot, snapshot)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as PackageSubscription;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageSubscription&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.packageId, _this.packageId) || other.packageId == _this.packageId)&&(identical(other.packageName, _this.packageName) || other.packageName == _this.packageName)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.snapshot, _this.snapshot)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packageId,packageName,status,const DeepCollectionEquality().hash(snapshot),createdAt);
+int get hashCode {
+  final _this = this as PackageSubscription;
+  return Object.hash(runtimeType,_this.id,_this.packageId,_this.packageName,_this.status,const DeepCollectionEquality().hash(_this.snapshot),_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'PackageSubscription(id: $id, packageId: $packageId, packageName: $packageName, status: $status, snapshot: $snapshot, createdAt: $createdAt)';
+  final _this = this as PackageSubscription;
+  return 'PackageSubscription(id: ${_this.id}, packageId: ${_this.packageId}, packageName: ${_this.packageName}, status: ${_this.status}, snapshot: ${_this.snapshot}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -1956,7 +2004,7 @@ class _$PackageSubscriptionCopyWithImpl<$Res>
 /// Create a copy of PackageSubscription
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? packageId = null,Object? packageName = null,Object? status = null,Object? snapshot = null,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(PackageSubscription(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,packageId: null == packageId ? _self.packageId : packageId // ignore: cast_nullable_to_non_nullable
 as String,packageName: null == packageName ? _self.packageName : packageName // ignore: cast_nullable_to_non_nullable
@@ -2104,7 +2152,7 @@ return $default(_that.id,_that.packageId,_that.packageName,_that.status,_that.sn
 @JsonSerializable()
 
 class _PackageSubscription implements PackageSubscription {
-  const _PackageSubscription({required this.id, required this.packageId, required this.packageName, required this.status, required final  Map<String, dynamic> snapshot, required this.createdAt}): _snapshot = snapshot;
+  const _PackageSubscription({required this.id, required this.packageId, required this.packageName, required this.status, required  Map<String, dynamic> snapshot, required this.createdAt}): _snapshot = snapshot;
   factory _PackageSubscription.fromJson(Map<String, dynamic> json) => _$PackageSubscriptionFromJson(json);
 
 @override final  String id;
@@ -2133,16 +2181,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageSubscription&&(identical(other.id, id) || other.id == id)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.packageName, packageName) || other.packageName == packageName)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other._snapshot, _snapshot)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageSubscription&&(identical(other.id, id) || other.id == id)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.packageName, packageName) || other.packageName == packageName)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.snapshot, _snapshot)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,packageId,packageName,status,const DeepCollectionEquality().hash(_snapshot),createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,packageId,packageName,status,const DeepCollectionEquality().hash(_snapshot),createdAt);
+}
 
 @override
 String toString() {
-  return 'PackageSubscription(id: $id, packageId: $packageId, packageName: $packageName, status: $status, snapshot: $snapshot, createdAt: $createdAt)';
+    return 'PackageSubscription(id: $id, packageId: $packageId, packageName: $packageName, status: $status, snapshot: $snapshot, createdAt: $createdAt)';
 }
 
 
@@ -2202,16 +2252,21 @@ $MinePackagesResponseCopyWith<MinePackagesResponse> get copyWith => _$MinePackag
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MinePackagesResponse&&const DeepCollectionEquality().equals(other.packages, packages)&&const DeepCollectionEquality().equals(other.subscriptions, subscriptions));
+  final _this = this as MinePackagesResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MinePackagesResponse&&const DeepCollectionEquality().equals(other.packages, _this.packages)&&const DeepCollectionEquality().equals(other.subscriptions, _this.subscriptions));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(packages),const DeepCollectionEquality().hash(subscriptions));
+int get hashCode {
+  final _this = this as MinePackagesResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.packages),const DeepCollectionEquality().hash(_this.subscriptions));
+}
 
 @override
 String toString() {
-  return 'MinePackagesResponse(packages: $packages, subscriptions: $subscriptions)';
+  final _this = this as MinePackagesResponse;
+  return 'MinePackagesResponse(packages: ${_this.packages}, subscriptions: ${_this.subscriptions})';
 }
 
 
@@ -2240,7 +2295,7 @@ class _$MinePackagesResponseCopyWithImpl<$Res>
 /// Create a copy of MinePackagesResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? packages = null,Object? subscriptions = null,}) {
-  return _then(_self.copyWith(
+  return _then(MinePackagesResponse(
 packages: null == packages ? _self.packages : packages // ignore: cast_nullable_to_non_nullable
 as List<PackageListItem>,subscriptions: null == subscriptions ? _self.subscriptions : subscriptions // ignore: cast_nullable_to_non_nullable
 as List<PackageSubscription>,
@@ -2384,7 +2439,7 @@ return $default(_that.packages,_that.subscriptions);case _:
 @JsonSerializable()
 
 class _MinePackagesResponse implements MinePackagesResponse {
-  const _MinePackagesResponse({required final  List<PackageListItem> packages, required final  List<PackageSubscription> subscriptions}): _packages = packages,_subscriptions = subscriptions;
+  const _MinePackagesResponse({required  List<PackageListItem> packages, required  List<PackageSubscription> subscriptions}): _packages = packages,_subscriptions = subscriptions;
   factory _MinePackagesResponse.fromJson(Map<String, dynamic> json) => _$MinePackagesResponseFromJson(json);
 
  final  List<PackageListItem> _packages;
@@ -2415,16 +2470,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MinePackagesResponse&&const DeepCollectionEquality().equals(other._packages, _packages)&&const DeepCollectionEquality().equals(other._subscriptions, _subscriptions));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MinePackagesResponse&&const DeepCollectionEquality().equals(other.packages, _packages)&&const DeepCollectionEquality().equals(other.subscriptions, _subscriptions));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_packages),const DeepCollectionEquality().hash(_subscriptions));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_packages),const DeepCollectionEquality().hash(_subscriptions));
+}
 
 @override
 String toString() {
-  return 'MinePackagesResponse(packages: $packages, subscriptions: $subscriptions)';
+    return 'MinePackagesResponse(packages: $packages, subscriptions: $subscriptions)';
 }
 
 
@@ -2480,16 +2537,21 @@ $PackageItemInputCopyWith<PackageItemInput> get copyWith => _$PackageItemInputCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageItemInput&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as PackageItemInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PackageItemInput&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,packId,quantity,sortOrder);
+int get hashCode {
+  final _this = this as PackageItemInput;
+  return Object.hash(runtimeType,_this.packId,_this.quantity,_this.sortOrder);
+}
 
 @override
 String toString() {
-  return 'PackageItemInput(packId: $packId, quantity: $quantity, sortOrder: $sortOrder)';
+  final _this = this as PackageItemInput;
+  return 'PackageItemInput(packId: ${_this.packId}, quantity: ${_this.quantity}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -2518,7 +2580,7 @@ class _$PackageItemInputCopyWithImpl<$Res>
 /// Create a copy of PackageItemInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? packId = null,Object? quantity = null,Object? sortOrder = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PackageItemInput(
 packId: null == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
 as String,quantity: null == quantity ? _self.quantity : quantity // ignore: cast_nullable_to_non_nullable
 as int,sortOrder: freezed == sortOrder ? _self.sortOrder : sortOrder // ignore: cast_nullable_to_non_nullable
@@ -2683,16 +2745,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageItemInput&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PackageItemInput&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,packId,quantity,sortOrder);
+int get hashCode {
+    return Object.hash(runtimeType,packId,quantity,sortOrder);
+}
 
 @override
 String toString() {
-  return 'PackageItemInput(packId: $packId, quantity: $quantity, sortOrder: $sortOrder)';
+    return 'PackageItemInput(packId: $packId, quantity: $quantity, sortOrder: $sortOrder)';
 }
 
 
@@ -2749,16 +2813,21 @@ $CreateCommunityPackageRequestCopyWith<CreateCommunityPackageRequest> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateCommunityPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other.items, items));
+  final _this = this as CreateCommunityPackageRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateCommunityPackageRequest&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.coverImageUrl, _this.coverImageUrl) || other.coverImageUrl == _this.coverImageUrl)&&(identical(other.visibility, _this.visibility) || other.visibility == _this.visibility)&&const DeepCollectionEquality().equals(other.items, _this.items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,visibility,const DeepCollectionEquality().hash(items));
+int get hashCode {
+  final _this = this as CreateCommunityPackageRequest;
+  return Object.hash(runtimeType,_this.name,_this.description,_this.coverImageUrl,_this.visibility,const DeepCollectionEquality().hash(_this.items));
+}
 
 @override
 String toString() {
-  return 'CreateCommunityPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, visibility: $visibility, items: $items)';
+  final _this = this as CreateCommunityPackageRequest;
+  return 'CreateCommunityPackageRequest(name: ${_this.name}, description: ${_this.description}, coverImageUrl: ${_this.coverImageUrl}, visibility: ${_this.visibility}, items: ${_this.items})';
 }
 
 
@@ -2787,7 +2856,7 @@ class _$CreateCommunityPackageRequestCopyWithImpl<$Res>
 /// Create a copy of CreateCommunityPackageRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? description = null,Object? coverImageUrl = null,Object? visibility = null,Object? items = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreateCommunityPackageRequest(
 name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String,coverImageUrl: null == coverImageUrl ? _self.coverImageUrl : coverImageUrl // ignore: cast_nullable_to_non_nullable
@@ -2934,7 +3003,7 @@ return $default(_that.name,_that.description,_that.coverImageUrl,_that.visibilit
 @JsonSerializable()
 
 class _CreateCommunityPackageRequest implements CreateCommunityPackageRequest {
-  const _CreateCommunityPackageRequest({required this.name, this.description = '', required this.coverImageUrl, required this.visibility, required final  List<PackageItemInput> items}): _items = items;
+  const _CreateCommunityPackageRequest({required this.name, this.description = '', required this.coverImageUrl, required this.visibility, required  List<PackageItemInput> items}): _items = items;
   factory _CreateCommunityPackageRequest.fromJson(Map<String, dynamic> json) => _$CreateCommunityPackageRequestFromJson(json);
 
 @override final  String name;
@@ -2962,16 +3031,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateCommunityPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other._items, _items));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateCommunityPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other.items, _items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,visibility,const DeepCollectionEquality().hash(_items));
+int get hashCode {
+    return Object.hash(runtimeType,name,description,coverImageUrl,visibility,const DeepCollectionEquality().hash(_items));
+}
 
 @override
 String toString() {
-  return 'CreateCommunityPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, visibility: $visibility, items: $items)';
+    return 'CreateCommunityPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, visibility: $visibility, items: $items)';
 }
 
 
@@ -3030,16 +3101,21 @@ $CreateAdminPackageRequestCopyWith<CreateAdminPackageRequest> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other.items, items));
+  final _this = this as CreateAdminPackageRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateAdminPackageRequest&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.coverImageUrl, _this.coverImageUrl) || other.coverImageUrl == _this.coverImageUrl)&&(identical(other.isPopular, _this.isPopular) || other.isPopular == _this.isPopular)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&const DeepCollectionEquality().equals(other.items, _this.items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(items));
+int get hashCode {
+  final _this = this as CreateAdminPackageRequest;
+  return Object.hash(runtimeType,_this.name,_this.description,_this.coverImageUrl,_this.isPopular,_this.sortOrder,_this.isActive,const DeepCollectionEquality().hash(_this.items));
+}
 
 @override
 String toString() {
-  return 'CreateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
+  final _this = this as CreateAdminPackageRequest;
+  return 'CreateAdminPackageRequest(name: ${_this.name}, description: ${_this.description}, coverImageUrl: ${_this.coverImageUrl}, isPopular: ${_this.isPopular}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive}, items: ${_this.items})';
 }
 
 
@@ -3068,7 +3144,7 @@ class _$CreateAdminPackageRequestCopyWithImpl<$Res>
 /// Create a copy of CreateAdminPackageRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? description = null,Object? coverImageUrl = null,Object? isPopular = null,Object? sortOrder = null,Object? isActive = null,Object? items = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreateAdminPackageRequest(
 name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String,coverImageUrl: null == coverImageUrl ? _self.coverImageUrl : coverImageUrl // ignore: cast_nullable_to_non_nullable
@@ -3217,7 +3293,7 @@ return $default(_that.name,_that.description,_that.coverImageUrl,_that.isPopular
 @JsonSerializable()
 
 class _CreateAdminPackageRequest implements CreateAdminPackageRequest {
-  const _CreateAdminPackageRequest({required this.name, this.description = '', required this.coverImageUrl, this.isPopular = false, this.sortOrder = 0, this.isActive = true, required final  List<PackageItemInput> items}): _items = items;
+  const _CreateAdminPackageRequest({required this.name, this.description = '', required this.coverImageUrl, this.isPopular = false, this.sortOrder = 0, this.isActive = true, required  List<PackageItemInput> items}): _items = items;
   factory _CreateAdminPackageRequest.fromJson(Map<String, dynamic> json) => _$CreateAdminPackageRequestFromJson(json);
 
 @override final  String name;
@@ -3247,16 +3323,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other._items, _items));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other.items, _items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(_items));
+int get hashCode {
+    return Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(_items));
+}
 
 @override
 String toString() {
-  return 'CreateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
+    return 'CreateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
 }
 
 
@@ -3317,16 +3395,21 @@ $UpdateAdminPackageRequestCopyWith<UpdateAdminPackageRequest> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other.items, items));
+  final _this = this as UpdateAdminPackageRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateAdminPackageRequest&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.coverImageUrl, _this.coverImageUrl) || other.coverImageUrl == _this.coverImageUrl)&&(identical(other.isPopular, _this.isPopular) || other.isPopular == _this.isPopular)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&const DeepCollectionEquality().equals(other.items, _this.items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(items));
+int get hashCode {
+  final _this = this as UpdateAdminPackageRequest;
+  return Object.hash(runtimeType,_this.name,_this.description,_this.coverImageUrl,_this.isPopular,_this.sortOrder,_this.isActive,const DeepCollectionEquality().hash(_this.items));
+}
 
 @override
 String toString() {
-  return 'UpdateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
+  final _this = this as UpdateAdminPackageRequest;
+  return 'UpdateAdminPackageRequest(name: ${_this.name}, description: ${_this.description}, coverImageUrl: ${_this.coverImageUrl}, isPopular: ${_this.isPopular}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive}, items: ${_this.items})';
 }
 
 
@@ -3355,7 +3438,7 @@ class _$UpdateAdminPackageRequestCopyWithImpl<$Res>
 /// Create a copy of UpdateAdminPackageRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = freezed,Object? description = freezed,Object? coverImageUrl = freezed,Object? isPopular = freezed,Object? sortOrder = freezed,Object? isActive = freezed,Object? items = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UpdateAdminPackageRequest(
 name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,coverImageUrl: freezed == coverImageUrl ? _self.coverImageUrl : coverImageUrl // ignore: cast_nullable_to_non_nullable
@@ -3504,7 +3587,7 @@ return $default(_that.name,_that.description,_that.coverImageUrl,_that.isPopular
 @JsonSerializable()
 
 class _UpdateAdminPackageRequest implements UpdateAdminPackageRequest {
-  const _UpdateAdminPackageRequest({this.name, this.description, this.coverImageUrl, this.isPopular, this.sortOrder, this.isActive, final  List<PackageItemInput>? items}): _items = items;
+  const _UpdateAdminPackageRequest({this.name, this.description, this.coverImageUrl, this.isPopular, this.sortOrder, this.isActive,  List<PackageItemInput>? items}): _items = items;
   factory _UpdateAdminPackageRequest.fromJson(Map<String, dynamic> json) => _$UpdateAdminPackageRequestFromJson(json);
 
 @override final  String? name;
@@ -3536,16 +3619,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other._items, _items));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateAdminPackageRequest&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.coverImageUrl, coverImageUrl) || other.coverImageUrl == coverImageUrl)&&(identical(other.isPopular, isPopular) || other.isPopular == isPopular)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&const DeepCollectionEquality().equals(other.items, _items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(_items));
+int get hashCode {
+    return Object.hash(runtimeType,name,description,coverImageUrl,isPopular,sortOrder,isActive,const DeepCollectionEquality().hash(_items));
+}
 
 @override
 String toString() {
-  return 'UpdateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
+    return 'UpdateAdminPackageRequest(name: $name, description: $description, coverImageUrl: $coverImageUrl, isPopular: $isPopular, sortOrder: $sortOrder, isActive: $isActive, items: $items)';
 }
 
 
@@ -3606,16 +3691,21 @@ $CreateDiscountTierRequestCopyWith<CreateDiscountTierRequest> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+  final _this = this as CreateDiscountTierRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateDiscountTierRequest&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.minSpendKobo, _this.minSpendKobo) || other.minSpendKobo == _this.minSpendKobo)&&(identical(other.discountPercent, _this.discountPercent) || other.discountPercent == _this.discountPercent)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+  final _this = this as CreateDiscountTierRequest;
+  return Object.hash(runtimeType,_this.label,_this.minSpendKobo,_this.discountPercent,_this.sortOrder,_this.isActive);
+}
 
 @override
 String toString() {
-  return 'CreateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+  final _this = this as CreateDiscountTierRequest;
+  return 'CreateDiscountTierRequest(label: ${_this.label}, minSpendKobo: ${_this.minSpendKobo}, discountPercent: ${_this.discountPercent}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive})';
 }
 
 
@@ -3644,7 +3734,7 @@ class _$CreateDiscountTierRequestCopyWithImpl<$Res>
 /// Create a copy of CreateDiscountTierRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? label = null,Object? minSpendKobo = null,Object? discountPercent = null,Object? sortOrder = null,Object? isActive = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreateDiscountTierRequest(
 label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
 as String,minSpendKobo: null == minSpendKobo ? _self.minSpendKobo : minSpendKobo // ignore: cast_nullable_to_non_nullable
 as int,discountPercent: null == discountPercent ? _self.discountPercent : discountPercent // ignore: cast_nullable_to_non_nullable
@@ -3813,16 +3903,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+    return Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+}
 
 @override
 String toString() {
-  return 'CreateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+    return 'CreateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
 }
 
 
@@ -3881,16 +3973,21 @@ $UpdateDiscountTierRequestCopyWith<UpdateDiscountTierRequest> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+  final _this = this as UpdateDiscountTierRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateDiscountTierRequest&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.minSpendKobo, _this.minSpendKobo) || other.minSpendKobo == _this.minSpendKobo)&&(identical(other.discountPercent, _this.discountPercent) || other.discountPercent == _this.discountPercent)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+  final _this = this as UpdateDiscountTierRequest;
+  return Object.hash(runtimeType,_this.label,_this.minSpendKobo,_this.discountPercent,_this.sortOrder,_this.isActive);
+}
 
 @override
 String toString() {
-  return 'UpdateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+  final _this = this as UpdateDiscountTierRequest;
+  return 'UpdateDiscountTierRequest(label: ${_this.label}, minSpendKobo: ${_this.minSpendKobo}, discountPercent: ${_this.discountPercent}, sortOrder: ${_this.sortOrder}, isActive: ${_this.isActive})';
 }
 
 
@@ -3919,7 +4016,7 @@ class _$UpdateDiscountTierRequestCopyWithImpl<$Res>
 /// Create a copy of UpdateDiscountTierRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? label = freezed,Object? minSpendKobo = freezed,Object? discountPercent = freezed,Object? sortOrder = freezed,Object? isActive = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UpdateDiscountTierRequest(
 label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
 as String?,minSpendKobo: freezed == minSpendKobo ? _self.minSpendKobo : minSpendKobo // ignore: cast_nullable_to_non_nullable
 as int?,discountPercent: freezed == discountPercent ? _self.discountPercent : discountPercent // ignore: cast_nullable_to_non_nullable
@@ -4088,16 +4185,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateDiscountTierRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.minSpendKobo, minSpendKobo) || other.minSpendKobo == minSpendKobo)&&(identical(other.discountPercent, discountPercent) || other.discountPercent == discountPercent)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder)&&(identical(other.isActive, isActive) || other.isActive == isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+int get hashCode {
+    return Object.hash(runtimeType,label,minSpendKobo,discountPercent,sortOrder,isActive);
+}
 
 @override
 String toString() {
-  return 'UpdateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
+    return 'UpdateDiscountTierRequest(label: $label, minSpendKobo: $minSpendKobo, discountPercent: $discountPercent, sortOrder: $sortOrder, isActive: $isActive)';
 }
 
 
@@ -4156,16 +4255,21 @@ $ImageKitAuthCopyWith<ImageKitAuth> get copyWith => _$ImageKitAuthCopyWithImpl<I
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImageKitAuth&&(identical(other.token, token) || other.token == token)&&(identical(other.expire, expire) || other.expire == expire)&&(identical(other.signature, signature) || other.signature == signature)&&(identical(other.publicKey, publicKey) || other.publicKey == publicKey)&&(identical(other.urlEndpoint, urlEndpoint) || other.urlEndpoint == urlEndpoint));
+  final _this = this as ImageKitAuth;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImageKitAuth&&(identical(other.token, _this.token) || other.token == _this.token)&&(identical(other.expire, _this.expire) || other.expire == _this.expire)&&(identical(other.signature, _this.signature) || other.signature == _this.signature)&&(identical(other.publicKey, _this.publicKey) || other.publicKey == _this.publicKey)&&(identical(other.urlEndpoint, _this.urlEndpoint) || other.urlEndpoint == _this.urlEndpoint));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,token,expire,signature,publicKey,urlEndpoint);
+int get hashCode {
+  final _this = this as ImageKitAuth;
+  return Object.hash(runtimeType,_this.token,_this.expire,_this.signature,_this.publicKey,_this.urlEndpoint);
+}
 
 @override
 String toString() {
-  return 'ImageKitAuth(token: $token, expire: $expire, signature: $signature, publicKey: $publicKey, urlEndpoint: $urlEndpoint)';
+  final _this = this as ImageKitAuth;
+  return 'ImageKitAuth(token: ${_this.token}, expire: ${_this.expire}, signature: ${_this.signature}, publicKey: ${_this.publicKey}, urlEndpoint: ${_this.urlEndpoint})';
 }
 
 
@@ -4194,7 +4298,7 @@ class _$ImageKitAuthCopyWithImpl<$Res>
 /// Create a copy of ImageKitAuth
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? token = null,Object? expire = null,Object? signature = null,Object? publicKey = null,Object? urlEndpoint = null,}) {
-  return _then(_self.copyWith(
+  return _then(ImageKitAuth(
 token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,expire: null == expire ? _self.expire : expire // ignore: cast_nullable_to_non_nullable
 as int,signature: null == signature ? _self.signature : signature // ignore: cast_nullable_to_non_nullable
@@ -4363,16 +4467,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImageKitAuth&&(identical(other.token, token) || other.token == token)&&(identical(other.expire, expire) || other.expire == expire)&&(identical(other.signature, signature) || other.signature == signature)&&(identical(other.publicKey, publicKey) || other.publicKey == publicKey)&&(identical(other.urlEndpoint, urlEndpoint) || other.urlEndpoint == urlEndpoint));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImageKitAuth&&(identical(other.token, token) || other.token == token)&&(identical(other.expire, expire) || other.expire == expire)&&(identical(other.signature, signature) || other.signature == signature)&&(identical(other.publicKey, publicKey) || other.publicKey == publicKey)&&(identical(other.urlEndpoint, urlEndpoint) || other.urlEndpoint == urlEndpoint));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,token,expire,signature,publicKey,urlEndpoint);
+int get hashCode {
+    return Object.hash(runtimeType,token,expire,signature,publicKey,urlEndpoint);
+}
 
 @override
 String toString() {
-  return 'ImageKitAuth(token: $token, expire: $expire, signature: $signature, publicKey: $publicKey, urlEndpoint: $urlEndpoint)';
+    return 'ImageKitAuth(token: $token, expire: $expire, signature: $signature, publicKey: $publicKey, urlEndpoint: $urlEndpoint)';
 }
 
 
@@ -4431,16 +4537,21 @@ $MediaUploadResultCopyWith<MediaUploadResult> get copyWith => _$MediaUploadResul
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MediaUploadResult&&(identical(other.url, url) || other.url == url)&&(identical(other.fileId, fileId) || other.fileId == fileId)&&(identical(other.name, name) || other.name == name)&&(identical(other.thumbnailUrl, thumbnailUrl) || other.thumbnailUrl == thumbnailUrl));
+  final _this = this as MediaUploadResult;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MediaUploadResult&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.fileId, _this.fileId) || other.fileId == _this.fileId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.thumbnailUrl, _this.thumbnailUrl) || other.thumbnailUrl == _this.thumbnailUrl));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,fileId,name,thumbnailUrl);
+int get hashCode {
+  final _this = this as MediaUploadResult;
+  return Object.hash(runtimeType,_this.url,_this.fileId,_this.name,_this.thumbnailUrl);
+}
 
 @override
 String toString() {
-  return 'MediaUploadResult(url: $url, fileId: $fileId, name: $name, thumbnailUrl: $thumbnailUrl)';
+  final _this = this as MediaUploadResult;
+  return 'MediaUploadResult(url: ${_this.url}, fileId: ${_this.fileId}, name: ${_this.name}, thumbnailUrl: ${_this.thumbnailUrl})';
 }
 
 
@@ -4469,7 +4580,7 @@ class _$MediaUploadResultCopyWithImpl<$Res>
 /// Create a copy of MediaUploadResult
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? url = null,Object? fileId = null,Object? name = null,Object? thumbnailUrl = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MediaUploadResult(
 url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,fileId: null == fileId ? _self.fileId : fileId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -4636,16 +4747,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MediaUploadResult&&(identical(other.url, url) || other.url == url)&&(identical(other.fileId, fileId) || other.fileId == fileId)&&(identical(other.name, name) || other.name == name)&&(identical(other.thumbnailUrl, thumbnailUrl) || other.thumbnailUrl == thumbnailUrl));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MediaUploadResult&&(identical(other.url, url) || other.url == url)&&(identical(other.fileId, fileId) || other.fileId == fileId)&&(identical(other.name, name) || other.name == name)&&(identical(other.thumbnailUrl, thumbnailUrl) || other.thumbnailUrl == thumbnailUrl));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,fileId,name,thumbnailUrl);
+int get hashCode {
+    return Object.hash(runtimeType,url,fileId,name,thumbnailUrl);
+}
 
 @override
 String toString() {
-  return 'MediaUploadResult(url: $url, fileId: $fileId, name: $name, thumbnailUrl: $thumbnailUrl)';
+    return 'MediaUploadResult(url: $url, fileId: $fileId, name: $name, thumbnailUrl: $thumbnailUrl)';
 }
 
 

@@ -5,17 +5,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/analytics/analytics_service.dart';
+import 'core/notifications/push_service.dart';
 import 'core/router/app_router.dart';
 import 'core/router/deep_link.dart';
 import 'core/theme/app_theme.dart';
+import 'features/auth/domain/auth_user.dart';
 import 'features/auth/domain/user_role.dart';
+import 'features/auth/presentation/widgets/link_employer_sheet.dart';
 import 'features/shell/employee_bottom_nav.dart';
 import 'features/auth/providers/auth_notifier.dart';
 import 'features/auth/providers/auth_state.dart';
 import 'features/home/providers/home_providers.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await PushService.initializeFirebase();
   runApp(const ProviderScope(child: MainApp()));
 }
 
@@ -29,6 +33,7 @@ class MainApp extends ConsumerStatefulWidget {
 class _MainAppState extends ConsumerState<MainApp> with WidgetsBindingObserver {
   final _appLinks = AppLinks();
   StreamSubscription<Uri>? _linkSubscription;
+  StreamSubscription<Uri>? _pushLinkSubscription;
   DeepLink? _pendingLink;
   String? _lastUri;
   DateTime? _lastUriAt;
@@ -41,6 +46,9 @@ class _MainAppState extends ConsumerState<MainApp> with WidgetsBindingObserver {
       ref.read(analyticsServiceProvider).startSession();
     });
     _listenForLinks();
+    final push = ref.read(pushServiceProvider);
+    _pushLinkSubscription = push.openedLinks.listen(_onLink);
+    push.startListening();
   }
 
   @override
@@ -88,7 +96,17 @@ class _MainAppState extends ConsumerState<MainApp> with WidgetsBindingObserver {
 
     if (link is InviteDeepLink) {
       _pendingLink = null;
-      if (auth is AuthAuthenticated || auth is AuthPendingApproval) return;
+      if (auth is AuthAuthenticated) {
+        if (!auth.user.needsEmployerLink) return;
+        _schedule(() {
+          final context = ref.read(appRouterProvider).navigatorKey.currentContext;
+          if (context != null) {
+            showLinkEmployerSheet(context, initialCode: link.code);
+          }
+        });
+        return;
+      }
+      if (auth is AuthPendingApproval) return;
       _schedule(() => openInviteLink(ref.read(appRouterProvider), link.code));
       return;
     }
@@ -113,6 +131,7 @@ class _MainAppState extends ConsumerState<MainApp> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _linkSubscription?.cancel();
+    _pushLinkSubscription?.cancel();
     super.dispose();
   }
 
@@ -122,6 +141,9 @@ class _MainAppState extends ConsumerState<MainApp> with WidgetsBindingObserver {
       if (previous is AuthAuthenticated && next is! AuthAuthenticated) {
         ref.read(employeeTabIndexProvider.notifier).setIndex(EmployeeTabs.home);
         ref.read(requestedEmployeeTabProvider.notifier).clear();
+      }
+      if (previous is! AuthAuthenticated && next is AuthAuthenticated) {
+        ref.read(pushServiceProvider).register();
       }
       _tryApplyPending();
     });

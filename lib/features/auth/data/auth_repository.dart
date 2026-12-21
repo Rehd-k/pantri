@@ -11,6 +11,7 @@ import '../domain/register_supplier_request.dart';
 import '../domain/user_role.dart';
 import '../domain/user_status.dart';
 import 'auth_api.dart';
+import 'social_sign_in_service.dart';
 
 final authApiProvider = Provider<AuthApi>((ref) {
   return AuthApi(ref.watch(dioProvider));
@@ -37,6 +38,25 @@ class AuthRepository {
       await _tokenStorage.saveToken(response.accessToken);
     }
     return response;
+  }
+
+  Future<AuthResponse> socialLogin(SocialCredential credential) async {
+    final response = await _api.socialLogin(credential);
+    if (response.accessToken.isNotEmpty) {
+      await _tokenStorage.saveToken(response.accessToken);
+    }
+    return response;
+  }
+
+  Future<AuthUser> linkEmployer({required String inviteCode, String? phone}) {
+    return _api.linkEmployer(inviteCode: inviteCode, phone: phone);
+  }
+
+  Future<AuthUser> me() => _api.me();
+
+  Future<void> deleteAccount() async {
+    await _api.deleteAccount();
+    await _tokenStorage.clearToken();
   }
 
   Future<AuthResponse> registerEmployee(RegisterEmployeeRequest request) async {

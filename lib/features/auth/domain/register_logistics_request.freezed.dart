@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'register_logistics_request.dart';
@@ -9,6 +9,7 @@ part of 'register_logistics_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RegisterLogisticsRequestCopyWith<RegisterLogisticsRequest> get copyWith => _$Re
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RegisterLogisticsRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName));
+  final _this = this as RegisterLogisticsRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RegisterLogisticsRequest&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.password, _this.password) || other.password == _this.password)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName)&&(identical(other.fleetName, _this.fleetName) || other.fleetName == _this.fleetName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,password,firstName,lastName,fleetName);
+int get hashCode {
+  final _this = this as RegisterLogisticsRequest;
+  return Object.hash(runtimeType,_this.email,_this.password,_this.firstName,_this.lastName,_this.fleetName);
+}
 
 @override
 String toString() {
-  return 'RegisterLogisticsRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, fleetName: $fleetName)';
+  final _this = this as RegisterLogisticsRequest;
+  return 'RegisterLogisticsRequest(email: ${_this.email}, password: ${_this.password}, firstName: ${_this.firstName}, lastName: ${_this.lastName}, fleetName: ${_this.fleetName})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RegisterLogisticsRequestCopyWithImpl<$Res>
 /// Create a copy of RegisterLogisticsRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? password = null,Object? firstName = null,Object? lastName = null,Object? fleetName = null,}) {
-  return _then(_self.copyWith(
+  return _then(RegisterLogisticsRequest(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,password: null == password ? _self.password : password // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RegisterLogisticsRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RegisterLogisticsRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,password,firstName,lastName,fleetName);
+int get hashCode {
+    return Object.hash(runtimeType,email,password,firstName,lastName,fleetName);
+}
 
 @override
 String toString() {
-  return 'RegisterLogisticsRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, fleetName: $fleetName)';
+    return 'RegisterLogisticsRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, fleetName: $fleetName)';
 }
 
 

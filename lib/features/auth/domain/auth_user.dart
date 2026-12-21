@@ -43,5 +43,12 @@ abstract class AuthUser with _$AuthUser {
       _$AuthUserFromJson(json);
 }
 
+extension AuthUserEmployerLink on AuthUser {
+  /// Self-signup employees can use the app but must link an employer (invite
+  /// code) before they can check out with payroll credit.
+  bool get needsEmployerLink =>
+      role == UserRole.employee && (employerId == null || employerId!.isEmpty);
+}
+
 String _roleToJson(UserRole role) => role.apiValue;
 String _statusToJson(UserStatus status) => status.apiValue;

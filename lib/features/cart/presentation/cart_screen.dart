@@ -8,6 +8,7 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/utils/money_kobo.dart';
 import '../../../core/widgets/app_button.dart';
 import '../../../core/widgets/app_empty_state.dart';
+import '../../auth/presentation/widgets/link_employer_sheet.dart';
 import '../../checkout/data/checkout_repository.dart';
 import '../../checkout/presentation/select_pickup_point_screen.dart';
 import '../../checkout/presentation/set_location_screen.dart';
@@ -42,6 +43,7 @@ class _CartScreenState extends ConsumerState<CartScreen> {
     ref
         .read(analyticsServiceProvider)
         .track(AnalyticsEvents.ctaClicked, metadata: {'cta': 'start_checkout'});
+    if (!await ensureEmployerLinked(context, ref) || !context.mounted) return;
     try {
       final location = await ref.read(checkoutRepositoryProvider).getLocation();
       if (!context.mounted) return;

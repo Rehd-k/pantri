@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "669940134407",
+    "project_id": "joinpantri-app",
+    "storage_bucket": "joinpantri-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669940134407:android:e9e625ba43b16a3af830a2",
+        "android_client_info": {
+          "package_name": "com.joinpantri.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "669940134407-qu7v9aspl7ae7gf6l56uog3rimelium0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.joinpantri.app",
+            "certificate_hash": "73bd19a9410b1cea4b9ef6e5bfbfda0d16740c2e"
+          }
+        },
+        {
+          "client_id": "669940134407-6t2vgbg8fiudkptsvkf7ej2spkrrn7rl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7jla7gy4KU46freoDZO6cRBnGdlwI7F0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "669940134407-6t2vgbg8fiudkptsvkf7ej2spkrrn7rl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "669940134407-1a3od2l6gq2tc6ngedftjh2doqctf454.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.joinpantri.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

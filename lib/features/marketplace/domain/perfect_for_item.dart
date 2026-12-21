@@ -5,10 +5,11 @@ import 'dart:convert';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'perfect_for_item.freezed.dart';
-part 'perfect_for_item.g.dart';
 
 @freezed
 abstract class PerfectForItem with _$PerfectForItem {
+  const PerfectForItem._();
+
   const factory PerfectForItem({
     required String title,
     required String description,
@@ -37,6 +38,12 @@ abstract class PerfectForItem with _$PerfectForItem {
       ]),
     );
   }
+
+  Map<String, dynamic> toJson() => <String, dynamic>{
+    'title': title,
+    'description': description,
+    'imageUrl': imageUrl,
+  };
 }
 
 /// Reads meals attached to a product. Accepts a list of objects, a list of

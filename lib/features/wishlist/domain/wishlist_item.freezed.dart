@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'wishlist_item.dart';
@@ -9,6 +9,7 @@ part of 'wishlist_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $WishlistItemCopyWith<WishlistItem> get copyWith => _$WishlistItemCopyWithImpl<W
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.bulkAllocationClaimedPercent, bulkAllocationClaimedPercent) || other.bulkAllocationClaimedPercent == bulkAllocationClaimedPercent)&&(identical(other.priceKoboAtSave, priceKoboAtSave) || other.priceKoboAtSave == priceKoboAtSave)&&(identical(other.priceDropped, priceDropped) || other.priceDropped == priceDropped)&&(identical(other.dropAmountKobo, dropAmountKobo) || other.dropAmountKobo == dropAmountKobo)&&(identical(other.savedAt, savedAt) || other.savedAt == savedAt));
+  final _this = this as WishlistItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.brand, _this.brand) || other.brand == _this.brand)&&(identical(other.packageLabel, _this.packageLabel) || other.packageLabel == _this.packageLabel)&&(identical(other.imageUrl, _this.imageUrl) || other.imageUrl == _this.imageUrl)&&(identical(other.priceKobo, _this.priceKobo) || other.priceKobo == _this.priceKobo)&&(identical(other.retailPriceKobo, _this.retailPriceKobo) || other.retailPriceKobo == _this.retailPriceKobo)&&(identical(other.bulkAllocationClaimedPercent, _this.bulkAllocationClaimedPercent) || other.bulkAllocationClaimedPercent == _this.bulkAllocationClaimedPercent)&&(identical(other.priceKoboAtSave, _this.priceKoboAtSave) || other.priceKoboAtSave == _this.priceKoboAtSave)&&(identical(other.priceDropped, _this.priceDropped) || other.priceDropped == _this.priceDropped)&&(identical(other.dropAmountKobo, _this.dropAmountKobo) || other.dropAmountKobo == _this.dropAmountKobo)&&(identical(other.savedAt, _this.savedAt) || other.savedAt == _this.savedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,bulkAllocationClaimedPercent,priceKoboAtSave,priceDropped,dropAmountKobo,savedAt);
+int get hashCode {
+  final _this = this as WishlistItem;
+  return Object.hash(runtimeType,_this.id,_this.productId,_this.packId,_this.name,_this.brand,_this.packageLabel,_this.imageUrl,_this.priceKobo,_this.retailPriceKobo,_this.bulkAllocationClaimedPercent,_this.priceKoboAtSave,_this.priceDropped,_this.dropAmountKobo,_this.savedAt);
+}
 
 @override
 String toString() {
-  return 'WishlistItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, bulkAllocationClaimedPercent: $bulkAllocationClaimedPercent, priceKoboAtSave: $priceKoboAtSave, priceDropped: $priceDropped, dropAmountKobo: $dropAmountKobo, savedAt: $savedAt)';
+  final _this = this as WishlistItem;
+  return 'WishlistItem(id: ${_this.id}, productId: ${_this.productId}, packId: ${_this.packId}, name: ${_this.name}, brand: ${_this.brand}, packageLabel: ${_this.packageLabel}, imageUrl: ${_this.imageUrl}, priceKobo: ${_this.priceKobo}, retailPriceKobo: ${_this.retailPriceKobo}, bulkAllocationClaimedPercent: ${_this.bulkAllocationClaimedPercent}, priceKoboAtSave: ${_this.priceKoboAtSave}, priceDropped: ${_this.priceDropped}, dropAmountKobo: ${_this.dropAmountKobo}, savedAt: ${_this.savedAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$WishlistItemCopyWithImpl<$Res>
 /// Create a copy of WishlistItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? productId = null,Object? packId = freezed,Object? name = null,Object? brand = null,Object? packageLabel = null,Object? imageUrl = null,Object? priceKobo = null,Object? retailPriceKobo = null,Object? bulkAllocationClaimedPercent = null,Object? priceKoboAtSave = null,Object? priceDropped = null,Object? dropAmountKobo = null,Object? savedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(WishlistItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,packId: freezed == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.bulkAllocationClaimedPercent, bulkAllocationClaimedPercent) || other.bulkAllocationClaimedPercent == bulkAllocationClaimedPercent)&&(identical(other.priceKoboAtSave, priceKoboAtSave) || other.priceKoboAtSave == priceKoboAtSave)&&(identical(other.priceDropped, priceDropped) || other.priceDropped == priceDropped)&&(identical(other.dropAmountKobo, dropAmountKobo) || other.dropAmountKobo == dropAmountKobo)&&(identical(other.savedAt, savedAt) || other.savedAt == savedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.priceKobo, priceKobo) || other.priceKobo == priceKobo)&&(identical(other.retailPriceKobo, retailPriceKobo) || other.retailPriceKobo == retailPriceKobo)&&(identical(other.bulkAllocationClaimedPercent, bulkAllocationClaimedPercent) || other.bulkAllocationClaimedPercent == bulkAllocationClaimedPercent)&&(identical(other.priceKoboAtSave, priceKoboAtSave) || other.priceKoboAtSave == priceKoboAtSave)&&(identical(other.priceDropped, priceDropped) || other.priceDropped == priceDropped)&&(identical(other.dropAmountKobo, dropAmountKobo) || other.dropAmountKobo == dropAmountKobo)&&(identical(other.savedAt, savedAt) || other.savedAt == savedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,bulkAllocationClaimedPercent,priceKoboAtSave,priceDropped,dropAmountKobo,savedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,imageUrl,priceKobo,retailPriceKobo,bulkAllocationClaimedPercent,priceKoboAtSave,priceDropped,dropAmountKobo,savedAt);
+}
 
 @override
 String toString() {
-  return 'WishlistItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, bulkAllocationClaimedPercent: $bulkAllocationClaimedPercent, priceKoboAtSave: $priceKoboAtSave, priceDropped: $priceDropped, dropAmountKobo: $dropAmountKobo, savedAt: $savedAt)';
+    return 'WishlistItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, imageUrl: $imageUrl, priceKobo: $priceKobo, retailPriceKobo: $retailPriceKobo, bulkAllocationClaimedPercent: $bulkAllocationClaimedPercent, priceKoboAtSave: $priceKoboAtSave, priceDropped: $priceDropped, dropAmountKobo: $dropAmountKobo, savedAt: $savedAt)';
 }
 
 
@@ -330,16 +338,21 @@ $WishlistListResponseCopyWith<WishlistListResponse> get copyWith => _$WishlistLi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistListResponse&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.total, total) || other.total == total)&&(identical(other.priceDropCount, priceDropCount) || other.priceDropCount == priceDropCount));
+  final _this = this as WishlistListResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistListResponse&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.total, _this.total) || other.total == _this.total)&&(identical(other.priceDropCount, _this.priceDropCount) || other.priceDropCount == _this.priceDropCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(items),total,priceDropCount);
+int get hashCode {
+  final _this = this as WishlistListResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.items),_this.total,_this.priceDropCount);
+}
 
 @override
 String toString() {
-  return 'WishlistListResponse(items: $items, total: $total, priceDropCount: $priceDropCount)';
+  final _this = this as WishlistListResponse;
+  return 'WishlistListResponse(items: ${_this.items}, total: ${_this.total}, priceDropCount: ${_this.priceDropCount})';
 }
 
 
@@ -368,7 +381,7 @@ class _$WishlistListResponseCopyWithImpl<$Res>
 /// Create a copy of WishlistListResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? items = null,Object? total = null,Object? priceDropCount = null,}) {
-  return _then(_self.copyWith(
+  return _then(WishlistListResponse(
 items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<WishlistItem>,total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as int,priceDropCount: null == priceDropCount ? _self.priceDropCount : priceDropCount // ignore: cast_nullable_to_non_nullable
@@ -513,7 +526,7 @@ return $default(_that.items,_that.total,_that.priceDropCount);case _:
 @JsonSerializable()
 
 class _WishlistListResponse implements WishlistListResponse {
-  const _WishlistListResponse({required final  List<WishlistItem> items, required this.total, required this.priceDropCount}): _items = items;
+  const _WishlistListResponse({required  List<WishlistItem> items, required this.total, required this.priceDropCount}): _items = items;
   factory _WishlistListResponse.fromJson(Map<String, dynamic> json) => _$WishlistListResponseFromJson(json);
 
  final  List<WishlistItem> _items;
@@ -539,16 +552,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistListResponse&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.total, total) || other.total == total)&&(identical(other.priceDropCount, priceDropCount) || other.priceDropCount == priceDropCount));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistListResponse&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.total, total) || other.total == total)&&(identical(other.priceDropCount, priceDropCount) || other.priceDropCount == priceDropCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),total,priceDropCount);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),total,priceDropCount);
+}
 
 @override
 String toString() {
-  return 'WishlistListResponse(items: $items, total: $total, priceDropCount: $priceDropCount)';
+    return 'WishlistListResponse(items: $items, total: $total, priceDropCount: $priceDropCount)';
 }
 
 
@@ -605,16 +620,21 @@ $WishlistStatusCopyWith<WishlistStatus> get copyWith => _$WishlistStatusCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistStatus&&(identical(other.saved, saved) || other.saved == saved));
+  final _this = this as WishlistStatus;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WishlistStatus&&(identical(other.saved, _this.saved) || other.saved == _this.saved));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,saved);
+int get hashCode {
+  final _this = this as WishlistStatus;
+  return Object.hash(runtimeType,_this.saved);
+}
 
 @override
 String toString() {
-  return 'WishlistStatus(saved: $saved)';
+  final _this = this as WishlistStatus;
+  return 'WishlistStatus(saved: ${_this.saved})';
 }
 
 
@@ -643,7 +663,7 @@ class _$WishlistStatusCopyWithImpl<$Res>
 /// Create a copy of WishlistStatus
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? saved = null,}) {
-  return _then(_self.copyWith(
+  return _then(WishlistStatus(
 saved: null == saved ? _self.saved : saved // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
@@ -804,16 +824,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistStatus&&(identical(other.saved, saved) || other.saved == saved));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WishlistStatus&&(identical(other.saved, saved) || other.saved == saved));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,saved);
+int get hashCode {
+    return Object.hash(runtimeType,saved);
+}
 
 @override
 String toString() {
-  return 'WishlistStatus(saved: $saved)';
+    return 'WishlistStatus(saved: $saved)';
 }
 
 

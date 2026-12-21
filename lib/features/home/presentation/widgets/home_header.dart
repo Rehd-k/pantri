@@ -11,7 +11,10 @@ class HomeHeader extends StatelessWidget {
     this.onProfileTap,
     this.onNotificationsTap,
     this.onCreditAccountTap,
+    this.unreadCount = 0,
   });
+
+  final int unreadCount;
 
   final AuthUser? user;
   final VoidCallback? onProfileTap;
@@ -29,31 +32,28 @@ class HomeHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    final textTheme = Theme.of(context).textTheme;
+    // final textTheme = Theme.of(context).textTheme;
 
     return Row(
       children: [
-        InkWell(
-          onTap: onProfileTap,
-          customBorder: const CircleBorder(),
-          child: CircleAvatar(
-            radius: 22,
-            backgroundColor: colorScheme.tertiaryContainer,
-            foregroundColor: colorScheme.onTertiaryContainer,
-            child: Text(
-              _initials,
-              style: textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700),
-            ),
-          ),
-        ),
-        const SizedBox(width: AppSpacing.md),
+        // InkWell(
+        //   onTap: onProfileTap,
+        //   customBorder: const CircleBorder(),
+        //   child: CircleAvatar(
+        //     radius: 22,
+        //     backgroundColor: colorScheme.tertiaryContainer,
+        //     foregroundColor: colorScheme.onTertiaryContainer,
+        //     child: Text(
+        //       _initials,
+        //       style: textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700),
+        //     ),
+        //   ),
+        // ),
+        // const SizedBox(width: AppSpacing.md),
         const Expanded(
           child: Align(
             alignment: Alignment.centerLeft,
-            child: PantriLogo(
-              variant: PantriLogoVariant.lockup,
-              height: 28,
-            ),
+            child: PantriLogo(variant: PantriLogoVariant.lockup, height: 28),
           ),
         ),
         IconButton(
@@ -65,10 +65,15 @@ class HomeHeader extends StatelessWidget {
           ),
         ),
         IconButton(
+          tooltip: 'Notifications',
           onPressed: onNotificationsTap,
-          icon: Icon(
-            Icons.notifications_none_rounded,
-            color: colorScheme.onSurface.withValues(alpha: 0.7),
+          icon: Badge(
+            isLabelVisible: unreadCount > 0,
+            label: Text(unreadCount > 99 ? '99+' : '$unreadCount'),
+            child: Icon(
+              Icons.notifications_none_rounded,
+              color: colorScheme.onSurface.withValues(alpha: 0.7),
+            ),
           ),
         ),
       ],

@@ -213,8 +213,8 @@ return $default(_that.title,_that.description,_that.imageUrl);case _:
 /// @nodoc
 
 
-class _PerfectForItem implements PerfectForItem {
-  const _PerfectForItem({required this.title, required this.description, required this.imageUrl});
+class _PerfectForItem extends PerfectForItem {
+  const _PerfectForItem({required this.title, required this.description, required this.imageUrl}): super._();
   
 
 @override final  String title;

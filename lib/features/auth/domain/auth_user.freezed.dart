@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'auth_user.dart';
@@ -9,6 +9,7 @@ part of 'auth_user.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $AuthUserCopyWith<AuthUser> get copyWith => _$AuthUserCopyWithImpl<AuthUser>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthUser&&(identical(other.id, id) || other.id == id)&&(identical(other.email, email) || other.email == email)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.role, role) || other.role == role)&&(identical(other.status, status) || other.status == status)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.employerInviteCode, employerInviteCode) || other.employerInviteCode == employerInviteCode)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.companyName, companyName) || other.companyName == companyName)&&(identical(other.companyInviteCode, companyInviteCode) || other.companyInviteCode == companyInviteCode)&&(identical(other.businessName, businessName) || other.businessName == businessName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.verificationStatus, verificationStatus) || other.verificationStatus == verificationStatus)&&(identical(other.phone, phone) || other.phone == phone));
+  final _this = this as AuthUser;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthUser&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName)&&(identical(other.role, _this.role) || other.role == _this.role)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.employerId, _this.employerId) || other.employerId == _this.employerId)&&(identical(other.employerName, _this.employerName) || other.employerName == _this.employerName)&&(identical(other.employerInviteCode, _this.employerInviteCode) || other.employerInviteCode == _this.employerInviteCode)&&(identical(other.companyId, _this.companyId) || other.companyId == _this.companyId)&&(identical(other.companyName, _this.companyName) || other.companyName == _this.companyName)&&(identical(other.companyInviteCode, _this.companyInviteCode) || other.companyInviteCode == _this.companyInviteCode)&&(identical(other.businessName, _this.businessName) || other.businessName == _this.businessName)&&(identical(other.fleetName, _this.fleetName) || other.fleetName == _this.fleetName)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.verificationStatus, _this.verificationStatus) || other.verificationStatus == _this.verificationStatus)&&(identical(other.phone, _this.phone) || other.phone == _this.phone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,email,firstName,lastName,role,status,employerId,employerName,employerInviteCode,companyId,companyName,companyInviteCode,businessName,fleetName,employeeId,verificationStatus,phone);
+int get hashCode {
+  final _this = this as AuthUser;
+  return Object.hash(runtimeType,_this.id,_this.email,_this.firstName,_this.lastName,_this.role,_this.status,_this.employerId,_this.employerName,_this.employerInviteCode,_this.companyId,_this.companyName,_this.companyInviteCode,_this.businessName,_this.fleetName,_this.employeeId,_this.verificationStatus,_this.phone);
+}
 
 @override
 String toString() {
-  return 'AuthUser(id: $id, email: $email, firstName: $firstName, lastName: $lastName, role: $role, status: $status, employerId: $employerId, employerName: $employerName, employerInviteCode: $employerInviteCode, companyId: $companyId, companyName: $companyName, companyInviteCode: $companyInviteCode, businessName: $businessName, fleetName: $fleetName, employeeId: $employeeId, verificationStatus: $verificationStatus, phone: $phone)';
+  final _this = this as AuthUser;
+  return 'AuthUser(id: ${_this.id}, email: ${_this.email}, firstName: ${_this.firstName}, lastName: ${_this.lastName}, role: ${_this.role}, status: ${_this.status}, employerId: ${_this.employerId}, employerName: ${_this.employerName}, employerInviteCode: ${_this.employerInviteCode}, companyId: ${_this.companyId}, companyName: ${_this.companyName}, companyInviteCode: ${_this.companyInviteCode}, businessName: ${_this.businessName}, fleetName: ${_this.fleetName}, employeeId: ${_this.employeeId}, verificationStatus: ${_this.verificationStatus}, phone: ${_this.phone})';
 }
 
 
@@ -69,7 +75,7 @@ class _$AuthUserCopyWithImpl<$Res>
 /// Create a copy of AuthUser
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? email = null,Object? firstName = null,Object? lastName = null,Object? role = null,Object? status = null,Object? employerId = freezed,Object? employerName = freezed,Object? employerInviteCode = freezed,Object? companyId = freezed,Object? companyName = freezed,Object? companyInviteCode = freezed,Object? businessName = freezed,Object? fleetName = freezed,Object? employeeId = freezed,Object? verificationStatus = freezed,Object? phone = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AuthUser(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
@@ -265,16 +271,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthUser&&(identical(other.id, id) || other.id == id)&&(identical(other.email, email) || other.email == email)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.role, role) || other.role == role)&&(identical(other.status, status) || other.status == status)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.employerInviteCode, employerInviteCode) || other.employerInviteCode == employerInviteCode)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.companyName, companyName) || other.companyName == companyName)&&(identical(other.companyInviteCode, companyInviteCode) || other.companyInviteCode == companyInviteCode)&&(identical(other.businessName, businessName) || other.businessName == businessName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.verificationStatus, verificationStatus) || other.verificationStatus == verificationStatus)&&(identical(other.phone, phone) || other.phone == phone));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthUser&&(identical(other.id, id) || other.id == id)&&(identical(other.email, email) || other.email == email)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.role, role) || other.role == role)&&(identical(other.status, status) || other.status == status)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.employerInviteCode, employerInviteCode) || other.employerInviteCode == employerInviteCode)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.companyName, companyName) || other.companyName == companyName)&&(identical(other.companyInviteCode, companyInviteCode) || other.companyInviteCode == companyInviteCode)&&(identical(other.businessName, businessName) || other.businessName == businessName)&&(identical(other.fleetName, fleetName) || other.fleetName == fleetName)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.verificationStatus, verificationStatus) || other.verificationStatus == verificationStatus)&&(identical(other.phone, phone) || other.phone == phone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,email,firstName,lastName,role,status,employerId,employerName,employerInviteCode,companyId,companyName,companyInviteCode,businessName,fleetName,employeeId,verificationStatus,phone);
+int get hashCode {
+    return Object.hash(runtimeType,id,email,firstName,lastName,role,status,employerId,employerName,employerInviteCode,companyId,companyName,companyInviteCode,businessName,fleetName,employeeId,verificationStatus,phone);
+}
 
 @override
 String toString() {
-  return 'AuthUser(id: $id, email: $email, firstName: $firstName, lastName: $lastName, role: $role, status: $status, employerId: $employerId, employerName: $employerName, employerInviteCode: $employerInviteCode, companyId: $companyId, companyName: $companyName, companyInviteCode: $companyInviteCode, businessName: $businessName, fleetName: $fleetName, employeeId: $employeeId, verificationStatus: $verificationStatus, phone: $phone)';
+    return 'AuthUser(id: $id, email: $email, firstName: $firstName, lastName: $lastName, role: $role, status: $status, employerId: $employerId, employerName: $employerName, employerInviteCode: $employerInviteCode, companyId: $companyId, companyName: $companyName, companyInviteCode: $companyInviteCode, businessName: $businessName, fleetName: $fleetName, employeeId: $employeeId, verificationStatus: $verificationStatus, phone: $phone)';
 }
 
 

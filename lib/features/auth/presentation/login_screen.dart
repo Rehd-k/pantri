@@ -12,6 +12,7 @@ import '../providers/auth_state.dart';
 import 'widgets/auth_password_field.dart';
 import 'widgets/auth_scaffold.dart';
 import 'widgets/auth_validators.dart';
+import 'widgets/social_sign_in_buttons.dart';
 
 @RoutePage()
 class LoginScreen extends ConsumerStatefulWidget {
@@ -85,7 +86,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
           children: [
             const AuthScreenHeader(
               title: 'Welcome back',
-              subtitle: 'Log in with the email your employer invited.',
+              subtitle: 'Log in to keep shopping with Pantri.',
             ),
             const SizedBox(height: AppSpacing.xxl),
             AppTextField(
@@ -125,6 +126,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               loading: loading,
               onPressed: loading ? null : _submit,
             ),
+            const SizedBox(height: AppSpacing.lg),
+            const SocialSignInButtons(),
             const SizedBox(height: AppSpacing.md),
             AppButton(
               label: 'Create an account',

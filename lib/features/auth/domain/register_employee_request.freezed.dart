@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'register_employee_request.dart';
@@ -9,13 +9,16 @@ part of 'register_employee_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$RegisterEmployeeRequest {
 
- String get email; String get password; String get firstName; String get lastName; String get inviteCode; String? get phone;
+ String get email; String get password; String get firstName; String get lastName;/// Optional: without it the account can browse but checkout stays locked
+/// until an employer is linked.
+ String? get inviteCode; String? get phone;
 /// Create a copy of RegisterEmployeeRequest
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -28,16 +31,21 @@ $RegisterEmployeeRequestCopyWith<RegisterEmployeeRequest> get copyWith => _$Regi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RegisterEmployeeRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.phone, phone) || other.phone == phone));
+  final _this = this as RegisterEmployeeRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RegisterEmployeeRequest&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.password, _this.password) || other.password == _this.password)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName)&&(identical(other.inviteCode, _this.inviteCode) || other.inviteCode == _this.inviteCode)&&(identical(other.phone, _this.phone) || other.phone == _this.phone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,password,firstName,lastName,inviteCode,phone);
+int get hashCode {
+  final _this = this as RegisterEmployeeRequest;
+  return Object.hash(runtimeType,_this.email,_this.password,_this.firstName,_this.lastName,_this.inviteCode,_this.phone);
+}
 
 @override
 String toString() {
-  return 'RegisterEmployeeRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, inviteCode: $inviteCode, phone: $phone)';
+  final _this = this as RegisterEmployeeRequest;
+  return 'RegisterEmployeeRequest(email: ${_this.email}, password: ${_this.password}, firstName: ${_this.firstName}, lastName: ${_this.lastName}, inviteCode: ${_this.inviteCode}, phone: ${_this.phone})';
 }
 
 
@@ -48,7 +56,7 @@ abstract mixin class $RegisterEmployeeRequestCopyWith<$Res>  {
   factory $RegisterEmployeeRequestCopyWith(RegisterEmployeeRequest value, $Res Function(RegisterEmployeeRequest) _then) = _$RegisterEmployeeRequestCopyWithImpl;
 @useResult
 $Res call({
- String email, String password, String firstName, String lastName, String inviteCode, String? phone
+ String email, String password, String firstName, String lastName, String? inviteCode, String? phone
 });
 
 
@@ -65,14 +73,14 @@ class _$RegisterEmployeeRequestCopyWithImpl<$Res>
 
 /// Create a copy of RegisterEmployeeRequest
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? password = null,Object? firstName = null,Object? lastName = null,Object? inviteCode = null,Object? phone = freezed,}) {
-  return _then(_self.copyWith(
+@pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? password = null,Object? firstName = null,Object? lastName = null,Object? inviteCode = freezed,Object? phone = freezed,}) {
+  return _then(RegisterEmployeeRequest(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,password: null == password ? _self.password : password // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
 as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
-as String,inviteCode: null == inviteCode ? _self.inviteCode : inviteCode // ignore: cast_nullable_to_non_nullable
-as String,phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
+as String,inviteCode: freezed == inviteCode ? _self.inviteCode : inviteCode // ignore: cast_nullable_to_non_nullable
+as String?,phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }
@@ -158,7 +166,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String email,  String password,  String firstName,  String lastName,  String inviteCode,  String? phone)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String email,  String password,  String firstName,  String lastName,  String? inviteCode,  String? phone)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _RegisterEmployeeRequest() when $default != null:
 return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.inviteCode,_that.phone);case _:
@@ -179,7 +187,7 @@ return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String email,  String password,  String firstName,  String lastName,  String inviteCode,  String? phone)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String email,  String password,  String firstName,  String lastName,  String? inviteCode,  String? phone)  $default,) {final _that = this;
 switch (_that) {
 case _RegisterEmployeeRequest():
 return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.inviteCode,_that.phone);case _:
@@ -199,7 +207,7 @@ return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String email,  String password,  String firstName,  String lastName,  String inviteCode,  String? phone)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String email,  String password,  String firstName,  String lastName,  String? inviteCode,  String? phone)?  $default,) {final _that = this;
 switch (_that) {
 case _RegisterEmployeeRequest() when $default != null:
 return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.inviteCode,_that.phone);case _:
@@ -214,14 +222,16 @@ return $default(_that.email,_that.password,_that.firstName,_that.lastName,_that.
 @JsonSerializable()
 
 class _RegisterEmployeeRequest implements RegisterEmployeeRequest {
-  const _RegisterEmployeeRequest({required this.email, required this.password, required this.firstName, required this.lastName, required this.inviteCode, this.phone});
+  const _RegisterEmployeeRequest({required this.email, required this.password, required this.firstName, required this.lastName, this.inviteCode, this.phone});
   factory _RegisterEmployeeRequest.fromJson(Map<String, dynamic> json) => _$RegisterEmployeeRequestFromJson(json);
 
 @override final  String email;
 @override final  String password;
 @override final  String firstName;
 @override final  String lastName;
-@override final  String inviteCode;
+/// Optional: without it the account can browse but checkout stays locked
+/// until an employer is linked.
+@override final  String? inviteCode;
 @override final  String? phone;
 
 /// Create a copy of RegisterEmployeeRequest
@@ -237,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RegisterEmployeeRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.phone, phone) || other.phone == phone));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RegisterEmployeeRequest&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.phone, phone) || other.phone == phone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,password,firstName,lastName,inviteCode,phone);
+int get hashCode {
+    return Object.hash(runtimeType,email,password,firstName,lastName,inviteCode,phone);
+}
 
 @override
 String toString() {
-  return 'RegisterEmployeeRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, inviteCode: $inviteCode, phone: $phone)';
+    return 'RegisterEmployeeRequest(email: $email, password: $password, firstName: $firstName, lastName: $lastName, inviteCode: $inviteCode, phone: $phone)';
 }
 
 
@@ -257,7 +269,7 @@ abstract mixin class _$RegisterEmployeeRequestCopyWith<$Res> implements $Registe
   factory _$RegisterEmployeeRequestCopyWith(_RegisterEmployeeRequest value, $Res Function(_RegisterEmployeeRequest) _then) = __$RegisterEmployeeRequestCopyWithImpl;
 @override @useResult
 $Res call({
- String email, String password, String firstName, String lastName, String inviteCode, String? phone
+ String email, String password, String firstName, String lastName, String? inviteCode, String? phone
 });
 
 
@@ -274,14 +286,14 @@ class __$RegisterEmployeeRequestCopyWithImpl<$Res>
 
 /// Create a copy of RegisterEmployeeRequest
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? email = null,Object? password = null,Object? firstName = null,Object? lastName = null,Object? inviteCode = null,Object? phone = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? email = null,Object? password = null,Object? firstName = null,Object? lastName = null,Object? inviteCode = freezed,Object? phone = freezed,}) {
   return _then(_RegisterEmployeeRequest(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,password: null == password ? _self.password : password // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
 as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
-as String,inviteCode: null == inviteCode ? _self.inviteCode : inviteCode // ignore: cast_nullable_to_non_nullable
-as String,phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
+as String,inviteCode: freezed == inviteCode ? _self.inviteCode : inviteCode // ignore: cast_nullable_to_non_nullable
+as String?,phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }

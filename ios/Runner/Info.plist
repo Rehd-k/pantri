@@ -13,7 +13,7 @@
 		<key>CFBundleInfoDictionaryVersion</key>
 		<string>6.0</string>
 		<key>CFBundleName</key>
-		<string>pantri</string>
+		<string>Pantri</string>
 		<key>FlutterDeepLinkingEnabled</key>
 		<false/>
 		<key>CFBundleURLTypes</key>
@@ -26,7 +26,19 @@
 					<string>pantri</string>
 				</array>
 			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.googleusercontent.apps.669940134407-1a3od2l6gq2tc6ngedftjh2doqctf454</string>
+				</array>
+			</dict>
 		</array>
+		<key>GIDClientID</key>
+		<string>669940134407-1a3od2l6gq2tc6ngedftjh2doqctf454.apps.googleusercontent.com</string>
+		<key>GIDServerClientID</key>
+		<string>669940134407-6t2vgbg8fiudkptsvkf7ej2spkrrn7rl.apps.googleusercontent.com</string>
 		<key>CFBundlePackageType</key>
 		<string>APPL</string>
 		<key>CFBundleShortVersionString</key>
@@ -59,6 +71,12 @@
 		<key>UIApplicationSupportsIndirectInputEvents</key>
 		<true/>
 		<key>UIStatusBarHidden</key>
+		<false/>
+		<key>UIBackgroundModes</key>
+		<array>
+			<string>remote-notification</string>
+		</array>
+		<key>ITSAppUsesNonExemptEncryption</key>
 		<false/>
 	</dict>
 </plist>

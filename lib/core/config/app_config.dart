@@ -14,10 +14,9 @@ abstract final class AppConfig {
   static const String apiBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
     defaultValue: 'https://backend.joinpantri.com/api/v1',
-    // 'http://192.168.1.180:3000/api/v1'
   );
 
-  /// Extra bases tried in debug when [apiBaseUrl] cannot be reached.
+  /// Extra bases tried in debug builds only when [apiBaseUrl] cannot be reached.
   static const List<String> debugFallbackBaseUrls = [
     'http://127.0.0.1:3000/api/v1',
     'http://10.0.2.2:3000/api/v1',
@@ -30,6 +29,25 @@ abstract final class AppConfig {
 
   static const String appVersion = String.fromEnvironment(
     'APP_VERSION',
-    defaultValue: '0.1.0',
+    defaultValue: '1.0.0',
   );
+
+  /// Google OAuth "Web application" client ID. The backend verifies Google ID
+  /// tokens against it (`GOOGLE_CLIENT_IDS`), and Android requires it.
+  static const String googleServerClientId = String.fromEnvironment(
+    'GOOGLE_SERVER_CLIENT_ID',
+    defaultValue:
+        '669940134407-6t2vgbg8fiudkptsvkf7ej2spkrrn7rl.apps.googleusercontent.com',
+  );
+
+  /// Google OAuth iOS client ID (`CLIENT_ID` in GoogleService-Info.plist).
+  static const String googleIosClientId = String.fromEnvironment(
+    'GOOGLE_IOS_CLIENT_ID',
+    defaultValue:
+        '669940134407-1a3od2l6gq2tc6ngedftjh2doqctf454.apps.googleusercontent.com',
+  );
+
+  static const String privacyPolicyUrl = '$shareBaseUrl/privacy';
+  static const String termsUrl = '$shareBaseUrl/terms';
+  static const String supportEmail = 'support@joinpantri.com';
 }

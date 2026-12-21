@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'product_review.dart';
@@ -9,6 +9,7 @@ part of 'product_review.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReviewAuthorCopyWith<ReviewAuthor> get copyWith => _$ReviewAuthorCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReviewAuthor&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
+  final _this = this as ReviewAuthor;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReviewAuthor&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,firstName,lastName);
+int get hashCode {
+  final _this = this as ReviewAuthor;
+  return Object.hash(runtimeType,_this.id,_this.firstName,_this.lastName);
+}
 
 @override
 String toString() {
-  return 'ReviewAuthor(id: $id, firstName: $firstName, lastName: $lastName)';
+  final _this = this as ReviewAuthor;
+  return 'ReviewAuthor(id: ${_this.id}, firstName: ${_this.firstName}, lastName: ${_this.lastName})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReviewAuthorCopyWithImpl<$Res>
 /// Create a copy of ReviewAuthor
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? firstName = null,Object? lastName = null,}) {
-  return _then(_self.copyWith(
+  return _then(ReviewAuthor(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
 as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReviewAuthor&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReviewAuthor&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,firstName,lastName);
+int get hashCode {
+    return Object.hash(runtimeType,id,firstName,lastName);
+}
 
 @override
 String toString() {
-  return 'ReviewAuthor(id: $id, firstName: $firstName, lastName: $lastName)';
+    return 'ReviewAuthor(id: $id, firstName: $firstName, lastName: $lastName)';
 }
 
 
@@ -297,16 +305,21 @@ $ProductReviewCopyWith<ProductReview> get copyWith => _$ProductReviewCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductReview&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body)&&(identical(other.helpfulCount, helpfulCount) || other.helpfulCount == helpfulCount)&&(identical(other.markedHelpfulByMe, markedHelpfulByMe) || other.markedHelpfulByMe == markedHelpfulByMe)&&(identical(other.author, author) || other.author == author)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as ProductReview;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductReview&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.rating, _this.rating) || other.rating == _this.rating)&&(identical(other.body, _this.body) || other.body == _this.body)&&(identical(other.helpfulCount, _this.helpfulCount) || other.helpfulCount == _this.helpfulCount)&&(identical(other.markedHelpfulByMe, _this.markedHelpfulByMe) || other.markedHelpfulByMe == _this.markedHelpfulByMe)&&(identical(other.author, _this.author) || other.author == _this.author)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,rating,body,helpfulCount,markedHelpfulByMe,author,createdAt,updatedAt);
+int get hashCode {
+  final _this = this as ProductReview;
+  return Object.hash(runtimeType,_this.id,_this.productId,_this.rating,_this.body,_this.helpfulCount,_this.markedHelpfulByMe,_this.author,_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'ProductReview(id: $id, productId: $productId, rating: $rating, body: $body, helpfulCount: $helpfulCount, markedHelpfulByMe: $markedHelpfulByMe, author: $author, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as ProductReview;
+  return 'ProductReview(id: ${_this.id}, productId: ${_this.productId}, rating: ${_this.rating}, body: ${_this.body}, helpfulCount: ${_this.helpfulCount}, markedHelpfulByMe: ${_this.markedHelpfulByMe}, author: ${_this.author}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -335,7 +348,7 @@ class _$ProductReviewCopyWithImpl<$Res>
 /// Create a copy of ProductReview
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? productId = null,Object? rating = null,Object? body = null,Object? helpfulCount = null,Object? markedHelpfulByMe = null,Object? author = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(ProductReview(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,rating: null == rating ? _self.rating : rating // ignore: cast_nullable_to_non_nullable
@@ -521,16 +534,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProductReview&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body)&&(identical(other.helpfulCount, helpfulCount) || other.helpfulCount == helpfulCount)&&(identical(other.markedHelpfulByMe, markedHelpfulByMe) || other.markedHelpfulByMe == markedHelpfulByMe)&&(identical(other.author, author) || other.author == author)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProductReview&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body)&&(identical(other.helpfulCount, helpfulCount) || other.helpfulCount == helpfulCount)&&(identical(other.markedHelpfulByMe, markedHelpfulByMe) || other.markedHelpfulByMe == markedHelpfulByMe)&&(identical(other.author, author) || other.author == author)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,rating,body,helpfulCount,markedHelpfulByMe,author,createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,productId,rating,body,helpfulCount,markedHelpfulByMe,author,createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'ProductReview(id: $id, productId: $productId, rating: $rating, body: $body, helpfulCount: $helpfulCount, markedHelpfulByMe: $markedHelpfulByMe, author: $author, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'ProductReview(id: $id, productId: $productId, rating: $rating, body: $body, helpfulCount: $helpfulCount, markedHelpfulByMe: $markedHelpfulByMe, author: $author, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -602,16 +617,21 @@ $CreateReviewRequestCopyWith<CreateReviewRequest> get copyWith => _$CreateReview
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateReviewRequest&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body));
+  final _this = this as CreateReviewRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateReviewRequest&&(identical(other.rating, _this.rating) || other.rating == _this.rating)&&(identical(other.body, _this.body) || other.body == _this.body));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,rating,body);
+int get hashCode {
+  final _this = this as CreateReviewRequest;
+  return Object.hash(runtimeType,_this.rating,_this.body);
+}
 
 @override
 String toString() {
-  return 'CreateReviewRequest(rating: $rating, body: $body)';
+  final _this = this as CreateReviewRequest;
+  return 'CreateReviewRequest(rating: ${_this.rating}, body: ${_this.body})';
 }
 
 
@@ -640,7 +660,7 @@ class _$CreateReviewRequestCopyWithImpl<$Res>
 /// Create a copy of CreateReviewRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? rating = null,Object? body = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreateReviewRequest(
 rating: null == rating ? _self.rating : rating // ignore: cast_nullable_to_non_nullable
 as int,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
 as String,
@@ -803,16 +823,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateReviewRequest&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateReviewRequest&&(identical(other.rating, rating) || other.rating == rating)&&(identical(other.body, body) || other.body == body));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,rating,body);
+int get hashCode {
+    return Object.hash(runtimeType,rating,body);
+}
 
 @override
 String toString() {
-  return 'CreateReviewRequest(rating: $rating, body: $body)';
+    return 'CreateReviewRequest(rating: $rating, body: $body)';
 }
 
 
@@ -868,16 +890,21 @@ $ProductReviewsResponseCopyWith<ProductReviewsResponse> get copyWith => _$Produc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductReviewsResponse&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.total, total) || other.total == total)&&(identical(other.averageRating, averageRating) || other.averageRating == averageRating)&&(identical(other.reviewCount, reviewCount) || other.reviewCount == reviewCount)&&(identical(other.ratingDistribution, ratingDistribution) || other.ratingDistribution == ratingDistribution)&&(identical(other.hasReviewed, hasReviewed) || other.hasReviewed == hasReviewed));
+  final _this = this as ProductReviewsResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductReviewsResponse&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.total, _this.total) || other.total == _this.total)&&(identical(other.averageRating, _this.averageRating) || other.averageRating == _this.averageRating)&&(identical(other.reviewCount, _this.reviewCount) || other.reviewCount == _this.reviewCount)&&(identical(other.ratingDistribution, _this.ratingDistribution) || other.ratingDistribution == _this.ratingDistribution)&&(identical(other.hasReviewed, _this.hasReviewed) || other.hasReviewed == _this.hasReviewed));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(items),total,averageRating,reviewCount,ratingDistribution,hasReviewed);
+int get hashCode {
+  final _this = this as ProductReviewsResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.items),_this.total,_this.averageRating,_this.reviewCount,_this.ratingDistribution,_this.hasReviewed);
+}
 
 @override
 String toString() {
-  return 'ProductReviewsResponse(items: $items, total: $total, averageRating: $averageRating, reviewCount: $reviewCount, ratingDistribution: $ratingDistribution, hasReviewed: $hasReviewed)';
+  final _this = this as ProductReviewsResponse;
+  return 'ProductReviewsResponse(items: ${_this.items}, total: ${_this.total}, averageRating: ${_this.averageRating}, reviewCount: ${_this.reviewCount}, ratingDistribution: ${_this.ratingDistribution}, hasReviewed: ${_this.hasReviewed})';
 }
 
 
@@ -906,7 +933,7 @@ class _$ProductReviewsResponseCopyWithImpl<$Res>
 /// Create a copy of ProductReviewsResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? items = null,Object? total = null,Object? averageRating = null,Object? reviewCount = null,Object? ratingDistribution = null,Object? hasReviewed = null,}) {
-  return _then(_self.copyWith(
+  return _then(ProductReviewsResponse(
 items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<ProductReview>,total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as int,averageRating: null == averageRating ? _self.averageRating : averageRating // ignore: cast_nullable_to_non_nullable
@@ -1063,7 +1090,7 @@ return $default(_that.items,_that.total,_that.averageRating,_that.reviewCount,_t
 @JsonSerializable()
 
 class _ProductReviewsResponse implements ProductReviewsResponse {
-  const _ProductReviewsResponse({required final  List<ProductReview> items, required this.total, required this.averageRating, required this.reviewCount, required this.ratingDistribution, required this.hasReviewed}): _items = items;
+  const _ProductReviewsResponse({required  List<ProductReview> items, required this.total, required this.averageRating, required this.reviewCount, required this.ratingDistribution, required this.hasReviewed}): _items = items;
   factory _ProductReviewsResponse.fromJson(Map<String, dynamic> json) => _$ProductReviewsResponseFromJson(json);
 
  final  List<ProductReview> _items;
@@ -1092,16 +1119,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProductReviewsResponse&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.total, total) || other.total == total)&&(identical(other.averageRating, averageRating) || other.averageRating == averageRating)&&(identical(other.reviewCount, reviewCount) || other.reviewCount == reviewCount)&&(identical(other.ratingDistribution, ratingDistribution) || other.ratingDistribution == ratingDistribution)&&(identical(other.hasReviewed, hasReviewed) || other.hasReviewed == hasReviewed));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProductReviewsResponse&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.total, total) || other.total == total)&&(identical(other.averageRating, averageRating) || other.averageRating == averageRating)&&(identical(other.reviewCount, reviewCount) || other.reviewCount == reviewCount)&&(identical(other.ratingDistribution, ratingDistribution) || other.ratingDistribution == ratingDistribution)&&(identical(other.hasReviewed, hasReviewed) || other.hasReviewed == hasReviewed));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),total,averageRating,reviewCount,ratingDistribution,hasReviewed);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),total,averageRating,reviewCount,ratingDistribution,hasReviewed);
+}
 
 @override
 String toString() {
-  return 'ProductReviewsResponse(items: $items, total: $total, averageRating: $averageRating, reviewCount: $reviewCount, ratingDistribution: $ratingDistribution, hasReviewed: $hasReviewed)';
+    return 'ProductReviewsResponse(items: $items, total: $total, averageRating: $averageRating, reviewCount: $reviewCount, ratingDistribution: $ratingDistribution, hasReviewed: $hasReviewed)';
 }
 
 

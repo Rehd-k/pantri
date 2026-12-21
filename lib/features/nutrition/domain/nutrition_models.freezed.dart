@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'nutrition_models.dart';
@@ -9,6 +9,7 @@ part of 'nutrition_models.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AllergyOptionCopyWith<AllergyOption> get copyWith => _$AllergyOptionCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AllergyOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as AllergyOption;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AllergyOption&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.slug, _this.slug) || other.slug == _this.slug)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,isActive,sortOrder);
+int get hashCode {
+  final _this = this as AllergyOption;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.slug,_this.isActive,_this.sortOrder);
+}
 
 @override
 String toString() {
-  return 'AllergyOption(id: $id, name: $name, slug: $slug, isActive: $isActive, sortOrder: $sortOrder)';
+  final _this = this as AllergyOption;
+  return 'AllergyOption(id: ${_this.id}, name: ${_this.name}, slug: ${_this.slug}, isActive: ${_this.isActive}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AllergyOptionCopyWithImpl<$Res>
 /// Create a copy of AllergyOption
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? slug = null,Object? isActive = null,Object? sortOrder = null,}) {
-  return _then(_self.copyWith(
+  return _then(AllergyOption(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,slug: null == slug ? _self.slug : slug // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AllergyOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AllergyOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,isActive,sortOrder);
+int get hashCode {
+    return Object.hash(runtimeType,id,name,slug,isActive,sortOrder);
+}
 
 @override
 String toString() {
-  return 'AllergyOption(id: $id, name: $name, slug: $slug, isActive: $isActive, sortOrder: $sortOrder)';
+    return 'AllergyOption(id: $id, name: $name, slug: $slug, isActive: $isActive, sortOrder: $sortOrder)';
 }
 
 
@@ -303,16 +311,21 @@ $GoalOptionCopyWith<GoalOption> get copyWith => _$GoalOptionCopyWithImpl<GoalOpt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GoalOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.description, description) || other.description == description)&&(identical(other.iconKey, iconKey) || other.iconKey == iconKey)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as GoalOption;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GoalOption&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.slug, _this.slug) || other.slug == _this.slug)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.iconKey, _this.iconKey) || other.iconKey == _this.iconKey)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,description,iconKey,isActive,sortOrder);
+int get hashCode {
+  final _this = this as GoalOption;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.slug,_this.description,_this.iconKey,_this.isActive,_this.sortOrder);
+}
 
 @override
 String toString() {
-  return 'GoalOption(id: $id, name: $name, slug: $slug, description: $description, iconKey: $iconKey, isActive: $isActive, sortOrder: $sortOrder)';
+  final _this = this as GoalOption;
+  return 'GoalOption(id: ${_this.id}, name: ${_this.name}, slug: ${_this.slug}, description: ${_this.description}, iconKey: ${_this.iconKey}, isActive: ${_this.isActive}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -341,7 +354,7 @@ class _$GoalOptionCopyWithImpl<$Res>
 /// Create a copy of GoalOption
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? slug = null,Object? description = null,Object? iconKey = null,Object? isActive = null,Object? sortOrder = null,}) {
-  return _then(_self.copyWith(
+  return _then(GoalOption(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,slug: null == slug ? _self.slug : slug // ignore: cast_nullable_to_non_nullable
@@ -514,16 +527,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GoalOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.description, description) || other.description == description)&&(identical(other.iconKey, iconKey) || other.iconKey == iconKey)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GoalOption&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.slug, slug) || other.slug == slug)&&(identical(other.description, description) || other.description == description)&&(identical(other.iconKey, iconKey) || other.iconKey == iconKey)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,slug,description,iconKey,isActive,sortOrder);
+int get hashCode {
+    return Object.hash(runtimeType,id,name,slug,description,iconKey,isActive,sortOrder);
+}
 
 @override
 String toString() {
-  return 'GoalOption(id: $id, name: $name, slug: $slug, description: $description, iconKey: $iconKey, isActive: $isActive, sortOrder: $sortOrder)';
+    return 'GoalOption(id: $id, name: $name, slug: $slug, description: $description, iconKey: $iconKey, isActive: $isActive, sortOrder: $sortOrder)';
 }
 
 
@@ -584,16 +599,21 @@ $NutritionCatalogCopyWith<NutritionCatalog> get copyWith => _$NutritionCatalogCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionCatalog&&const DeepCollectionEquality().equals(other.allergies, allergies)&&const DeepCollectionEquality().equals(other.goals, goals));
+  final _this = this as NutritionCatalog;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionCatalog&&const DeepCollectionEquality().equals(other.allergies, _this.allergies)&&const DeepCollectionEquality().equals(other.goals, _this.goals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(allergies),const DeepCollectionEquality().hash(goals));
+int get hashCode {
+  final _this = this as NutritionCatalog;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.allergies),const DeepCollectionEquality().hash(_this.goals));
+}
 
 @override
 String toString() {
-  return 'NutritionCatalog(allergies: $allergies, goals: $goals)';
+  final _this = this as NutritionCatalog;
+  return 'NutritionCatalog(allergies: ${_this.allergies}, goals: ${_this.goals})';
 }
 
 
@@ -622,7 +642,7 @@ class _$NutritionCatalogCopyWithImpl<$Res>
 /// Create a copy of NutritionCatalog
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? allergies = null,Object? goals = null,}) {
-  return _then(_self.copyWith(
+  return _then(NutritionCatalog(
 allergies: null == allergies ? _self.allergies : allergies // ignore: cast_nullable_to_non_nullable
 as List<AllergyOption>,goals: null == goals ? _self.goals : goals // ignore: cast_nullable_to_non_nullable
 as List<GoalOption>,
@@ -766,7 +786,7 @@ return $default(_that.allergies,_that.goals);case _:
 @JsonSerializable()
 
 class _NutritionCatalog implements NutritionCatalog {
-  const _NutritionCatalog({required final  List<AllergyOption> allergies, required final  List<GoalOption> goals}): _allergies = allergies,_goals = goals;
+  const _NutritionCatalog({required  List<AllergyOption> allergies, required  List<GoalOption> goals}): _allergies = allergies,_goals = goals;
   factory _NutritionCatalog.fromJson(Map<String, dynamic> json) => _$NutritionCatalogFromJson(json);
 
  final  List<AllergyOption> _allergies;
@@ -797,16 +817,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionCatalog&&const DeepCollectionEquality().equals(other._allergies, _allergies)&&const DeepCollectionEquality().equals(other._goals, _goals));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionCatalog&&const DeepCollectionEquality().equals(other.allergies, _allergies)&&const DeepCollectionEquality().equals(other.goals, _goals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals));
+}
 
 @override
 String toString() {
-  return 'NutritionCatalog(allergies: $allergies, goals: $goals)';
+    return 'NutritionCatalog(allergies: $allergies, goals: $goals)';
 }
 
 
@@ -862,16 +884,21 @@ $HealthProfileAllergyCopyWith<HealthProfileAllergy> get copyWith => _$HealthProf
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfileAllergy&&(identical(other.id, id) || other.id == id)&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.allergyName, allergyName) || other.allergyName == allergyName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+  final _this = this as HealthProfileAllergy;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfileAllergy&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.allergyId, _this.allergyId) || other.allergyId == _this.allergyId)&&(identical(other.allergyName, _this.allergyName) || other.allergyName == _this.allergyName)&&(identical(other.customLabel, _this.customLabel) || other.customLabel == _this.customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,allergyId,allergyName,customLabel);
+int get hashCode {
+  final _this = this as HealthProfileAllergy;
+  return Object.hash(runtimeType,_this.id,_this.allergyId,_this.allergyName,_this.customLabel);
+}
 
 @override
 String toString() {
-  return 'HealthProfileAllergy(id: $id, allergyId: $allergyId, allergyName: $allergyName, customLabel: $customLabel)';
+  final _this = this as HealthProfileAllergy;
+  return 'HealthProfileAllergy(id: ${_this.id}, allergyId: ${_this.allergyId}, allergyName: ${_this.allergyName}, customLabel: ${_this.customLabel})';
 }
 
 
@@ -900,7 +927,7 @@ class _$HealthProfileAllergyCopyWithImpl<$Res>
 /// Create a copy of HealthProfileAllergy
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? allergyId = freezed,Object? allergyName = freezed,Object? customLabel = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(HealthProfileAllergy(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,allergyId: freezed == allergyId ? _self.allergyId : allergyId // ignore: cast_nullable_to_non_nullable
 as String?,allergyName: freezed == allergyName ? _self.allergyName : allergyName // ignore: cast_nullable_to_non_nullable
@@ -1067,16 +1094,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfileAllergy&&(identical(other.id, id) || other.id == id)&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.allergyName, allergyName) || other.allergyName == allergyName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfileAllergy&&(identical(other.id, id) || other.id == id)&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.allergyName, allergyName) || other.allergyName == allergyName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,allergyId,allergyName,customLabel);
+int get hashCode {
+    return Object.hash(runtimeType,id,allergyId,allergyName,customLabel);
+}
 
 @override
 String toString() {
-  return 'HealthProfileAllergy(id: $id, allergyId: $allergyId, allergyName: $allergyName, customLabel: $customLabel)';
+    return 'HealthProfileAllergy(id: $id, allergyId: $allergyId, allergyName: $allergyName, customLabel: $customLabel)';
 }
 
 
@@ -1134,16 +1163,21 @@ $HealthProfileGoalCopyWith<HealthProfileGoal> get copyWith => _$HealthProfileGoa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfileGoal&&(identical(other.id, id) || other.id == id)&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.goalName, goalName) || other.goalName == goalName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+  final _this = this as HealthProfileGoal;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfileGoal&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.goalId, _this.goalId) || other.goalId == _this.goalId)&&(identical(other.goalName, _this.goalName) || other.goalName == _this.goalName)&&(identical(other.customLabel, _this.customLabel) || other.customLabel == _this.customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,goalId,goalName,customLabel);
+int get hashCode {
+  final _this = this as HealthProfileGoal;
+  return Object.hash(runtimeType,_this.id,_this.goalId,_this.goalName,_this.customLabel);
+}
 
 @override
 String toString() {
-  return 'HealthProfileGoal(id: $id, goalId: $goalId, goalName: $goalName, customLabel: $customLabel)';
+  final _this = this as HealthProfileGoal;
+  return 'HealthProfileGoal(id: ${_this.id}, goalId: ${_this.goalId}, goalName: ${_this.goalName}, customLabel: ${_this.customLabel})';
 }
 
 
@@ -1172,7 +1206,7 @@ class _$HealthProfileGoalCopyWithImpl<$Res>
 /// Create a copy of HealthProfileGoal
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? goalId = freezed,Object? goalName = freezed,Object? customLabel = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(HealthProfileGoal(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,goalId: freezed == goalId ? _self.goalId : goalId // ignore: cast_nullable_to_non_nullable
 as String?,goalName: freezed == goalName ? _self.goalName : goalName // ignore: cast_nullable_to_non_nullable
@@ -1339,16 +1373,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfileGoal&&(identical(other.id, id) || other.id == id)&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.goalName, goalName) || other.goalName == goalName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfileGoal&&(identical(other.id, id) || other.id == id)&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.goalName, goalName) || other.goalName == goalName)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,goalId,goalName,customLabel);
+int get hashCode {
+    return Object.hash(runtimeType,id,goalId,goalName,customLabel);
+}
 
 @override
 String toString() {
-  return 'HealthProfileGoal(id: $id, goalId: $goalId, goalName: $goalName, customLabel: $customLabel)';
+    return 'HealthProfileGoal(id: $id, goalId: $goalId, goalName: $goalName, customLabel: $customLabel)';
 }
 
 
@@ -1406,16 +1442,21 @@ $HealthProfileCopyWith<HealthProfile> get copyWith => _$HealthProfileCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfile&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, foodsToAvoid)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg)&&(identical(other.targetFiberMg, targetFiberMg) || other.targetFiberMg == targetFiberMg)&&(identical(other.targetSugarMg, targetSugarMg) || other.targetSugarMg == targetSugarMg)&&(identical(other.targetSodiumMg, targetSodiumMg) || other.targetSodiumMg == targetSodiumMg)&&(identical(other.targetIronUg, targetIronUg) || other.targetIronUg == targetIronUg)&&const DeepCollectionEquality().equals(other.allergies, allergies)&&const DeepCollectionEquality().equals(other.goals, goals)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as HealthProfile;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HealthProfile&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.age, _this.age) || other.age == _this.age)&&(identical(other.gender, _this.gender) || other.gender == _this.gender)&&(identical(other.heightCm, _this.heightCm) || other.heightCm == _this.heightCm)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.targetWeightKg, _this.targetWeightKg) || other.targetWeightKg == _this.targetWeightKg)&&(identical(other.lifestyle, _this.lifestyle) || other.lifestyle == _this.lifestyle)&&(identical(other.activityLevel, _this.activityLevel) || other.activityLevel == _this.activityLevel)&&(identical(other.householdSize, _this.householdSize) || other.householdSize == _this.householdSize)&&(identical(other.hasChildren, _this.hasChildren) || other.hasChildren == _this.hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, _this.foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, _this.foodsToAvoid)&&(identical(other.targetEnergyKcal, _this.targetEnergyKcal) || other.targetEnergyKcal == _this.targetEnergyKcal)&&(identical(other.targetProteinMg, _this.targetProteinMg) || other.targetProteinMg == _this.targetProteinMg)&&(identical(other.targetCarbsMg, _this.targetCarbsMg) || other.targetCarbsMg == _this.targetCarbsMg)&&(identical(other.targetFatMg, _this.targetFatMg) || other.targetFatMg == _this.targetFatMg)&&(identical(other.targetFiberMg, _this.targetFiberMg) || other.targetFiberMg == _this.targetFiberMg)&&(identical(other.targetSugarMg, _this.targetSugarMg) || other.targetSugarMg == _this.targetSugarMg)&&(identical(other.targetSodiumMg, _this.targetSodiumMg) || other.targetSodiumMg == _this.targetSodiumMg)&&(identical(other.targetIronUg, _this.targetIronUg) || other.targetIronUg == _this.targetIronUg)&&const DeepCollectionEquality().equals(other.allergies, _this.allergies)&&const DeepCollectionEquality().equals(other.goals, _this.goals)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,employeeId,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(foodPreferences),const DeepCollectionEquality().hash(foodsToAvoid),targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg,targetFiberMg,targetSugarMg,targetSodiumMg,targetIronUg,const DeepCollectionEquality().hash(allergies),const DeepCollectionEquality().hash(goals),createdAt,updatedAt]);
+int get hashCode {
+  final _this = this as HealthProfile;
+  return Object.hashAll([runtimeType,_this.id,_this.employeeId,_this.age,_this.gender,_this.heightCm,_this.weightKg,_this.targetWeightKg,_this.lifestyle,_this.activityLevel,_this.householdSize,_this.hasChildren,const DeepCollectionEquality().hash(_this.foodPreferences),const DeepCollectionEquality().hash(_this.foodsToAvoid),_this.targetEnergyKcal,_this.targetProteinMg,_this.targetCarbsMg,_this.targetFatMg,_this.targetFiberMg,_this.targetSugarMg,_this.targetSodiumMg,_this.targetIronUg,const DeepCollectionEquality().hash(_this.allergies),const DeepCollectionEquality().hash(_this.goals),_this.createdAt,_this.updatedAt]);
+}
 
 @override
 String toString() {
-  return 'HealthProfile(id: $id, employeeId: $employeeId, age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg, targetFiberMg: $targetFiberMg, targetSugarMg: $targetSugarMg, targetSodiumMg: $targetSodiumMg, targetIronUg: $targetIronUg, allergies: $allergies, goals: $goals, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as HealthProfile;
+  return 'HealthProfile(id: ${_this.id}, employeeId: ${_this.employeeId}, age: ${_this.age}, gender: ${_this.gender}, heightCm: ${_this.heightCm}, weightKg: ${_this.weightKg}, targetWeightKg: ${_this.targetWeightKg}, lifestyle: ${_this.lifestyle}, activityLevel: ${_this.activityLevel}, householdSize: ${_this.householdSize}, hasChildren: ${_this.hasChildren}, foodPreferences: ${_this.foodPreferences}, foodsToAvoid: ${_this.foodsToAvoid}, targetEnergyKcal: ${_this.targetEnergyKcal}, targetProteinMg: ${_this.targetProteinMg}, targetCarbsMg: ${_this.targetCarbsMg}, targetFatMg: ${_this.targetFatMg}, targetFiberMg: ${_this.targetFiberMg}, targetSugarMg: ${_this.targetSugarMg}, targetSodiumMg: ${_this.targetSodiumMg}, targetIronUg: ${_this.targetIronUg}, allergies: ${_this.allergies}, goals: ${_this.goals}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -1444,7 +1485,7 @@ class _$HealthProfileCopyWithImpl<$Res>
 /// Create a copy of HealthProfile
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? age = null,Object? gender = null,Object? heightCm = null,Object? weightKg = null,Object? targetWeightKg = freezed,Object? lifestyle = null,Object? activityLevel = null,Object? householdSize = null,Object? hasChildren = null,Object? foodPreferences = null,Object? foodsToAvoid = null,Object? targetEnergyKcal = null,Object? targetProteinMg = null,Object? targetCarbsMg = null,Object? targetFatMg = null,Object? targetFiberMg = null,Object? targetSugarMg = null,Object? targetSodiumMg = null,Object? targetIronUg = null,Object? allergies = null,Object? goals = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(HealthProfile(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,age: null == age ? _self.age : age // ignore: cast_nullable_to_non_nullable
@@ -1611,7 +1652,7 @@ return $default(_that.id,_that.employeeId,_that.age,_that.gender,_that.heightCm,
 @JsonSerializable()
 
 class _HealthProfile implements HealthProfile {
-  const _HealthProfile({required this.id, required this.employeeId, required this.age, required this.gender, required this.heightCm, required this.weightKg, this.targetWeightKg, required this.lifestyle, required this.activityLevel, this.householdSize = 1, this.hasChildren = false, final  List<String> foodPreferences = const <String>[], final  List<String> foodsToAvoid = const <String>[], this.targetEnergyKcal = 0, this.targetProteinMg = 0, this.targetCarbsMg = 0, this.targetFatMg = 0, this.targetFiberMg = 0, this.targetSugarMg = 0, this.targetSodiumMg = 0, this.targetIronUg = 0, required final  List<HealthProfileAllergy> allergies, required final  List<HealthProfileGoal> goals, required this.createdAt, required this.updatedAt}): _foodPreferences = foodPreferences,_foodsToAvoid = foodsToAvoid,_allergies = allergies,_goals = goals;
+  const _HealthProfile({required this.id, required this.employeeId, required this.age, required this.gender, required this.heightCm, required this.weightKg, this.targetWeightKg, required this.lifestyle, required this.activityLevel, this.householdSize = 1, this.hasChildren = false,  List<String> foodPreferences = const <String>[],  List<String> foodsToAvoid = const <String>[], this.targetEnergyKcal = 0, this.targetProteinMg = 0, this.targetCarbsMg = 0, this.targetFatMg = 0, this.targetFiberMg = 0, this.targetSugarMg = 0, this.targetSodiumMg = 0, this.targetIronUg = 0, required  List<HealthProfileAllergy> allergies, required  List<HealthProfileGoal> goals, required this.createdAt, required this.updatedAt}): _foodPreferences = foodPreferences,_foodsToAvoid = foodsToAvoid,_allergies = allergies,_goals = goals;
   factory _HealthProfile.fromJson(Map<String, dynamic> json) => _$HealthProfileFromJson(json);
 
 @override final  String id;
@@ -1677,16 +1718,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfile&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other._foodPreferences, _foodPreferences)&&const DeepCollectionEquality().equals(other._foodsToAvoid, _foodsToAvoid)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg)&&(identical(other.targetFiberMg, targetFiberMg) || other.targetFiberMg == targetFiberMg)&&(identical(other.targetSugarMg, targetSugarMg) || other.targetSugarMg == targetSugarMg)&&(identical(other.targetSodiumMg, targetSodiumMg) || other.targetSodiumMg == targetSodiumMg)&&(identical(other.targetIronUg, targetIronUg) || other.targetIronUg == targetIronUg)&&const DeepCollectionEquality().equals(other._allergies, _allergies)&&const DeepCollectionEquality().equals(other._goals, _goals)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HealthProfile&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, _foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, _foodsToAvoid)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg)&&(identical(other.targetFiberMg, targetFiberMg) || other.targetFiberMg == targetFiberMg)&&(identical(other.targetSugarMg, targetSugarMg) || other.targetSugarMg == targetSugarMg)&&(identical(other.targetSodiumMg, targetSodiumMg) || other.targetSodiumMg == targetSodiumMg)&&(identical(other.targetIronUg, targetIronUg) || other.targetIronUg == targetIronUg)&&const DeepCollectionEquality().equals(other.allergies, _allergies)&&const DeepCollectionEquality().equals(other.goals, _goals)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,employeeId,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(_foodPreferences),const DeepCollectionEquality().hash(_foodsToAvoid),targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg,targetFiberMg,targetSugarMg,targetSodiumMg,targetIronUg,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals),createdAt,updatedAt]);
+int get hashCode {
+    return Object.hashAll([runtimeType,id,employeeId,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(_foodPreferences),const DeepCollectionEquality().hash(_foodsToAvoid),targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg,targetFiberMg,targetSugarMg,targetSodiumMg,targetIronUg,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals),createdAt,updatedAt]);
+}
 
 @override
 String toString() {
-  return 'HealthProfile(id: $id, employeeId: $employeeId, age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg, targetFiberMg: $targetFiberMg, targetSugarMg: $targetSugarMg, targetSodiumMg: $targetSodiumMg, targetIronUg: $targetIronUg, allergies: $allergies, goals: $goals, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'HealthProfile(id: $id, employeeId: $employeeId, age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg, targetFiberMg: $targetFiberMg, targetSugarMg: $targetSugarMg, targetSodiumMg: $targetSodiumMg, targetIronUg: $targetIronUg, allergies: $allergies, goals: $goals, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -1765,16 +1808,21 @@ $UpsertHealthProfileRequestCopyWith<UpsertHealthProfileRequest> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpsertHealthProfileRequest&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, foodsToAvoid)&&const DeepCollectionEquality().equals(other.allergies, allergies)&&const DeepCollectionEquality().equals(other.goals, goals));
+  final _this = this as UpsertHealthProfileRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpsertHealthProfileRequest&&(identical(other.age, _this.age) || other.age == _this.age)&&(identical(other.gender, _this.gender) || other.gender == _this.gender)&&(identical(other.heightCm, _this.heightCm) || other.heightCm == _this.heightCm)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.targetWeightKg, _this.targetWeightKg) || other.targetWeightKg == _this.targetWeightKg)&&(identical(other.lifestyle, _this.lifestyle) || other.lifestyle == _this.lifestyle)&&(identical(other.activityLevel, _this.activityLevel) || other.activityLevel == _this.activityLevel)&&(identical(other.householdSize, _this.householdSize) || other.householdSize == _this.householdSize)&&(identical(other.hasChildren, _this.hasChildren) || other.hasChildren == _this.hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, _this.foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, _this.foodsToAvoid)&&const DeepCollectionEquality().equals(other.allergies, _this.allergies)&&const DeepCollectionEquality().equals(other.goals, _this.goals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(foodPreferences),const DeepCollectionEquality().hash(foodsToAvoid),const DeepCollectionEquality().hash(allergies),const DeepCollectionEquality().hash(goals));
+int get hashCode {
+  final _this = this as UpsertHealthProfileRequest;
+  return Object.hash(runtimeType,_this.age,_this.gender,_this.heightCm,_this.weightKg,_this.targetWeightKg,_this.lifestyle,_this.activityLevel,_this.householdSize,_this.hasChildren,const DeepCollectionEquality().hash(_this.foodPreferences),const DeepCollectionEquality().hash(_this.foodsToAvoid),const DeepCollectionEquality().hash(_this.allergies),const DeepCollectionEquality().hash(_this.goals));
+}
 
 @override
 String toString() {
-  return 'UpsertHealthProfileRequest(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, allergies: $allergies, goals: $goals)';
+  final _this = this as UpsertHealthProfileRequest;
+  return 'UpsertHealthProfileRequest(age: ${_this.age}, gender: ${_this.gender}, heightCm: ${_this.heightCm}, weightKg: ${_this.weightKg}, targetWeightKg: ${_this.targetWeightKg}, lifestyle: ${_this.lifestyle}, activityLevel: ${_this.activityLevel}, householdSize: ${_this.householdSize}, hasChildren: ${_this.hasChildren}, foodPreferences: ${_this.foodPreferences}, foodsToAvoid: ${_this.foodsToAvoid}, allergies: ${_this.allergies}, goals: ${_this.goals})';
 }
 
 
@@ -1803,7 +1851,7 @@ class _$UpsertHealthProfileRequestCopyWithImpl<$Res>
 /// Create a copy of UpsertHealthProfileRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? age = null,Object? gender = null,Object? heightCm = null,Object? weightKg = null,Object? targetWeightKg = freezed,Object? lifestyle = null,Object? activityLevel = null,Object? householdSize = null,Object? hasChildren = null,Object? foodPreferences = null,Object? foodsToAvoid = null,Object? allergies = null,Object? goals = null,}) {
-  return _then(_self.copyWith(
+  return _then(UpsertHealthProfileRequest(
 age: null == age ? _self.age : age // ignore: cast_nullable_to_non_nullable
 as int,gender: null == gender ? _self.gender : gender // ignore: cast_nullable_to_non_nullable
 as String,heightCm: null == heightCm ? _self.heightCm : heightCm // ignore: cast_nullable_to_non_nullable
@@ -1958,7 +2006,7 @@ return $default(_that.age,_that.gender,_that.heightCm,_that.weightKg,_that.targe
 @JsonSerializable()
 
 class _UpsertHealthProfileRequest implements UpsertHealthProfileRequest {
-  const _UpsertHealthProfileRequest({required this.age, required this.gender, required this.heightCm, required this.weightKg, this.targetWeightKg, required this.lifestyle, required this.activityLevel, this.householdSize = 1, this.hasChildren = false, final  List<String> foodPreferences = const <String>[], final  List<String> foodsToAvoid = const <String>[], required final  List<AllergySelectionRequest> allergies, required final  List<GoalSelectionRequest> goals}): _foodPreferences = foodPreferences,_foodsToAvoid = foodsToAvoid,_allergies = allergies,_goals = goals;
+  const _UpsertHealthProfileRequest({required this.age, required this.gender, required this.heightCm, required this.weightKg, this.targetWeightKg, required this.lifestyle, required this.activityLevel, this.householdSize = 1, this.hasChildren = false,  List<String> foodPreferences = const <String>[],  List<String> foodsToAvoid = const <String>[], required  List<AllergySelectionRequest> allergies, required  List<GoalSelectionRequest> goals}): _foodPreferences = foodPreferences,_foodsToAvoid = foodsToAvoid,_allergies = allergies,_goals = goals;
   factory _UpsertHealthProfileRequest.fromJson(Map<String, dynamic> json) => _$UpsertHealthProfileRequestFromJson(json);
 
 @override final  int age;
@@ -2012,16 +2060,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpsertHealthProfileRequest&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other._foodPreferences, _foodPreferences)&&const DeepCollectionEquality().equals(other._foodsToAvoid, _foodsToAvoid)&&const DeepCollectionEquality().equals(other._allergies, _allergies)&&const DeepCollectionEquality().equals(other._goals, _goals));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpsertHealthProfileRequest&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.targetWeightKg, targetWeightKg) || other.targetWeightKg == targetWeightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&const DeepCollectionEquality().equals(other.foodPreferences, _foodPreferences)&&const DeepCollectionEquality().equals(other.foodsToAvoid, _foodsToAvoid)&&const DeepCollectionEquality().equals(other.allergies, _allergies)&&const DeepCollectionEquality().equals(other.goals, _goals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(_foodPreferences),const DeepCollectionEquality().hash(_foodsToAvoid),const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals));
+int get hashCode {
+    return Object.hash(runtimeType,age,gender,heightCm,weightKg,targetWeightKg,lifestyle,activityLevel,householdSize,hasChildren,const DeepCollectionEquality().hash(_foodPreferences),const DeepCollectionEquality().hash(_foodsToAvoid),const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals));
+}
 
 @override
 String toString() {
-  return 'UpsertHealthProfileRequest(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, allergies: $allergies, goals: $goals)';
+    return 'UpsertHealthProfileRequest(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, targetWeightKg: $targetWeightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, householdSize: $householdSize, hasChildren: $hasChildren, foodPreferences: $foodPreferences, foodsToAvoid: $foodsToAvoid, allergies: $allergies, goals: $goals)';
 }
 
 
@@ -2088,16 +2138,21 @@ $AllergySelectionRequestCopyWith<AllergySelectionRequest> get copyWith => _$Alle
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AllergySelectionRequest&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+  final _this = this as AllergySelectionRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AllergySelectionRequest&&(identical(other.allergyId, _this.allergyId) || other.allergyId == _this.allergyId)&&(identical(other.customLabel, _this.customLabel) || other.customLabel == _this.customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,allergyId,customLabel);
+int get hashCode {
+  final _this = this as AllergySelectionRequest;
+  return Object.hash(runtimeType,_this.allergyId,_this.customLabel);
+}
 
 @override
 String toString() {
-  return 'AllergySelectionRequest(allergyId: $allergyId, customLabel: $customLabel)';
+  final _this = this as AllergySelectionRequest;
+  return 'AllergySelectionRequest(allergyId: ${_this.allergyId}, customLabel: ${_this.customLabel})';
 }
 
 
@@ -2126,7 +2181,7 @@ class _$AllergySelectionRequestCopyWithImpl<$Res>
 /// Create a copy of AllergySelectionRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? allergyId = freezed,Object? customLabel = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AllergySelectionRequest(
 allergyId: freezed == allergyId ? _self.allergyId : allergyId // ignore: cast_nullable_to_non_nullable
 as String?,customLabel: freezed == customLabel ? _self.customLabel : customLabel // ignore: cast_nullable_to_non_nullable
 as String?,
@@ -2289,16 +2344,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AllergySelectionRequest&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AllergySelectionRequest&&(identical(other.allergyId, allergyId) || other.allergyId == allergyId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,allergyId,customLabel);
+int get hashCode {
+    return Object.hash(runtimeType,allergyId,customLabel);
+}
 
 @override
 String toString() {
-  return 'AllergySelectionRequest(allergyId: $allergyId, customLabel: $customLabel)';
+    return 'AllergySelectionRequest(allergyId: $allergyId, customLabel: $customLabel)';
 }
 
 
@@ -2354,16 +2411,21 @@ $GoalSelectionRequestCopyWith<GoalSelectionRequest> get copyWith => _$GoalSelect
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GoalSelectionRequest&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+  final _this = this as GoalSelectionRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GoalSelectionRequest&&(identical(other.goalId, _this.goalId) || other.goalId == _this.goalId)&&(identical(other.customLabel, _this.customLabel) || other.customLabel == _this.customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,goalId,customLabel);
+int get hashCode {
+  final _this = this as GoalSelectionRequest;
+  return Object.hash(runtimeType,_this.goalId,_this.customLabel);
+}
 
 @override
 String toString() {
-  return 'GoalSelectionRequest(goalId: $goalId, customLabel: $customLabel)';
+  final _this = this as GoalSelectionRequest;
+  return 'GoalSelectionRequest(goalId: ${_this.goalId}, customLabel: ${_this.customLabel})';
 }
 
 
@@ -2392,7 +2454,7 @@ class _$GoalSelectionRequestCopyWithImpl<$Res>
 /// Create a copy of GoalSelectionRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? goalId = freezed,Object? customLabel = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GoalSelectionRequest(
 goalId: freezed == goalId ? _self.goalId : goalId // ignore: cast_nullable_to_non_nullable
 as String?,customLabel: freezed == customLabel ? _self.customLabel : customLabel // ignore: cast_nullable_to_non_nullable
 as String?,
@@ -2555,16 +2617,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GoalSelectionRequest&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GoalSelectionRequest&&(identical(other.goalId, goalId) || other.goalId == goalId)&&(identical(other.customLabel, customLabel) || other.customLabel == customLabel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,goalId,customLabel);
+int get hashCode {
+    return Object.hash(runtimeType,goalId,customLabel);
+}
 
 @override
 String toString() {
-  return 'GoalSelectionRequest(goalId: $goalId, customLabel: $customLabel)';
+    return 'GoalSelectionRequest(goalId: $goalId, customLabel: $customLabel)';
 }
 
 
@@ -2620,16 +2684,21 @@ $MealPlanSummaryCopyWith<MealPlanSummary> get copyWith => _$MealPlanSummaryCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as MealPlanSummary;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanSummary&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.employeeName, _this.employeeName) || other.employeeName == _this.employeeName)&&(identical(other.employerName, _this.employerName) || other.employerName == _this.employerName)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.startsOn, _this.startsOn) || other.startsOn == _this.startsOn)&&(identical(other.endsOn, _this.endsOn) || other.endsOn == _this.endsOn)&&(identical(other.activatedAt, _this.activatedAt) || other.activatedAt == _this.activatedAt)&&(identical(other.packageId, _this.packageId) || other.packageId == _this.packageId)&&(identical(other.failureReason, _this.failureReason) || other.failureReason == _this.failureReason)&&(identical(other.adminNote, _this.adminNote) || other.adminNote == _this.adminNote)&&(identical(other.reviewedAt, _this.reviewedAt) || other.reviewedAt == _this.reviewedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt);
+int get hashCode {
+  final _this = this as MealPlanSummary;
+  return Object.hash(runtimeType,_this.id,_this.employeeId,_this.employeeName,_this.employerName,_this.status,_this.source,_this.title,_this.startsOn,_this.endsOn,_this.activatedAt,_this.packageId,_this.failureReason,_this.adminNote,_this.reviewedAt,_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'MealPlanSummary(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as MealPlanSummary;
+  return 'MealPlanSummary(id: ${_this.id}, employeeId: ${_this.employeeId}, employeeName: ${_this.employeeName}, employerName: ${_this.employerName}, status: ${_this.status}, source: ${_this.source}, title: ${_this.title}, startsOn: ${_this.startsOn}, endsOn: ${_this.endsOn}, activatedAt: ${_this.activatedAt}, packageId: ${_this.packageId}, failureReason: ${_this.failureReason}, adminNote: ${_this.adminNote}, reviewedAt: ${_this.reviewedAt}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -2658,7 +2727,7 @@ class _$MealPlanSummaryCopyWithImpl<$Res>
 /// Create a copy of MealPlanSummary
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? employeeName = null,Object? employerName = null,Object? status = null,Object? source = null,Object? title = null,Object? startsOn = freezed,Object? endsOn = freezed,Object? activatedAt = freezed,Object? packageId = freezed,Object? failureReason = freezed,Object? adminNote = freezed,Object? reviewedAt = freezed,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(MealPlanSummary(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,employeeName: null == employeeName ? _self.employeeName : employeeName // ignore: cast_nullable_to_non_nullable
@@ -2849,16 +2918,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'MealPlanSummary(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'MealPlanSummary(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -2928,16 +2999,21 @@ $MealPlanItemCopyWith<MealPlanItem> get copyWith => _$MealPlanItemCopyWithImpl<M
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanItem&&(identical(other.id, id) || other.id == id)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.title, title) || other.title == title)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.requestedProductName, requestedProductName) || other.requestedProductName == requestedProductName)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.origin, origin) || other.origin == origin)&&const DeepCollectionEquality().equals(other.nutritionFacts, nutritionFacts)&&const DeepCollectionEquality().equals(other.tags, tags)&&(identical(other.matchType, matchType) || other.matchType == matchType)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.status, status) || other.status == status)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.substitutedRecipeId, substitutedRecipeId) || other.substitutedRecipeId == substitutedRecipeId)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as MealPlanItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.mealSlot, _this.mealSlot) || other.mealSlot == _this.mealSlot)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.rationale, _this.rationale) || other.rationale == _this.rationale)&&(identical(other.requestedProductName, _this.requestedProductName) || other.requestedProductName == _this.requestedProductName)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.productName, _this.productName) || other.productName == _this.productName)&&(identical(other.productImageUrl, _this.productImageUrl) || other.productImageUrl == _this.productImageUrl)&&(identical(other.origin, _this.origin) || other.origin == _this.origin)&&const DeepCollectionEquality().equals(other.nutritionFacts, _this.nutritionFacts)&&const DeepCollectionEquality().equals(other.tags, _this.tags)&&(identical(other.matchType, _this.matchType) || other.matchType == _this.matchType)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.quantityCanonical, _this.quantityCanonical) || other.quantityCanonical == _this.quantityCanonical)&&(identical(other.measureUnitId, _this.measureUnitId) || other.measureUnitId == _this.measureUnitId)&&(identical(other.measureUnitLabel, _this.measureUnitLabel) || other.measureUnitLabel == _this.measureUnitLabel)&&(identical(other.recipeId, _this.recipeId) || other.recipeId == _this.recipeId)&&(identical(other.recipe, _this.recipe) || other.recipe == _this.recipe)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.servings, _this.servings) || other.servings == _this.servings)&&(identical(other.substitutedRecipeId, _this.substitutedRecipeId) || other.substitutedRecipeId == _this.substitutedRecipeId)&&(identical(other.cookedAt, _this.cookedAt) || other.cookedAt == _this.cookedAt)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,mealSlot,title,rationale,requestedProductName,productId,productName,productImageUrl,origin,const DeepCollectionEquality().hash(nutritionFacts),const DeepCollectionEquality().hash(tags),matchType,quantity,quantityCanonical,measureUnitId,measureUnitLabel,recipeId,recipe,status,servings,substitutedRecipeId,cookedAt,sortOrder]);
+int get hashCode {
+  final _this = this as MealPlanItem;
+  return Object.hashAll([runtimeType,_this.id,_this.mealSlot,_this.title,_this.rationale,_this.requestedProductName,_this.productId,_this.productName,_this.productImageUrl,_this.origin,const DeepCollectionEquality().hash(_this.nutritionFacts),const DeepCollectionEquality().hash(_this.tags),_this.matchType,_this.quantity,_this.quantityCanonical,_this.measureUnitId,_this.measureUnitLabel,_this.recipeId,_this.recipe,_this.status,_this.servings,_this.substitutedRecipeId,_this.cookedAt,_this.sortOrder]);
+}
 
 @override
 String toString() {
-  return 'MealPlanItem(id: $id, mealSlot: $mealSlot, title: $title, rationale: $rationale, requestedProductName: $requestedProductName, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, origin: $origin, nutritionFacts: $nutritionFacts, tags: $tags, matchType: $matchType, quantity: $quantity, quantityCanonical: $quantityCanonical, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, recipeId: $recipeId, recipe: $recipe, status: $status, servings: $servings, substitutedRecipeId: $substitutedRecipeId, cookedAt: $cookedAt, sortOrder: $sortOrder)';
+  final _this = this as MealPlanItem;
+  return 'MealPlanItem(id: ${_this.id}, mealSlot: ${_this.mealSlot}, title: ${_this.title}, rationale: ${_this.rationale}, requestedProductName: ${_this.requestedProductName}, productId: ${_this.productId}, productName: ${_this.productName}, productImageUrl: ${_this.productImageUrl}, origin: ${_this.origin}, nutritionFacts: ${_this.nutritionFacts}, tags: ${_this.tags}, matchType: ${_this.matchType}, quantity: ${_this.quantity}, quantityCanonical: ${_this.quantityCanonical}, measureUnitId: ${_this.measureUnitId}, measureUnitLabel: ${_this.measureUnitLabel}, recipeId: ${_this.recipeId}, recipe: ${_this.recipe}, status: ${_this.status}, servings: ${_this.servings}, substitutedRecipeId: ${_this.substitutedRecipeId}, cookedAt: ${_this.cookedAt}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -2966,7 +3042,7 @@ class _$MealPlanItemCopyWithImpl<$Res>
 /// Create a copy of MealPlanItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? mealSlot = null,Object? title = null,Object? rationale = null,Object? requestedProductName = null,Object? productId = freezed,Object? productName = freezed,Object? productImageUrl = freezed,Object? origin = freezed,Object? nutritionFacts = null,Object? tags = null,Object? matchType = null,Object? quantity = null,Object? quantityCanonical = null,Object? measureUnitId = freezed,Object? measureUnitLabel = freezed,Object? recipeId = freezed,Object? recipe = freezed,Object? status = null,Object? servings = null,Object? substitutedRecipeId = freezed,Object? cookedAt = freezed,Object? sortOrder = null,}) {
-  return _then(_self.copyWith(
+  return _then(MealPlanItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,mealSlot: null == mealSlot ? _self.mealSlot : mealSlot // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -3143,7 +3219,7 @@ return $default(_that.id,_that.mealSlot,_that.title,_that.rationale,_that.reques
 @JsonSerializable()
 
 class _MealPlanItem implements MealPlanItem {
-  const _MealPlanItem({required this.id, required this.mealSlot, required this.title, required this.rationale, required this.requestedProductName, this.productId, this.productName, this.productImageUrl, this.origin, final  Map<String, String> nutritionFacts = const <String, String>{}, final  List<String> tags = const <String>[], required this.matchType, required this.quantity, this.quantityCanonical = 0, this.measureUnitId, this.measureUnitLabel, this.recipeId, this.recipe, this.status = 'PLANNED', this.servings = 1, this.substitutedRecipeId, this.cookedAt, required this.sortOrder}): _nutritionFacts = nutritionFacts,_tags = tags;
+  const _MealPlanItem({required this.id, required this.mealSlot, required this.title, required this.rationale, required this.requestedProductName, this.productId, this.productName, this.productImageUrl, this.origin,  Map<String, String> nutritionFacts = const <String, String>{},  List<String> tags = const <String>[], required this.matchType, required this.quantity, this.quantityCanonical = 0, this.measureUnitId, this.measureUnitLabel, this.recipeId, this.recipe, this.status = 'PLANNED', this.servings = 1, this.substitutedRecipeId, this.cookedAt, required this.sortOrder}): _nutritionFacts = nutritionFacts,_tags = tags;
   factory _MealPlanItem.fromJson(Map<String, dynamic> json) => _$MealPlanItemFromJson(json);
 
 @override final  String id;
@@ -3195,16 +3271,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanItem&&(identical(other.id, id) || other.id == id)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.title, title) || other.title == title)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.requestedProductName, requestedProductName) || other.requestedProductName == requestedProductName)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.origin, origin) || other.origin == origin)&&const DeepCollectionEquality().equals(other._nutritionFacts, _nutritionFacts)&&const DeepCollectionEquality().equals(other._tags, _tags)&&(identical(other.matchType, matchType) || other.matchType == matchType)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.status, status) || other.status == status)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.substitutedRecipeId, substitutedRecipeId) || other.substitutedRecipeId == substitutedRecipeId)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanItem&&(identical(other.id, id) || other.id == id)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.title, title) || other.title == title)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.requestedProductName, requestedProductName) || other.requestedProductName == requestedProductName)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.origin, origin) || other.origin == origin)&&const DeepCollectionEquality().equals(other.nutritionFacts, _nutritionFacts)&&const DeepCollectionEquality().equals(other.tags, _tags)&&(identical(other.matchType, matchType) || other.matchType == matchType)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.status, status) || other.status == status)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.substitutedRecipeId, substitutedRecipeId) || other.substitutedRecipeId == substitutedRecipeId)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,mealSlot,title,rationale,requestedProductName,productId,productName,productImageUrl,origin,const DeepCollectionEquality().hash(_nutritionFacts),const DeepCollectionEquality().hash(_tags),matchType,quantity,quantityCanonical,measureUnitId,measureUnitLabel,recipeId,recipe,status,servings,substitutedRecipeId,cookedAt,sortOrder]);
+int get hashCode {
+    return Object.hashAll([runtimeType,id,mealSlot,title,rationale,requestedProductName,productId,productName,productImageUrl,origin,const DeepCollectionEquality().hash(_nutritionFacts),const DeepCollectionEquality().hash(_tags),matchType,quantity,quantityCanonical,measureUnitId,measureUnitLabel,recipeId,recipe,status,servings,substitutedRecipeId,cookedAt,sortOrder]);
+}
 
 @override
 String toString() {
-  return 'MealPlanItem(id: $id, mealSlot: $mealSlot, title: $title, rationale: $rationale, requestedProductName: $requestedProductName, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, origin: $origin, nutritionFacts: $nutritionFacts, tags: $tags, matchType: $matchType, quantity: $quantity, quantityCanonical: $quantityCanonical, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, recipeId: $recipeId, recipe: $recipe, status: $status, servings: $servings, substitutedRecipeId: $substitutedRecipeId, cookedAt: $cookedAt, sortOrder: $sortOrder)';
+    return 'MealPlanItem(id: $id, mealSlot: $mealSlot, title: $title, rationale: $rationale, requestedProductName: $requestedProductName, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, origin: $origin, nutritionFacts: $nutritionFacts, tags: $tags, matchType: $matchType, quantity: $quantity, quantityCanonical: $quantityCanonical, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, recipeId: $recipeId, recipe: $recipe, status: $status, servings: $servings, substitutedRecipeId: $substitutedRecipeId, cookedAt: $cookedAt, sortOrder: $sortOrder)';
 }
 
 
@@ -3293,16 +3371,21 @@ $MealPlanDayCopyWith<MealPlanDay> get copyWith => _$MealPlanDayCopyWithImpl<Meal
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanDay&&(identical(other.id, id) || other.id == id)&&(identical(other.dayIndex, dayIndex) || other.dayIndex == dayIndex)&&(identical(other.label, label) || other.label == label)&&(identical(other.planDate, planDate) || other.planDate == planDate)&&const DeepCollectionEquality().equals(other.items, items));
+  final _this = this as MealPlanDay;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanDay&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.dayIndex, _this.dayIndex) || other.dayIndex == _this.dayIndex)&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.planDate, _this.planDate) || other.planDate == _this.planDate)&&const DeepCollectionEquality().equals(other.items, _this.items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,dayIndex,label,planDate,const DeepCollectionEquality().hash(items));
+int get hashCode {
+  final _this = this as MealPlanDay;
+  return Object.hash(runtimeType,_this.id,_this.dayIndex,_this.label,_this.planDate,const DeepCollectionEquality().hash(_this.items));
+}
 
 @override
 String toString() {
-  return 'MealPlanDay(id: $id, dayIndex: $dayIndex, label: $label, planDate: $planDate, items: $items)';
+  final _this = this as MealPlanDay;
+  return 'MealPlanDay(id: ${_this.id}, dayIndex: ${_this.dayIndex}, label: ${_this.label}, planDate: ${_this.planDate}, items: ${_this.items})';
 }
 
 
@@ -3331,7 +3414,7 @@ class _$MealPlanDayCopyWithImpl<$Res>
 /// Create a copy of MealPlanDay
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? dayIndex = null,Object? label = null,Object? planDate = freezed,Object? items = null,}) {
-  return _then(_self.copyWith(
+  return _then(MealPlanDay(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,dayIndex: null == dayIndex ? _self.dayIndex : dayIndex // ignore: cast_nullable_to_non_nullable
 as int,label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
@@ -3478,7 +3561,7 @@ return $default(_that.id,_that.dayIndex,_that.label,_that.planDate,_that.items);
 @JsonSerializable()
 
 class _MealPlanDay implements MealPlanDay {
-  const _MealPlanDay({required this.id, required this.dayIndex, required this.label, this.planDate, required final  List<MealPlanItem> items}): _items = items;
+  const _MealPlanDay({required this.id, required this.dayIndex, required this.label, this.planDate, required  List<MealPlanItem> items}): _items = items;
   factory _MealPlanDay.fromJson(Map<String, dynamic> json) => _$MealPlanDayFromJson(json);
 
 @override final  String id;
@@ -3506,16 +3589,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanDay&&(identical(other.id, id) || other.id == id)&&(identical(other.dayIndex, dayIndex) || other.dayIndex == dayIndex)&&(identical(other.label, label) || other.label == label)&&(identical(other.planDate, planDate) || other.planDate == planDate)&&const DeepCollectionEquality().equals(other._items, _items));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanDay&&(identical(other.id, id) || other.id == id)&&(identical(other.dayIndex, dayIndex) || other.dayIndex == dayIndex)&&(identical(other.label, label) || other.label == label)&&(identical(other.planDate, planDate) || other.planDate == planDate)&&const DeepCollectionEquality().equals(other.items, _items));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,dayIndex,label,planDate,const DeepCollectionEquality().hash(_items));
+int get hashCode {
+    return Object.hash(runtimeType,id,dayIndex,label,planDate,const DeepCollectionEquality().hash(_items));
+}
 
 @override
 String toString() {
-  return 'MealPlanDay(id: $id, dayIndex: $dayIndex, label: $label, planDate: $planDate, items: $items)';
+    return 'MealPlanDay(id: $id, dayIndex: $dayIndex, label: $label, planDate: $planDate, items: $items)';
 }
 
 
@@ -3574,16 +3659,21 @@ $MealPlanProfileSnapshotCopyWith<MealPlanProfileSnapshot> get copyWith => _$Meal
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanProfileSnapshot&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&const DeepCollectionEquality().equals(other.allergies, allergies)&&const DeepCollectionEquality().equals(other.goals, goals)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg));
+  final _this = this as MealPlanProfileSnapshot;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanProfileSnapshot&&(identical(other.age, _this.age) || other.age == _this.age)&&(identical(other.gender, _this.gender) || other.gender == _this.gender)&&(identical(other.heightCm, _this.heightCm) || other.heightCm == _this.heightCm)&&(identical(other.weightKg, _this.weightKg) || other.weightKg == _this.weightKg)&&(identical(other.lifestyle, _this.lifestyle) || other.lifestyle == _this.lifestyle)&&(identical(other.activityLevel, _this.activityLevel) || other.activityLevel == _this.activityLevel)&&const DeepCollectionEquality().equals(other.allergies, _this.allergies)&&const DeepCollectionEquality().equals(other.goals, _this.goals)&&(identical(other.householdSize, _this.householdSize) || other.householdSize == _this.householdSize)&&(identical(other.hasChildren, _this.hasChildren) || other.hasChildren == _this.hasChildren)&&(identical(other.targetEnergyKcal, _this.targetEnergyKcal) || other.targetEnergyKcal == _this.targetEnergyKcal)&&(identical(other.targetProteinMg, _this.targetProteinMg) || other.targetProteinMg == _this.targetProteinMg)&&(identical(other.targetCarbsMg, _this.targetCarbsMg) || other.targetCarbsMg == _this.targetCarbsMg)&&(identical(other.targetFatMg, _this.targetFatMg) || other.targetFatMg == _this.targetFatMg));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,age,gender,heightCm,weightKg,lifestyle,activityLevel,const DeepCollectionEquality().hash(allergies),const DeepCollectionEquality().hash(goals),householdSize,hasChildren,targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg);
+int get hashCode {
+  final _this = this as MealPlanProfileSnapshot;
+  return Object.hash(runtimeType,_this.age,_this.gender,_this.heightCm,_this.weightKg,_this.lifestyle,_this.activityLevel,const DeepCollectionEquality().hash(_this.allergies),const DeepCollectionEquality().hash(_this.goals),_this.householdSize,_this.hasChildren,_this.targetEnergyKcal,_this.targetProteinMg,_this.targetCarbsMg,_this.targetFatMg);
+}
 
 @override
 String toString() {
-  return 'MealPlanProfileSnapshot(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, allergies: $allergies, goals: $goals, householdSize: $householdSize, hasChildren: $hasChildren, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg)';
+  final _this = this as MealPlanProfileSnapshot;
+  return 'MealPlanProfileSnapshot(age: ${_this.age}, gender: ${_this.gender}, heightCm: ${_this.heightCm}, weightKg: ${_this.weightKg}, lifestyle: ${_this.lifestyle}, activityLevel: ${_this.activityLevel}, allergies: ${_this.allergies}, goals: ${_this.goals}, householdSize: ${_this.householdSize}, hasChildren: ${_this.hasChildren}, targetEnergyKcal: ${_this.targetEnergyKcal}, targetProteinMg: ${_this.targetProteinMg}, targetCarbsMg: ${_this.targetCarbsMg}, targetFatMg: ${_this.targetFatMg})';
 }
 
 
@@ -3612,7 +3702,7 @@ class _$MealPlanProfileSnapshotCopyWithImpl<$Res>
 /// Create a copy of MealPlanProfileSnapshot
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? age = null,Object? gender = null,Object? heightCm = null,Object? weightKg = null,Object? lifestyle = null,Object? activityLevel = null,Object? allergies = null,Object? goals = null,Object? householdSize = null,Object? hasChildren = null,Object? targetEnergyKcal = null,Object? targetProteinMg = null,Object? targetCarbsMg = null,Object? targetFatMg = null,}) {
-  return _then(_self.copyWith(
+  return _then(MealPlanProfileSnapshot(
 age: null == age ? _self.age : age // ignore: cast_nullable_to_non_nullable
 as int,gender: null == gender ? _self.gender : gender // ignore: cast_nullable_to_non_nullable
 as String,heightCm: null == heightCm ? _self.heightCm : heightCm // ignore: cast_nullable_to_non_nullable
@@ -3768,7 +3858,7 @@ return $default(_that.age,_that.gender,_that.heightCm,_that.weightKg,_that.lifes
 @JsonSerializable()
 
 class _MealPlanProfileSnapshot implements MealPlanProfileSnapshot {
-  const _MealPlanProfileSnapshot({required this.age, required this.gender, required this.heightCm, required this.weightKg, required this.lifestyle, required this.activityLevel, required final  List<String> allergies, required final  List<String> goals, this.householdSize = 1, this.hasChildren = false, this.targetEnergyKcal = 0, this.targetProteinMg = 0, this.targetCarbsMg = 0, this.targetFatMg = 0}): _allergies = allergies,_goals = goals;
+  const _MealPlanProfileSnapshot({required this.age, required this.gender, required this.heightCm, required this.weightKg, required this.lifestyle, required this.activityLevel, required  List<String> allergies, required  List<String> goals, this.householdSize = 1, this.hasChildren = false, this.targetEnergyKcal = 0, this.targetProteinMg = 0, this.targetCarbsMg = 0, this.targetFatMg = 0}): _allergies = allergies,_goals = goals;
   factory _MealPlanProfileSnapshot.fromJson(Map<String, dynamic> json) => _$MealPlanProfileSnapshotFromJson(json);
 
 @override final  int age;
@@ -3811,16 +3901,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanProfileSnapshot&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&const DeepCollectionEquality().equals(other._allergies, _allergies)&&const DeepCollectionEquality().equals(other._goals, _goals)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanProfileSnapshot&&(identical(other.age, age) || other.age == age)&&(identical(other.gender, gender) || other.gender == gender)&&(identical(other.heightCm, heightCm) || other.heightCm == heightCm)&&(identical(other.weightKg, weightKg) || other.weightKg == weightKg)&&(identical(other.lifestyle, lifestyle) || other.lifestyle == lifestyle)&&(identical(other.activityLevel, activityLevel) || other.activityLevel == activityLevel)&&const DeepCollectionEquality().equals(other.allergies, _allergies)&&const DeepCollectionEquality().equals(other.goals, _goals)&&(identical(other.householdSize, householdSize) || other.householdSize == householdSize)&&(identical(other.hasChildren, hasChildren) || other.hasChildren == hasChildren)&&(identical(other.targetEnergyKcal, targetEnergyKcal) || other.targetEnergyKcal == targetEnergyKcal)&&(identical(other.targetProteinMg, targetProteinMg) || other.targetProteinMg == targetProteinMg)&&(identical(other.targetCarbsMg, targetCarbsMg) || other.targetCarbsMg == targetCarbsMg)&&(identical(other.targetFatMg, targetFatMg) || other.targetFatMg == targetFatMg));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,age,gender,heightCm,weightKg,lifestyle,activityLevel,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals),householdSize,hasChildren,targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg);
+int get hashCode {
+    return Object.hash(runtimeType,age,gender,heightCm,weightKg,lifestyle,activityLevel,const DeepCollectionEquality().hash(_allergies),const DeepCollectionEquality().hash(_goals),householdSize,hasChildren,targetEnergyKcal,targetProteinMg,targetCarbsMg,targetFatMg);
+}
 
 @override
 String toString() {
-  return 'MealPlanProfileSnapshot(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, allergies: $allergies, goals: $goals, householdSize: $householdSize, hasChildren: $hasChildren, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg)';
+    return 'MealPlanProfileSnapshot(age: $age, gender: $gender, heightCm: $heightCm, weightKg: $weightKg, lifestyle: $lifestyle, activityLevel: $activityLevel, allergies: $allergies, goals: $goals, householdSize: $householdSize, hasChildren: $hasChildren, targetEnergyKcal: $targetEnergyKcal, targetProteinMg: $targetProteinMg, targetCarbsMg: $targetCarbsMg, targetFatMg: $targetFatMg)';
 }
 
 
@@ -3888,16 +3980,21 @@ $MealPlanDetailCopyWith<MealPlanDetail> get copyWith => _$MealPlanDetailCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.days, days)&&(identical(other.profile, profile) || other.profile == profile));
+  final _this = this as MealPlanDetail;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MealPlanDetail&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.employeeName, _this.employeeName) || other.employeeName == _this.employeeName)&&(identical(other.employerName, _this.employerName) || other.employerName == _this.employerName)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.startsOn, _this.startsOn) || other.startsOn == _this.startsOn)&&(identical(other.endsOn, _this.endsOn) || other.endsOn == _this.endsOn)&&(identical(other.activatedAt, _this.activatedAt) || other.activatedAt == _this.activatedAt)&&(identical(other.packageId, _this.packageId) || other.packageId == _this.packageId)&&(identical(other.failureReason, _this.failureReason) || other.failureReason == _this.failureReason)&&(identical(other.adminNote, _this.adminNote) || other.adminNote == _this.adminNote)&&(identical(other.reviewedAt, _this.reviewedAt) || other.reviewedAt == _this.reviewedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.days, _this.days)&&(identical(other.profile, _this.profile) || other.profile == _this.profile));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt,const DeepCollectionEquality().hash(days),profile);
+int get hashCode {
+  final _this = this as MealPlanDetail;
+  return Object.hash(runtimeType,_this.id,_this.employeeId,_this.employeeName,_this.employerName,_this.status,_this.source,_this.title,_this.startsOn,_this.endsOn,_this.activatedAt,_this.packageId,_this.failureReason,_this.adminNote,_this.reviewedAt,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.days),_this.profile);
+}
 
 @override
 String toString() {
-  return 'MealPlanDetail(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt, days: $days, profile: $profile)';
+  final _this = this as MealPlanDetail;
+  return 'MealPlanDetail(id: ${_this.id}, employeeId: ${_this.employeeId}, employeeName: ${_this.employeeName}, employerName: ${_this.employerName}, status: ${_this.status}, source: ${_this.source}, title: ${_this.title}, startsOn: ${_this.startsOn}, endsOn: ${_this.endsOn}, activatedAt: ${_this.activatedAt}, packageId: ${_this.packageId}, failureReason: ${_this.failureReason}, adminNote: ${_this.adminNote}, reviewedAt: ${_this.reviewedAt}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, days: ${_this.days}, profile: ${_this.profile})';
 }
 
 
@@ -3926,7 +4023,7 @@ class _$MealPlanDetailCopyWithImpl<$Res>
 /// Create a copy of MealPlanDetail
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? employeeName = null,Object? employerName = null,Object? status = null,Object? source = null,Object? title = null,Object? startsOn = freezed,Object? endsOn = freezed,Object? activatedAt = freezed,Object? packageId = freezed,Object? failureReason = freezed,Object? adminNote = freezed,Object? reviewedAt = freezed,Object? createdAt = null,Object? updatedAt = null,Object? days = null,Object? profile = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MealPlanDetail(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,employeeName: null == employeeName ? _self.employeeName : employeeName // ignore: cast_nullable_to_non_nullable
@@ -4098,7 +4195,7 @@ return $default(_that.id,_that.employeeId,_that.employeeName,_that.employerName,
 @JsonSerializable()
 
 class _MealPlanDetail implements MealPlanDetail {
-  const _MealPlanDetail({required this.id, required this.employeeId, required this.employeeName, required this.employerName, required this.status, this.source = 'AI', required this.title, this.startsOn, this.endsOn, this.activatedAt, this.packageId, this.failureReason, this.adminNote, this.reviewedAt, required this.createdAt, required this.updatedAt, required final  List<MealPlanDay> days, this.profile}): _days = days;
+  const _MealPlanDetail({required this.id, required this.employeeId, required this.employeeName, required this.employerName, required this.status, this.source = 'AI', required this.title, this.startsOn, this.endsOn, this.activatedAt, this.packageId, this.failureReason, this.adminNote, this.reviewedAt, required this.createdAt, required this.updatedAt, required  List<MealPlanDay> days, this.profile}): _days = days;
   factory _MealPlanDetail.fromJson(Map<String, dynamic> json) => _$MealPlanDetailFromJson(json);
 
 @override final  String id;
@@ -4139,16 +4236,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._days, _days)&&(identical(other.profile, profile) || other.profile == profile));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MealPlanDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employeeName, employeeName) || other.employeeName == employeeName)&&(identical(other.employerName, employerName) || other.employerName == employerName)&&(identical(other.status, status) || other.status == status)&&(identical(other.source, source) || other.source == source)&&(identical(other.title, title) || other.title == title)&&(identical(other.startsOn, startsOn) || other.startsOn == startsOn)&&(identical(other.endsOn, endsOn) || other.endsOn == endsOn)&&(identical(other.activatedAt, activatedAt) || other.activatedAt == activatedAt)&&(identical(other.packageId, packageId) || other.packageId == packageId)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&(identical(other.adminNote, adminNote) || other.adminNote == adminNote)&&(identical(other.reviewedAt, reviewedAt) || other.reviewedAt == reviewedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.days, _days)&&(identical(other.profile, profile) || other.profile == profile));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt,const DeepCollectionEquality().hash(_days),profile);
+int get hashCode {
+    return Object.hash(runtimeType,id,employeeId,employeeName,employerName,status,source,title,startsOn,endsOn,activatedAt,packageId,failureReason,adminNote,reviewedAt,createdAt,updatedAt,const DeepCollectionEquality().hash(_days),profile);
+}
 
 @override
 String toString() {
-  return 'MealPlanDetail(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt, days: $days, profile: $profile)';
+    return 'MealPlanDetail(id: $id, employeeId: $employeeId, employeeName: $employeeName, employerName: $employerName, status: $status, source: $source, title: $title, startsOn: $startsOn, endsOn: $endsOn, activatedAt: $activatedAt, packageId: $packageId, failureReason: $failureReason, adminNote: $adminNote, reviewedAt: $reviewedAt, createdAt: $createdAt, updatedAt: $updatedAt, days: $days, profile: $profile)';
 }
 
 
@@ -4232,16 +4331,21 @@ $RecipeIngredientCopyWith<RecipeIngredient> get copyWith => _$RecipeIngredientCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecipeIngredient&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.displayLabel, displayLabel) || other.displayLabel == displayLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.isShort, isShort) || other.isShort == isShort)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as RecipeIngredient;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecipeIngredient&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.productName, _this.productName) || other.productName == _this.productName)&&(identical(other.productImageUrl, _this.productImageUrl) || other.productImageUrl == _this.productImageUrl)&&(identical(other.measureUnitId, _this.measureUnitId) || other.measureUnitId == _this.measureUnitId)&&(identical(other.measureUnitLabel, _this.measureUnitLabel) || other.measureUnitLabel == _this.measureUnitLabel)&&(identical(other.displayLabel, _this.displayLabel) || other.displayLabel == _this.displayLabel)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.quantityCanonical, _this.quantityCanonical) || other.quantityCanonical == _this.quantityCanonical)&&(identical(other.haveCanonical, _this.haveCanonical) || other.haveCanonical == _this.haveCanonical)&&(identical(other.isShort, _this.isShort) || other.isShort == _this.isShort)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,productName,productImageUrl,measureUnitId,measureUnitLabel,displayLabel,quantity,quantityCanonical,haveCanonical,isShort,sortOrder);
+int get hashCode {
+  final _this = this as RecipeIngredient;
+  return Object.hash(runtimeType,_this.id,_this.productId,_this.productName,_this.productImageUrl,_this.measureUnitId,_this.measureUnitLabel,_this.displayLabel,_this.quantity,_this.quantityCanonical,_this.haveCanonical,_this.isShort,_this.sortOrder);
+}
 
 @override
 String toString() {
-  return 'RecipeIngredient(id: $id, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, displayLabel: $displayLabel, quantity: $quantity, quantityCanonical: $quantityCanonical, haveCanonical: $haveCanonical, isShort: $isShort, sortOrder: $sortOrder)';
+  final _this = this as RecipeIngredient;
+  return 'RecipeIngredient(id: ${_this.id}, productId: ${_this.productId}, productName: ${_this.productName}, productImageUrl: ${_this.productImageUrl}, measureUnitId: ${_this.measureUnitId}, measureUnitLabel: ${_this.measureUnitLabel}, displayLabel: ${_this.displayLabel}, quantity: ${_this.quantity}, quantityCanonical: ${_this.quantityCanonical}, haveCanonical: ${_this.haveCanonical}, isShort: ${_this.isShort}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -4270,7 +4374,7 @@ class _$RecipeIngredientCopyWithImpl<$Res>
 /// Create a copy of RecipeIngredient
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? productId = null,Object? productName = null,Object? productImageUrl = null,Object? measureUnitId = freezed,Object? measureUnitLabel = freezed,Object? displayLabel = null,Object? quantity = null,Object? quantityCanonical = null,Object? haveCanonical = null,Object? isShort = null,Object? sortOrder = null,}) {
-  return _then(_self.copyWith(
+  return _then(RecipeIngredient(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,productName: null == productName ? _self.productName : productName // ignore: cast_nullable_to_non_nullable
@@ -4453,16 +4557,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecipeIngredient&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.displayLabel, displayLabel) || other.displayLabel == displayLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.isShort, isShort) || other.isShort == isShort)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecipeIngredient&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.measureUnitId, measureUnitId) || other.measureUnitId == measureUnitId)&&(identical(other.measureUnitLabel, measureUnitLabel) || other.measureUnitLabel == measureUnitLabel)&&(identical(other.displayLabel, displayLabel) || other.displayLabel == displayLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.isShort, isShort) || other.isShort == isShort)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,productName,productImageUrl,measureUnitId,measureUnitLabel,displayLabel,quantity,quantityCanonical,haveCanonical,isShort,sortOrder);
+int get hashCode {
+    return Object.hash(runtimeType,id,productId,productName,productImageUrl,measureUnitId,measureUnitLabel,displayLabel,quantity,quantityCanonical,haveCanonical,isShort,sortOrder);
+}
 
 @override
 String toString() {
-  return 'RecipeIngredient(id: $id, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, displayLabel: $displayLabel, quantity: $quantity, quantityCanonical: $quantityCanonical, haveCanonical: $haveCanonical, isShort: $isShort, sortOrder: $sortOrder)';
+    return 'RecipeIngredient(id: $id, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, measureUnitId: $measureUnitId, measureUnitLabel: $measureUnitLabel, displayLabel: $displayLabel, quantity: $quantity, quantityCanonical: $quantityCanonical, haveCanonical: $haveCanonical, isShort: $isShort, sortOrder: $sortOrder)';
 }
 
 
@@ -4528,16 +4634,21 @@ $RecipeDetailCopyWith<RecipeDetail> get copyWith => _$RecipeDetailCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecipeDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.instructions, instructions) || other.instructions == instructions)&&const DeepCollectionEquality().equals(other.instructionSteps, instructionSteps)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.source, source) || other.source == source)&&(identical(other.baseServings, baseServings) || other.baseServings == baseServings)&&(identical(other.cookability, cookability) || other.cookability == cookability)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&const DeepCollectionEquality().equals(other.ingredients, ingredients)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as RecipeDetail;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecipeDetail&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.mealSlot, _this.mealSlot) || other.mealSlot == _this.mealSlot)&&(identical(other.instructions, _this.instructions) || other.instructions == _this.instructions)&&const DeepCollectionEquality().equals(other.instructionSteps, _this.instructionSteps)&&(identical(other.rationale, _this.rationale) || other.rationale == _this.rationale)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.baseServings, _this.baseServings) || other.baseServings == _this.baseServings)&&(identical(other.cookability, _this.cookability) || other.cookability == _this.cookability)&&(identical(other.nutrition, _this.nutrition) || other.nutrition == _this.nutrition)&&const DeepCollectionEquality().equals(other.ingredients, _this.ingredients)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,title,mealSlot,instructions,const DeepCollectionEquality().hash(instructionSteps),rationale,source,baseServings,cookability,nutrition,const DeepCollectionEquality().hash(ingredients),createdAt,updatedAt);
+int get hashCode {
+  final _this = this as RecipeDetail;
+  return Object.hash(runtimeType,_this.id,_this.employeeId,_this.title,_this.mealSlot,_this.instructions,const DeepCollectionEquality().hash(_this.instructionSteps),_this.rationale,_this.source,_this.baseServings,_this.cookability,_this.nutrition,const DeepCollectionEquality().hash(_this.ingredients),_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'RecipeDetail(id: $id, employeeId: $employeeId, title: $title, mealSlot: $mealSlot, instructions: $instructions, instructionSteps: $instructionSteps, rationale: $rationale, source: $source, baseServings: $baseServings, cookability: $cookability, nutrition: $nutrition, ingredients: $ingredients, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as RecipeDetail;
+  return 'RecipeDetail(id: ${_this.id}, employeeId: ${_this.employeeId}, title: ${_this.title}, mealSlot: ${_this.mealSlot}, instructions: ${_this.instructions}, instructionSteps: ${_this.instructionSteps}, rationale: ${_this.rationale}, source: ${_this.source}, baseServings: ${_this.baseServings}, cookability: ${_this.cookability}, nutrition: ${_this.nutrition}, ingredients: ${_this.ingredients}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -4566,7 +4677,7 @@ class _$RecipeDetailCopyWithImpl<$Res>
 /// Create a copy of RecipeDetail
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? title = null,Object? mealSlot = null,Object? instructions = null,Object? instructionSteps = null,Object? rationale = null,Object? source = null,Object? baseServings = null,Object? cookability = null,Object? nutrition = null,Object? ingredients = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(RecipeDetail(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -4731,7 +4842,7 @@ return $default(_that.id,_that.employeeId,_that.title,_that.mealSlot,_that.instr
 @JsonSerializable()
 
 class _RecipeDetail implements RecipeDetail {
-  const _RecipeDetail({required this.id, required this.employeeId, required this.title, required this.mealSlot, this.instructions = '', final  List<String> instructionSteps = const <String>[], this.rationale = '', this.source = 'AI', this.baseServings = 1, this.cookability = 'partial', this.nutrition = const CanonicalNutrition(), final  List<RecipeIngredient> ingredients = const <RecipeIngredient>[], required this.createdAt, required this.updatedAt}): _instructionSteps = instructionSteps,_ingredients = ingredients;
+  const _RecipeDetail({required this.id, required this.employeeId, required this.title, required this.mealSlot, this.instructions = '',  List<String> instructionSteps = const <String>[], this.rationale = '', this.source = 'AI', this.baseServings = 1, this.cookability = 'partial', this.nutrition = const CanonicalNutrition(),  List<RecipeIngredient> ingredients = const <RecipeIngredient>[], required this.createdAt, required this.updatedAt}): _instructionSteps = instructionSteps,_ingredients = ingredients;
   factory _RecipeDetail.fromJson(Map<String, dynamic> json) => _$RecipeDetailFromJson(json);
 
 @override final  String id;
@@ -4774,16 +4885,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecipeDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.instructions, instructions) || other.instructions == instructions)&&const DeepCollectionEquality().equals(other._instructionSteps, _instructionSteps)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.source, source) || other.source == source)&&(identical(other.baseServings, baseServings) || other.baseServings == baseServings)&&(identical(other.cookability, cookability) || other.cookability == cookability)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&const DeepCollectionEquality().equals(other._ingredients, _ingredients)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecipeDetail&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.instructions, instructions) || other.instructions == instructions)&&const DeepCollectionEquality().equals(other.instructionSteps, _instructionSteps)&&(identical(other.rationale, rationale) || other.rationale == rationale)&&(identical(other.source, source) || other.source == source)&&(identical(other.baseServings, baseServings) || other.baseServings == baseServings)&&(identical(other.cookability, cookability) || other.cookability == cookability)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&const DeepCollectionEquality().equals(other.ingredients, _ingredients)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,title,mealSlot,instructions,const DeepCollectionEquality().hash(_instructionSteps),rationale,source,baseServings,cookability,nutrition,const DeepCollectionEquality().hash(_ingredients),createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,employeeId,title,mealSlot,instructions,const DeepCollectionEquality().hash(_instructionSteps),rationale,source,baseServings,cookability,nutrition,const DeepCollectionEquality().hash(_ingredients),createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'RecipeDetail(id: $id, employeeId: $employeeId, title: $title, mealSlot: $mealSlot, instructions: $instructions, instructionSteps: $instructionSteps, rationale: $rationale, source: $source, baseServings: $baseServings, cookability: $cookability, nutrition: $nutrition, ingredients: $ingredients, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'RecipeDetail(id: $id, employeeId: $employeeId, title: $title, mealSlot: $mealSlot, instructions: $instructions, instructionSteps: $instructionSteps, rationale: $rationale, source: $source, baseServings: $baseServings, cookability: $cookability, nutrition: $nutrition, ingredients: $ingredients, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -4860,16 +4973,21 @@ $RestockAlertCopyWith<RestockAlert> get copyWith => _$RestockAlertCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RestockAlert&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.stockId, stockId) || other.stockId == stockId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.status, status) || other.status == status)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as RestockAlert;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RestockAlert&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.stockId, _this.stockId) || other.stockId == _this.stockId)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.productName, _this.productName) || other.productName == _this.productName)&&(identical(other.productImageUrl, _this.productImageUrl) || other.productImageUrl == _this.productImageUrl)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.quantityCanonical, _this.quantityCanonical) || other.quantityCanonical == _this.quantityCanonical)&&(identical(other.suggestedPackId, _this.suggestedPackId) || other.suggestedPackId == _this.suggestedPackId)&&(identical(other.suggestedPackLabel, _this.suggestedPackLabel) || other.suggestedPackLabel == _this.suggestedPackLabel)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,stockId,productId,productName,productImageUrl,status,quantityCanonical,suggestedPackId,suggestedPackLabel,createdAt,updatedAt);
+int get hashCode {
+  final _this = this as RestockAlert;
+  return Object.hash(runtimeType,_this.id,_this.employeeId,_this.stockId,_this.productId,_this.productName,_this.productImageUrl,_this.status,_this.quantityCanonical,_this.suggestedPackId,_this.suggestedPackLabel,_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'RestockAlert(id: $id, employeeId: $employeeId, stockId: $stockId, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, status: $status, quantityCanonical: $quantityCanonical, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as RestockAlert;
+  return 'RestockAlert(id: ${_this.id}, employeeId: ${_this.employeeId}, stockId: ${_this.stockId}, productId: ${_this.productId}, productName: ${_this.productName}, productImageUrl: ${_this.productImageUrl}, status: ${_this.status}, quantityCanonical: ${_this.quantityCanonical}, suggestedPackId: ${_this.suggestedPackId}, suggestedPackLabel: ${_this.suggestedPackLabel}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -4898,7 +5016,7 @@ class _$RestockAlertCopyWithImpl<$Res>
 /// Create a copy of RestockAlert
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? stockId = null,Object? productId = null,Object? productName = null,Object? productImageUrl = null,Object? status = null,Object? quantityCanonical = null,Object? suggestedPackId = freezed,Object? suggestedPackLabel = freezed,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(RestockAlert(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,stockId: null == stockId ? _self.stockId : stockId // ignore: cast_nullable_to_non_nullable
@@ -5081,16 +5199,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RestockAlert&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.stockId, stockId) || other.stockId == stockId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.status, status) || other.status == status)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RestockAlert&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.stockId, stockId) || other.stockId == stockId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.status, status) || other.status == status)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,stockId,productId,productName,productImageUrl,status,quantityCanonical,suggestedPackId,suggestedPackLabel,createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,employeeId,stockId,productId,productName,productImageUrl,status,quantityCanonical,suggestedPackId,suggestedPackLabel,createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'RestockAlert(id: $id, employeeId: $employeeId, stockId: $stockId, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, status: $status, quantityCanonical: $quantityCanonical, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'RestockAlert(id: $id, employeeId: $employeeId, stockId: $stockId, productId: $productId, productName: $productName, productImageUrl: $productImageUrl, status: $status, quantityCanonical: $quantityCanonical, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -5156,16 +5276,21 @@ $HouseholdStockProductCopyWith<HouseholdStockProduct> get copyWith => _$Househol
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HouseholdStockProduct&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.slug, slug) || other.slug == slug));
+  final _this = this as HouseholdStockProduct;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HouseholdStockProduct&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.imageUrl, _this.imageUrl) || other.imageUrl == _this.imageUrl)&&(identical(other.slug, _this.slug) || other.slug == _this.slug));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,imageUrl,slug);
+int get hashCode {
+  final _this = this as HouseholdStockProduct;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.imageUrl,_this.slug);
+}
 
 @override
 String toString() {
-  return 'HouseholdStockProduct(id: $id, name: $name, imageUrl: $imageUrl, slug: $slug)';
+  final _this = this as HouseholdStockProduct;
+  return 'HouseholdStockProduct(id: ${_this.id}, name: ${_this.name}, imageUrl: ${_this.imageUrl}, slug: ${_this.slug})';
 }
 
 
@@ -5194,7 +5319,7 @@ class _$HouseholdStockProductCopyWithImpl<$Res>
 /// Create a copy of HouseholdStockProduct
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? imageUrl = null,Object? slug = null,}) {
-  return _then(_self.copyWith(
+  return _then(HouseholdStockProduct(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,imageUrl: null == imageUrl ? _self.imageUrl : imageUrl // ignore: cast_nullable_to_non_nullable
@@ -5361,16 +5486,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HouseholdStockProduct&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.slug, slug) || other.slug == slug));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HouseholdStockProduct&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.slug, slug) || other.slug == slug));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,imageUrl,slug);
+int get hashCode {
+    return Object.hash(runtimeType,id,name,imageUrl,slug);
+}
 
 @override
 String toString() {
-  return 'HouseholdStockProduct(id: $id, name: $name, imageUrl: $imageUrl, slug: $slug)';
+    return 'HouseholdStockProduct(id: $id, name: $name, imageUrl: $imageUrl, slug: $slug)';
 }
 
 
@@ -5428,16 +5555,21 @@ $HouseholdStockItemCopyWith<HouseholdStockItem> get copyWith => _$HouseholdStock
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HouseholdStockItem&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.product, product) || other.product == product)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.restockThresholdCanonical, restockThresholdCanonical) || other.restockThresholdCanonical == restockThresholdCanonical)&&(identical(other.displayQuantity, displayQuantity) || other.displayQuantity == displayQuantity)&&(identical(other.displayUnit, displayUnit) || other.displayUnit == displayUnit)&&(identical(other.isLow, isLow) || other.isLow == isLow)&&(identical(other.isEmpty, isEmpty) || other.isEmpty == isEmpty)&&(identical(other.dimension, dimension) || other.dimension == dimension)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as HouseholdStockItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HouseholdStockItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.product, _this.product) || other.product == _this.product)&&(identical(other.quantityCanonical, _this.quantityCanonical) || other.quantityCanonical == _this.quantityCanonical)&&(identical(other.restockThresholdCanonical, _this.restockThresholdCanonical) || other.restockThresholdCanonical == _this.restockThresholdCanonical)&&(identical(other.displayQuantity, _this.displayQuantity) || other.displayQuantity == _this.displayQuantity)&&(identical(other.displayUnit, _this.displayUnit) || other.displayUnit == _this.displayUnit)&&(identical(other.isLow, _this.isLow) || other.isLow == _this.isLow)&&(identical(other.isEmpty, _this.isEmpty) || other.isEmpty == _this.isEmpty)&&(identical(other.dimension, _this.dimension) || other.dimension == _this.dimension)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,productId,product,quantityCanonical,restockThresholdCanonical,displayQuantity,displayUnit,isLow,isEmpty,dimension,createdAt,updatedAt);
+int get hashCode {
+  final _this = this as HouseholdStockItem;
+  return Object.hash(runtimeType,_this.id,_this.employeeId,_this.productId,_this.product,_this.quantityCanonical,_this.restockThresholdCanonical,_this.displayQuantity,_this.displayUnit,_this.isLow,_this.isEmpty,_this.dimension,_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'HouseholdStockItem(id: $id, employeeId: $employeeId, productId: $productId, product: $product, quantityCanonical: $quantityCanonical, restockThresholdCanonical: $restockThresholdCanonical, displayQuantity: $displayQuantity, displayUnit: $displayUnit, isLow: $isLow, isEmpty: $isEmpty, dimension: $dimension, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as HouseholdStockItem;
+  return 'HouseholdStockItem(id: ${_this.id}, employeeId: ${_this.employeeId}, productId: ${_this.productId}, product: ${_this.product}, quantityCanonical: ${_this.quantityCanonical}, restockThresholdCanonical: ${_this.restockThresholdCanonical}, displayQuantity: ${_this.displayQuantity}, displayUnit: ${_this.displayUnit}, isLow: ${_this.isLow}, isEmpty: ${_this.isEmpty}, dimension: ${_this.dimension}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -5466,7 +5598,7 @@ class _$HouseholdStockItemCopyWithImpl<$Res>
 /// Create a copy of HouseholdStockItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? productId = null,Object? product = null,Object? quantityCanonical = null,Object? restockThresholdCanonical = null,Object? displayQuantity = null,Object? displayUnit = null,Object? isLow = null,Object? isEmpty = null,Object? dimension = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(HouseholdStockItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
@@ -5660,16 +5792,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HouseholdStockItem&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.product, product) || other.product == product)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.restockThresholdCanonical, restockThresholdCanonical) || other.restockThresholdCanonical == restockThresholdCanonical)&&(identical(other.displayQuantity, displayQuantity) || other.displayQuantity == displayQuantity)&&(identical(other.displayUnit, displayUnit) || other.displayUnit == displayUnit)&&(identical(other.isLow, isLow) || other.isLow == isLow)&&(identical(other.isEmpty, isEmpty) || other.isEmpty == isEmpty)&&(identical(other.dimension, dimension) || other.dimension == dimension)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _HouseholdStockItem&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.product, product) || other.product == product)&&(identical(other.quantityCanonical, quantityCanonical) || other.quantityCanonical == quantityCanonical)&&(identical(other.restockThresholdCanonical, restockThresholdCanonical) || other.restockThresholdCanonical == restockThresholdCanonical)&&(identical(other.displayQuantity, displayQuantity) || other.displayQuantity == displayQuantity)&&(identical(other.displayUnit, displayUnit) || other.displayUnit == displayUnit)&&(identical(other.isLow, isLow) || other.isLow == isLow)&&(identical(other.isEmpty, isEmpty) || other.isEmpty == isEmpty)&&(identical(other.dimension, dimension) || other.dimension == dimension)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,employeeId,productId,product,quantityCanonical,restockThresholdCanonical,displayQuantity,displayUnit,isLow,isEmpty,dimension,createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,employeeId,productId,product,quantityCanonical,restockThresholdCanonical,displayQuantity,displayUnit,isLow,isEmpty,dimension,createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'HouseholdStockItem(id: $id, employeeId: $employeeId, productId: $productId, product: $product, quantityCanonical: $quantityCanonical, restockThresholdCanonical: $restockThresholdCanonical, displayQuantity: $displayQuantity, displayUnit: $displayUnit, isLow: $isLow, isEmpty: $isEmpty, dimension: $dimension, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'HouseholdStockItem(id: $id, employeeId: $employeeId, productId: $productId, product: $product, quantityCanonical: $quantityCanonical, restockThresholdCanonical: $restockThresholdCanonical, displayQuantity: $displayQuantity, displayUnit: $displayUnit, isLow: $isLow, isEmpty: $isEmpty, dimension: $dimension, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -5745,16 +5879,21 @@ $CookMealResultCopyWith<CookMealResult> get copyWith => _$CookMealResultCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CookMealResult&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.mealPlanItemId, mealPlanItemId) || other.mealPlanItemId == mealPlanItemId)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&const DeepCollectionEquality().equals(other.restockAlerts, restockAlerts)&&const DeepCollectionEquality().equals(other.updatedStock, updatedStock));
+  final _this = this as CookMealResult;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CookMealResult&&(identical(other.recipe, _this.recipe) || other.recipe == _this.recipe)&&(identical(other.mealPlanItemId, _this.mealPlanItemId) || other.mealPlanItemId == _this.mealPlanItemId)&&(identical(other.servings, _this.servings) || other.servings == _this.servings)&&(identical(other.nutrition, _this.nutrition) || other.nutrition == _this.nutrition)&&(identical(other.cookedAt, _this.cookedAt) || other.cookedAt == _this.cookedAt)&&const DeepCollectionEquality().equals(other.restockAlerts, _this.restockAlerts)&&const DeepCollectionEquality().equals(other.updatedStock, _this.updatedStock));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,recipe,mealPlanItemId,servings,nutrition,cookedAt,const DeepCollectionEquality().hash(restockAlerts),const DeepCollectionEquality().hash(updatedStock));
+int get hashCode {
+  final _this = this as CookMealResult;
+  return Object.hash(runtimeType,_this.recipe,_this.mealPlanItemId,_this.servings,_this.nutrition,_this.cookedAt,const DeepCollectionEquality().hash(_this.restockAlerts),const DeepCollectionEquality().hash(_this.updatedStock));
+}
 
 @override
 String toString() {
-  return 'CookMealResult(recipe: $recipe, mealPlanItemId: $mealPlanItemId, servings: $servings, nutrition: $nutrition, cookedAt: $cookedAt, restockAlerts: $restockAlerts, updatedStock: $updatedStock)';
+  final _this = this as CookMealResult;
+  return 'CookMealResult(recipe: ${_this.recipe}, mealPlanItemId: ${_this.mealPlanItemId}, servings: ${_this.servings}, nutrition: ${_this.nutrition}, cookedAt: ${_this.cookedAt}, restockAlerts: ${_this.restockAlerts}, updatedStock: ${_this.updatedStock})';
 }
 
 
@@ -5783,7 +5922,7 @@ class _$CookMealResultCopyWithImpl<$Res>
 /// Create a copy of CookMealResult
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? recipe = null,Object? mealPlanItemId = freezed,Object? servings = null,Object? nutrition = null,Object? cookedAt = null,Object? restockAlerts = null,Object? updatedStock = null,}) {
-  return _then(_self.copyWith(
+  return _then(CookMealResult(
 recipe: null == recipe ? _self.recipe : recipe // ignore: cast_nullable_to_non_nullable
 as RecipeDetail,mealPlanItemId: freezed == mealPlanItemId ? _self.mealPlanItemId : mealPlanItemId // ignore: cast_nullable_to_non_nullable
 as String?,servings: null == servings ? _self.servings : servings // ignore: cast_nullable_to_non_nullable
@@ -5950,7 +6089,7 @@ return $default(_that.recipe,_that.mealPlanItemId,_that.servings,_that.nutrition
 @JsonSerializable()
 
 class _CookMealResult implements CookMealResult {
-  const _CookMealResult({required this.recipe, this.mealPlanItemId, this.servings = 1, this.nutrition = const CanonicalNutrition(), required this.cookedAt, final  List<RestockAlert> restockAlerts = const <RestockAlert>[], final  List<HouseholdStockItem> updatedStock = const <HouseholdStockItem>[]}): _restockAlerts = restockAlerts,_updatedStock = updatedStock;
+  const _CookMealResult({required this.recipe, this.mealPlanItemId, this.servings = 1, this.nutrition = const CanonicalNutrition(), required this.cookedAt,  List<RestockAlert> restockAlerts = const <RestockAlert>[],  List<HouseholdStockItem> updatedStock = const <HouseholdStockItem>[]}): _restockAlerts = restockAlerts,_updatedStock = updatedStock;
   factory _CookMealResult.fromJson(Map<String, dynamic> json) => _$CookMealResultFromJson(json);
 
 @override final  RecipeDetail recipe;
@@ -5986,16 +6125,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CookMealResult&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.mealPlanItemId, mealPlanItemId) || other.mealPlanItemId == mealPlanItemId)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&const DeepCollectionEquality().equals(other._restockAlerts, _restockAlerts)&&const DeepCollectionEquality().equals(other._updatedStock, _updatedStock));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CookMealResult&&(identical(other.recipe, recipe) || other.recipe == recipe)&&(identical(other.mealPlanItemId, mealPlanItemId) || other.mealPlanItemId == mealPlanItemId)&&(identical(other.servings, servings) || other.servings == servings)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&const DeepCollectionEquality().equals(other.restockAlerts, _restockAlerts)&&const DeepCollectionEquality().equals(other.updatedStock, _updatedStock));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,recipe,mealPlanItemId,servings,nutrition,cookedAt,const DeepCollectionEquality().hash(_restockAlerts),const DeepCollectionEquality().hash(_updatedStock));
+int get hashCode {
+    return Object.hash(runtimeType,recipe,mealPlanItemId,servings,nutrition,cookedAt,const DeepCollectionEquality().hash(_restockAlerts),const DeepCollectionEquality().hash(_updatedStock));
+}
 
 @override
 String toString() {
-  return 'CookMealResult(recipe: $recipe, mealPlanItemId: $mealPlanItemId, servings: $servings, nutrition: $nutrition, cookedAt: $cookedAt, restockAlerts: $restockAlerts, updatedStock: $updatedStock)';
+    return 'CookMealResult(recipe: $recipe, mealPlanItemId: $mealPlanItemId, servings: $servings, nutrition: $nutrition, cookedAt: $cookedAt, restockAlerts: $restockAlerts, updatedStock: $updatedStock)';
 }
 
 
@@ -6074,16 +6215,21 @@ $ReplenishmentLineCopyWith<ReplenishmentLine> get copyWith => _$ReplenishmentLin
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReplenishmentLine&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.neededCanonical, neededCanonical) || other.neededCanonical == neededCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.shortfallCanonical, shortfallCanonical) || other.shortfallCanonical == shortfallCanonical)&&(identical(other.daysUntilEmpty, daysUntilEmpty) || other.daysUntilEmpty == daysUntilEmpty)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.suggestedPackQuantity, suggestedPackQuantity) || other.suggestedPackQuantity == suggestedPackQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+  final _this = this as ReplenishmentLine;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReplenishmentLine&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.productName, _this.productName) || other.productName == _this.productName)&&(identical(other.productImageUrl, _this.productImageUrl) || other.productImageUrl == _this.productImageUrl)&&(identical(other.neededCanonical, _this.neededCanonical) || other.neededCanonical == _this.neededCanonical)&&(identical(other.haveCanonical, _this.haveCanonical) || other.haveCanonical == _this.haveCanonical)&&(identical(other.shortfallCanonical, _this.shortfallCanonical) || other.shortfallCanonical == _this.shortfallCanonical)&&(identical(other.daysUntilEmpty, _this.daysUntilEmpty) || other.daysUntilEmpty == _this.daysUntilEmpty)&&(identical(other.suggestedPackId, _this.suggestedPackId) || other.suggestedPackId == _this.suggestedPackId)&&(identical(other.suggestedPackLabel, _this.suggestedPackLabel) || other.suggestedPackLabel == _this.suggestedPackLabel)&&(identical(other.suggestedPackQuantity, _this.suggestedPackQuantity) || other.suggestedPackQuantity == _this.suggestedPackQuantity)&&(identical(other.unitPriceKobo, _this.unitPriceKobo) || other.unitPriceKobo == _this.unitPriceKobo)&&(identical(other.lineTotalKobo, _this.lineTotalKobo) || other.lineTotalKobo == _this.lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,productId,productName,productImageUrl,neededCanonical,haveCanonical,shortfallCanonical,daysUntilEmpty,suggestedPackId,suggestedPackLabel,suggestedPackQuantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+  final _this = this as ReplenishmentLine;
+  return Object.hash(runtimeType,_this.productId,_this.productName,_this.productImageUrl,_this.neededCanonical,_this.haveCanonical,_this.shortfallCanonical,_this.daysUntilEmpty,_this.suggestedPackId,_this.suggestedPackLabel,_this.suggestedPackQuantity,_this.unitPriceKobo,_this.lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'ReplenishmentLine(productId: $productId, productName: $productName, productImageUrl: $productImageUrl, neededCanonical: $neededCanonical, haveCanonical: $haveCanonical, shortfallCanonical: $shortfallCanonical, daysUntilEmpty: $daysUntilEmpty, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, suggestedPackQuantity: $suggestedPackQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+  final _this = this as ReplenishmentLine;
+  return 'ReplenishmentLine(productId: ${_this.productId}, productName: ${_this.productName}, productImageUrl: ${_this.productImageUrl}, neededCanonical: ${_this.neededCanonical}, haveCanonical: ${_this.haveCanonical}, shortfallCanonical: ${_this.shortfallCanonical}, daysUntilEmpty: ${_this.daysUntilEmpty}, suggestedPackId: ${_this.suggestedPackId}, suggestedPackLabel: ${_this.suggestedPackLabel}, suggestedPackQuantity: ${_this.suggestedPackQuantity}, unitPriceKobo: ${_this.unitPriceKobo}, lineTotalKobo: ${_this.lineTotalKobo})';
 }
 
 
@@ -6112,7 +6258,7 @@ class _$ReplenishmentLineCopyWithImpl<$Res>
 /// Create a copy of ReplenishmentLine
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? productId = null,Object? productName = null,Object? productImageUrl = null,Object? neededCanonical = null,Object? haveCanonical = null,Object? shortfallCanonical = null,Object? daysUntilEmpty = freezed,Object? suggestedPackId = freezed,Object? suggestedPackLabel = freezed,Object? suggestedPackQuantity = null,Object? unitPriceKobo = freezed,Object? lineTotalKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(ReplenishmentLine(
 productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,productName: null == productName ? _self.productName : productName // ignore: cast_nullable_to_non_nullable
 as String,productImageUrl: null == productImageUrl ? _self.productImageUrl : productImageUrl // ignore: cast_nullable_to_non_nullable
@@ -6295,16 +6441,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReplenishmentLine&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.neededCanonical, neededCanonical) || other.neededCanonical == neededCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.shortfallCanonical, shortfallCanonical) || other.shortfallCanonical == shortfallCanonical)&&(identical(other.daysUntilEmpty, daysUntilEmpty) || other.daysUntilEmpty == daysUntilEmpty)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.suggestedPackQuantity, suggestedPackQuantity) || other.suggestedPackQuantity == suggestedPackQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReplenishmentLine&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.productName, productName) || other.productName == productName)&&(identical(other.productImageUrl, productImageUrl) || other.productImageUrl == productImageUrl)&&(identical(other.neededCanonical, neededCanonical) || other.neededCanonical == neededCanonical)&&(identical(other.haveCanonical, haveCanonical) || other.haveCanonical == haveCanonical)&&(identical(other.shortfallCanonical, shortfallCanonical) || other.shortfallCanonical == shortfallCanonical)&&(identical(other.daysUntilEmpty, daysUntilEmpty) || other.daysUntilEmpty == daysUntilEmpty)&&(identical(other.suggestedPackId, suggestedPackId) || other.suggestedPackId == suggestedPackId)&&(identical(other.suggestedPackLabel, suggestedPackLabel) || other.suggestedPackLabel == suggestedPackLabel)&&(identical(other.suggestedPackQuantity, suggestedPackQuantity) || other.suggestedPackQuantity == suggestedPackQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,productId,productName,productImageUrl,neededCanonical,haveCanonical,shortfallCanonical,daysUntilEmpty,suggestedPackId,suggestedPackLabel,suggestedPackQuantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+    return Object.hash(runtimeType,productId,productName,productImageUrl,neededCanonical,haveCanonical,shortfallCanonical,daysUntilEmpty,suggestedPackId,suggestedPackLabel,suggestedPackQuantity,unitPriceKobo,lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'ReplenishmentLine(productId: $productId, productName: $productName, productImageUrl: $productImageUrl, neededCanonical: $neededCanonical, haveCanonical: $haveCanonical, shortfallCanonical: $shortfallCanonical, daysUntilEmpty: $daysUntilEmpty, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, suggestedPackQuantity: $suggestedPackQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+    return 'ReplenishmentLine(productId: $productId, productName: $productName, productImageUrl: $productImageUrl, neededCanonical: $neededCanonical, haveCanonical: $haveCanonical, shortfallCanonical: $shortfallCanonical, daysUntilEmpty: $daysUntilEmpty, suggestedPackId: $suggestedPackId, suggestedPackLabel: $suggestedPackLabel, suggestedPackQuantity: $suggestedPackQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
 }
 
 
@@ -6370,16 +6518,21 @@ $ReplenishmentSuggestionCopyWith<ReplenishmentSuggestion> get copyWith => _$Repl
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReplenishmentSuggestion&&(identical(other.minOrderKobo, minOrderKobo) || other.minOrderKobo == minOrderKobo)&&(identical(other.requiredTotalKobo, requiredTotalKobo) || other.requiredTotalKobo == requiredTotalKobo)&&(identical(other.recommendedTotalKobo, recommendedTotalKobo) || other.recommendedTotalKobo == recommendedTotalKobo)&&(identical(other.meetsMinimum, meetsMinimum) || other.meetsMinimum == meetsMinimum)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.lines, lines)&&const DeepCollectionEquality().equals(other.topUpLines, topUpLines));
+  final _this = this as ReplenishmentSuggestion;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReplenishmentSuggestion&&(identical(other.minOrderKobo, _this.minOrderKobo) || other.minOrderKobo == _this.minOrderKobo)&&(identical(other.requiredTotalKobo, _this.requiredTotalKobo) || other.requiredTotalKobo == _this.requiredTotalKobo)&&(identical(other.recommendedTotalKobo, _this.recommendedTotalKobo) || other.recommendedTotalKobo == _this.recommendedTotalKobo)&&(identical(other.meetsMinimum, _this.meetsMinimum) || other.meetsMinimum == _this.meetsMinimum)&&(identical(other.message, _this.message) || other.message == _this.message)&&const DeepCollectionEquality().equals(other.lines, _this.lines)&&const DeepCollectionEquality().equals(other.topUpLines, _this.topUpLines));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,minOrderKobo,requiredTotalKobo,recommendedTotalKobo,meetsMinimum,message,const DeepCollectionEquality().hash(lines),const DeepCollectionEquality().hash(topUpLines));
+int get hashCode {
+  final _this = this as ReplenishmentSuggestion;
+  return Object.hash(runtimeType,_this.minOrderKobo,_this.requiredTotalKobo,_this.recommendedTotalKobo,_this.meetsMinimum,_this.message,const DeepCollectionEquality().hash(_this.lines),const DeepCollectionEquality().hash(_this.topUpLines));
+}
 
 @override
 String toString() {
-  return 'ReplenishmentSuggestion(minOrderKobo: $minOrderKobo, requiredTotalKobo: $requiredTotalKobo, recommendedTotalKobo: $recommendedTotalKobo, meetsMinimum: $meetsMinimum, message: $message, lines: $lines, topUpLines: $topUpLines)';
+  final _this = this as ReplenishmentSuggestion;
+  return 'ReplenishmentSuggestion(minOrderKobo: ${_this.minOrderKobo}, requiredTotalKobo: ${_this.requiredTotalKobo}, recommendedTotalKobo: ${_this.recommendedTotalKobo}, meetsMinimum: ${_this.meetsMinimum}, message: ${_this.message}, lines: ${_this.lines}, topUpLines: ${_this.topUpLines})';
 }
 
 
@@ -6408,7 +6561,7 @@ class _$ReplenishmentSuggestionCopyWithImpl<$Res>
 /// Create a copy of ReplenishmentSuggestion
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? minOrderKobo = null,Object? requiredTotalKobo = null,Object? recommendedTotalKobo = null,Object? meetsMinimum = null,Object? message = null,Object? lines = null,Object? topUpLines = null,}) {
-  return _then(_self.copyWith(
+  return _then(ReplenishmentSuggestion(
 minOrderKobo: null == minOrderKobo ? _self.minOrderKobo : minOrderKobo // ignore: cast_nullable_to_non_nullable
 as int,requiredTotalKobo: null == requiredTotalKobo ? _self.requiredTotalKobo : requiredTotalKobo // ignore: cast_nullable_to_non_nullable
 as int,recommendedTotalKobo: null == recommendedTotalKobo ? _self.recommendedTotalKobo : recommendedTotalKobo // ignore: cast_nullable_to_non_nullable
@@ -6557,7 +6710,7 @@ return $default(_that.minOrderKobo,_that.requiredTotalKobo,_that.recommendedTota
 @JsonSerializable()
 
 class _ReplenishmentSuggestion implements ReplenishmentSuggestion {
-  const _ReplenishmentSuggestion({required this.minOrderKobo, required this.requiredTotalKobo, required this.recommendedTotalKobo, required this.meetsMinimum, required this.message, final  List<ReplenishmentLine> lines = const <ReplenishmentLine>[], final  List<ReplenishmentLine> topUpLines = const <ReplenishmentLine>[]}): _lines = lines,_topUpLines = topUpLines;
+  const _ReplenishmentSuggestion({required this.minOrderKobo, required this.requiredTotalKobo, required this.recommendedTotalKobo, required this.meetsMinimum, required this.message,  List<ReplenishmentLine> lines = const <ReplenishmentLine>[],  List<ReplenishmentLine> topUpLines = const <ReplenishmentLine>[]}): _lines = lines,_topUpLines = topUpLines;
   factory _ReplenishmentSuggestion.fromJson(Map<String, dynamic> json) => _$ReplenishmentSuggestionFromJson(json);
 
 @override final  int minOrderKobo;
@@ -6593,16 +6746,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReplenishmentSuggestion&&(identical(other.minOrderKobo, minOrderKobo) || other.minOrderKobo == minOrderKobo)&&(identical(other.requiredTotalKobo, requiredTotalKobo) || other.requiredTotalKobo == requiredTotalKobo)&&(identical(other.recommendedTotalKobo, recommendedTotalKobo) || other.recommendedTotalKobo == recommendedTotalKobo)&&(identical(other.meetsMinimum, meetsMinimum) || other.meetsMinimum == meetsMinimum)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other._lines, _lines)&&const DeepCollectionEquality().equals(other._topUpLines, _topUpLines));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReplenishmentSuggestion&&(identical(other.minOrderKobo, minOrderKobo) || other.minOrderKobo == minOrderKobo)&&(identical(other.requiredTotalKobo, requiredTotalKobo) || other.requiredTotalKobo == requiredTotalKobo)&&(identical(other.recommendedTotalKobo, recommendedTotalKobo) || other.recommendedTotalKobo == recommendedTotalKobo)&&(identical(other.meetsMinimum, meetsMinimum) || other.meetsMinimum == meetsMinimum)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.lines, _lines)&&const DeepCollectionEquality().equals(other.topUpLines, _topUpLines));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,minOrderKobo,requiredTotalKobo,recommendedTotalKobo,meetsMinimum,message,const DeepCollectionEquality().hash(_lines),const DeepCollectionEquality().hash(_topUpLines));
+int get hashCode {
+    return Object.hash(runtimeType,minOrderKobo,requiredTotalKobo,recommendedTotalKobo,meetsMinimum,message,const DeepCollectionEquality().hash(_lines),const DeepCollectionEquality().hash(_topUpLines));
+}
 
 @override
 String toString() {
-  return 'ReplenishmentSuggestion(minOrderKobo: $minOrderKobo, requiredTotalKobo: $requiredTotalKobo, recommendedTotalKobo: $recommendedTotalKobo, meetsMinimum: $meetsMinimum, message: $message, lines: $lines, topUpLines: $topUpLines)';
+    return 'ReplenishmentSuggestion(minOrderKobo: $minOrderKobo, requiredTotalKobo: $requiredTotalKobo, recommendedTotalKobo: $recommendedTotalKobo, meetsMinimum: $meetsMinimum, message: $message, lines: $lines, topUpLines: $topUpLines)';
 }
 
 
@@ -6663,16 +6818,21 @@ $ProgressCheckpointCopyWith<ProgressCheckpoint> get copyWith => _$ProgressCheckp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProgressCheckpoint&&(identical(other.id, id) || other.id == id)&&(identical(other.metricKey, metricKey) || other.metricKey == metricKey)&&(identical(other.value, value) || other.value == value)&&(identical(other.unitLabel, unitLabel) || other.unitLabel == unitLabel)&&(identical(other.recordedAt, recordedAt) || other.recordedAt == recordedAt)&&(identical(other.note, note) || other.note == note)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as ProgressCheckpoint;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProgressCheckpoint&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.metricKey, _this.metricKey) || other.metricKey == _this.metricKey)&&(identical(other.value, _this.value) || other.value == _this.value)&&(identical(other.unitLabel, _this.unitLabel) || other.unitLabel == _this.unitLabel)&&(identical(other.recordedAt, _this.recordedAt) || other.recordedAt == _this.recordedAt)&&(identical(other.note, _this.note) || other.note == _this.note)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,metricKey,value,unitLabel,recordedAt,note,createdAt);
+int get hashCode {
+  final _this = this as ProgressCheckpoint;
+  return Object.hash(runtimeType,_this.id,_this.metricKey,_this.value,_this.unitLabel,_this.recordedAt,_this.note,_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'ProgressCheckpoint(id: $id, metricKey: $metricKey, value: $value, unitLabel: $unitLabel, recordedAt: $recordedAt, note: $note, createdAt: $createdAt)';
+  final _this = this as ProgressCheckpoint;
+  return 'ProgressCheckpoint(id: ${_this.id}, metricKey: ${_this.metricKey}, value: ${_this.value}, unitLabel: ${_this.unitLabel}, recordedAt: ${_this.recordedAt}, note: ${_this.note}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -6701,7 +6861,7 @@ class _$ProgressCheckpointCopyWithImpl<$Res>
 /// Create a copy of ProgressCheckpoint
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? metricKey = null,Object? value = null,Object? unitLabel = null,Object? recordedAt = null,Object? note = freezed,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(ProgressCheckpoint(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,metricKey: null == metricKey ? _self.metricKey : metricKey // ignore: cast_nullable_to_non_nullable
 as String,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
@@ -6874,16 +7034,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProgressCheckpoint&&(identical(other.id, id) || other.id == id)&&(identical(other.metricKey, metricKey) || other.metricKey == metricKey)&&(identical(other.value, value) || other.value == value)&&(identical(other.unitLabel, unitLabel) || other.unitLabel == unitLabel)&&(identical(other.recordedAt, recordedAt) || other.recordedAt == recordedAt)&&(identical(other.note, note) || other.note == note)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProgressCheckpoint&&(identical(other.id, id) || other.id == id)&&(identical(other.metricKey, metricKey) || other.metricKey == metricKey)&&(identical(other.value, value) || other.value == value)&&(identical(other.unitLabel, unitLabel) || other.unitLabel == unitLabel)&&(identical(other.recordedAt, recordedAt) || other.recordedAt == recordedAt)&&(identical(other.note, note) || other.note == note)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,metricKey,value,unitLabel,recordedAt,note,createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,metricKey,value,unitLabel,recordedAt,note,createdAt);
+}
 
 @override
 String toString() {
-  return 'ProgressCheckpoint(id: $id, metricKey: $metricKey, value: $value, unitLabel: $unitLabel, recordedAt: $recordedAt, note: $note, createdAt: $createdAt)';
+    return 'ProgressCheckpoint(id: $id, metricKey: $metricKey, value: $value, unitLabel: $unitLabel, recordedAt: $recordedAt, note: $note, createdAt: $createdAt)';
 }
 
 
@@ -6944,16 +7106,21 @@ $NutrientProgressCopyWith<NutrientProgress> get copyWith => _$NutrientProgressCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutrientProgress&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.target, target) || other.target == target)&&(identical(other.percent, percent) || other.percent == percent));
+  final _this = this as NutrientProgress;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutrientProgress&&(identical(other.consumed, _this.consumed) || other.consumed == _this.consumed)&&(identical(other.target, _this.target) || other.target == _this.target)&&(identical(other.percent, _this.percent) || other.percent == _this.percent));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,consumed,target,percent);
+int get hashCode {
+  final _this = this as NutrientProgress;
+  return Object.hash(runtimeType,_this.consumed,_this.target,_this.percent);
+}
 
 @override
 String toString() {
-  return 'NutrientProgress(consumed: $consumed, target: $target, percent: $percent)';
+  final _this = this as NutrientProgress;
+  return 'NutrientProgress(consumed: ${_this.consumed}, target: ${_this.target}, percent: ${_this.percent})';
 }
 
 
@@ -6982,7 +7149,7 @@ class _$NutrientProgressCopyWithImpl<$Res>
 /// Create a copy of NutrientProgress
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? consumed = null,Object? target = null,Object? percent = null,}) {
-  return _then(_self.copyWith(
+  return _then(NutrientProgress(
 consumed: null == consumed ? _self.consumed : consumed // ignore: cast_nullable_to_non_nullable
 as int,target: null == target ? _self.target : target // ignore: cast_nullable_to_non_nullable
 as int,percent: null == percent ? _self.percent : percent // ignore: cast_nullable_to_non_nullable
@@ -7147,16 +7314,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutrientProgress&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.target, target) || other.target == target)&&(identical(other.percent, percent) || other.percent == percent));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutrientProgress&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.target, target) || other.target == target)&&(identical(other.percent, percent) || other.percent == percent));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,consumed,target,percent);
+int get hashCode {
+    return Object.hash(runtimeType,consumed,target,percent);
+}
 
 @override
 String toString() {
-  return 'NutrientProgress(consumed: $consumed, target: $target, percent: $percent)';
+    return 'NutrientProgress(consumed: $consumed, target: $target, percent: $percent)';
 }
 
 
@@ -7213,16 +7382,21 @@ $NutritionProgressTotalsCopyWith<NutritionProgressTotals> get copyWith => _$Nutr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressTotals&&(identical(other.energyKcal, energyKcal) || other.energyKcal == energyKcal)&&(identical(other.proteinMg, proteinMg) || other.proteinMg == proteinMg)&&(identical(other.carbsMg, carbsMg) || other.carbsMg == carbsMg)&&(identical(other.fatMg, fatMg) || other.fatMg == fatMg)&&(identical(other.fiberMg, fiberMg) || other.fiberMg == fiberMg)&&(identical(other.sugarMg, sugarMg) || other.sugarMg == sugarMg)&&(identical(other.sodiumMg, sodiumMg) || other.sodiumMg == sodiumMg)&&(identical(other.ironUg, ironUg) || other.ironUg == ironUg));
+  final _this = this as NutritionProgressTotals;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressTotals&&(identical(other.energyKcal, _this.energyKcal) || other.energyKcal == _this.energyKcal)&&(identical(other.proteinMg, _this.proteinMg) || other.proteinMg == _this.proteinMg)&&(identical(other.carbsMg, _this.carbsMg) || other.carbsMg == _this.carbsMg)&&(identical(other.fatMg, _this.fatMg) || other.fatMg == _this.fatMg)&&(identical(other.fiberMg, _this.fiberMg) || other.fiberMg == _this.fiberMg)&&(identical(other.sugarMg, _this.sugarMg) || other.sugarMg == _this.sugarMg)&&(identical(other.sodiumMg, _this.sodiumMg) || other.sodiumMg == _this.sodiumMg)&&(identical(other.ironUg, _this.ironUg) || other.ironUg == _this.ironUg));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,energyKcal,proteinMg,carbsMg,fatMg,fiberMg,sugarMg,sodiumMg,ironUg);
+int get hashCode {
+  final _this = this as NutritionProgressTotals;
+  return Object.hash(runtimeType,_this.energyKcal,_this.proteinMg,_this.carbsMg,_this.fatMg,_this.fiberMg,_this.sugarMg,_this.sodiumMg,_this.ironUg);
+}
 
 @override
 String toString() {
-  return 'NutritionProgressTotals(energyKcal: $energyKcal, proteinMg: $proteinMg, carbsMg: $carbsMg, fatMg: $fatMg, fiberMg: $fiberMg, sugarMg: $sugarMg, sodiumMg: $sodiumMg, ironUg: $ironUg)';
+  final _this = this as NutritionProgressTotals;
+  return 'NutritionProgressTotals(energyKcal: ${_this.energyKcal}, proteinMg: ${_this.proteinMg}, carbsMg: ${_this.carbsMg}, fatMg: ${_this.fatMg}, fiberMg: ${_this.fiberMg}, sugarMg: ${_this.sugarMg}, sodiumMg: ${_this.sodiumMg}, ironUg: ${_this.ironUg})';
 }
 
 
@@ -7251,7 +7425,7 @@ class _$NutritionProgressTotalsCopyWithImpl<$Res>
 /// Create a copy of NutritionProgressTotals
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? energyKcal = null,Object? proteinMg = null,Object? carbsMg = null,Object? fatMg = null,Object? fiberMg = null,Object? sugarMg = null,Object? sodiumMg = null,Object? ironUg = null,}) {
-  return _then(_self.copyWith(
+  return _then(NutritionProgressTotals(
 energyKcal: null == energyKcal ? _self.energyKcal : energyKcal // ignore: cast_nullable_to_non_nullable
 as NutrientProgress,proteinMg: null == proteinMg ? _self.proteinMg : proteinMg // ignore: cast_nullable_to_non_nullable
 as NutrientProgress,carbsMg: null == carbsMg ? _self.carbsMg : carbsMg // ignore: cast_nullable_to_non_nullable
@@ -7498,16 +7672,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressTotals&&(identical(other.energyKcal, energyKcal) || other.energyKcal == energyKcal)&&(identical(other.proteinMg, proteinMg) || other.proteinMg == proteinMg)&&(identical(other.carbsMg, carbsMg) || other.carbsMg == carbsMg)&&(identical(other.fatMg, fatMg) || other.fatMg == fatMg)&&(identical(other.fiberMg, fiberMg) || other.fiberMg == fiberMg)&&(identical(other.sugarMg, sugarMg) || other.sugarMg == sugarMg)&&(identical(other.sodiumMg, sodiumMg) || other.sodiumMg == sodiumMg)&&(identical(other.ironUg, ironUg) || other.ironUg == ironUg));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressTotals&&(identical(other.energyKcal, energyKcal) || other.energyKcal == energyKcal)&&(identical(other.proteinMg, proteinMg) || other.proteinMg == proteinMg)&&(identical(other.carbsMg, carbsMg) || other.carbsMg == carbsMg)&&(identical(other.fatMg, fatMg) || other.fatMg == fatMg)&&(identical(other.fiberMg, fiberMg) || other.fiberMg == fiberMg)&&(identical(other.sugarMg, sugarMg) || other.sugarMg == sugarMg)&&(identical(other.sodiumMg, sodiumMg) || other.sodiumMg == sodiumMg)&&(identical(other.ironUg, ironUg) || other.ironUg == ironUg));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,energyKcal,proteinMg,carbsMg,fatMg,fiberMg,sugarMg,sodiumMg,ironUg);
+int get hashCode {
+    return Object.hash(runtimeType,energyKcal,proteinMg,carbsMg,fatMg,fiberMg,sugarMg,sodiumMg,ironUg);
+}
 
 @override
 String toString() {
-  return 'NutritionProgressTotals(energyKcal: $energyKcal, proteinMg: $proteinMg, carbsMg: $carbsMg, fatMg: $fatMg, fiberMg: $fiberMg, sugarMg: $sugarMg, sodiumMg: $sodiumMg, ironUg: $ironUg)';
+    return 'NutritionProgressTotals(energyKcal: $energyKcal, proteinMg: $proteinMg, carbsMg: $carbsMg, fatMg: $fatMg, fiberMg: $fiberMg, sugarMg: $sugarMg, sodiumMg: $sodiumMg, ironUg: $ironUg)';
 }
 
 
@@ -7641,16 +7817,21 @@ $NutritionProgressDayCopyWith<NutritionProgressDay> get copyWith => _$NutritionP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressDay&&(identical(other.day, day) || other.day == day)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.cookedCount, cookedCount) || other.cookedCount == cookedCount));
+  final _this = this as NutritionProgressDay;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressDay&&(identical(other.day, _this.day) || other.day == _this.day)&&(identical(other.consumed, _this.consumed) || other.consumed == _this.consumed)&&(identical(other.cookedCount, _this.cookedCount) || other.cookedCount == _this.cookedCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,day,consumed,cookedCount);
+int get hashCode {
+  final _this = this as NutritionProgressDay;
+  return Object.hash(runtimeType,_this.day,_this.consumed,_this.cookedCount);
+}
 
 @override
 String toString() {
-  return 'NutritionProgressDay(day: $day, consumed: $consumed, cookedCount: $cookedCount)';
+  final _this = this as NutritionProgressDay;
+  return 'NutritionProgressDay(day: ${_this.day}, consumed: ${_this.consumed}, cookedCount: ${_this.cookedCount})';
 }
 
 
@@ -7679,7 +7860,7 @@ class _$NutritionProgressDayCopyWithImpl<$Res>
 /// Create a copy of NutritionProgressDay
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? day = null,Object? consumed = null,Object? cookedCount = null,}) {
-  return _then(_self.copyWith(
+  return _then(NutritionProgressDay(
 day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nullable
 as String,consumed: null == consumed ? _self.consumed : consumed // ignore: cast_nullable_to_non_nullable
 as CanonicalNutrition,cookedCount: null == cookedCount ? _self.cookedCount : cookedCount // ignore: cast_nullable_to_non_nullable
@@ -7853,16 +8034,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressDay&&(identical(other.day, day) || other.day == day)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.cookedCount, cookedCount) || other.cookedCount == cookedCount));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressDay&&(identical(other.day, day) || other.day == day)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.cookedCount, cookedCount) || other.cookedCount == cookedCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,day,consumed,cookedCount);
+int get hashCode {
+    return Object.hash(runtimeType,day,consumed,cookedCount);
+}
 
 @override
 String toString() {
-  return 'NutritionProgressDay(day: $day, consumed: $consumed, cookedCount: $cookedCount)';
+    return 'NutritionProgressDay(day: $day, consumed: $consumed, cookedCount: $cookedCount)';
 }
 
 
@@ -7928,16 +8111,21 @@ $CookedMealSummaryCopyWith<CookedMealSummary> get copyWith => _$CookedMealSummar
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CookedMealSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition));
+  final _this = this as CookedMealSummary;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CookedMealSummary&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.recipeId, _this.recipeId) || other.recipeId == _this.recipeId)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.mealSlot, _this.mealSlot) || other.mealSlot == _this.mealSlot)&&(identical(other.cookedAt, _this.cookedAt) || other.cookedAt == _this.cookedAt)&&(identical(other.nutrition, _this.nutrition) || other.nutrition == _this.nutrition));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,recipeId,title,mealSlot,cookedAt,nutrition);
+int get hashCode {
+  final _this = this as CookedMealSummary;
+  return Object.hash(runtimeType,_this.id,_this.recipeId,_this.title,_this.mealSlot,_this.cookedAt,_this.nutrition);
+}
 
 @override
 String toString() {
-  return 'CookedMealSummary(id: $id, recipeId: $recipeId, title: $title, mealSlot: $mealSlot, cookedAt: $cookedAt, nutrition: $nutrition)';
+  final _this = this as CookedMealSummary;
+  return 'CookedMealSummary(id: ${_this.id}, recipeId: ${_this.recipeId}, title: ${_this.title}, mealSlot: ${_this.mealSlot}, cookedAt: ${_this.cookedAt}, nutrition: ${_this.nutrition})';
 }
 
 
@@ -7966,7 +8154,7 @@ class _$CookedMealSummaryCopyWithImpl<$Res>
 /// Create a copy of CookedMealSummary
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? recipeId = null,Object? title = null,Object? mealSlot = null,Object? cookedAt = null,Object? nutrition = null,}) {
-  return _then(_self.copyWith(
+  return _then(CookedMealSummary(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,recipeId: null == recipeId ? _self.recipeId : recipeId // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -8146,16 +8334,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CookedMealSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CookedMealSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.recipeId, recipeId) || other.recipeId == recipeId)&&(identical(other.title, title) || other.title == title)&&(identical(other.mealSlot, mealSlot) || other.mealSlot == mealSlot)&&(identical(other.cookedAt, cookedAt) || other.cookedAt == cookedAt)&&(identical(other.nutrition, nutrition) || other.nutrition == nutrition));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,recipeId,title,mealSlot,cookedAt,nutrition);
+int get hashCode {
+    return Object.hash(runtimeType,id,recipeId,title,mealSlot,cookedAt,nutrition);
+}
 
 @override
 String toString() {
-  return 'CookedMealSummary(id: $id, recipeId: $recipeId, title: $title, mealSlot: $mealSlot, cookedAt: $cookedAt, nutrition: $nutrition)';
+    return 'CookedMealSummary(id: $id, recipeId: $recipeId, title: $title, mealSlot: $mealSlot, cookedAt: $cookedAt, nutrition: $nutrition)';
 }
 
 
@@ -8224,16 +8414,21 @@ $NutritionProgressReportCopyWith<NutritionProgressReport> get copyWith => _$Nutr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressReport&&(identical(other.from, from) || other.from == from)&&(identical(other.to, to) || other.to == to)&&(identical(other.targets, targets) || other.targets == targets)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.totals, totals) || other.totals == totals)&&const DeepCollectionEquality().equals(other.days, days)&&const DeepCollectionEquality().equals(other.meals, meals));
+  final _this = this as NutritionProgressReport;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NutritionProgressReport&&(identical(other.from, _this.from) || other.from == _this.from)&&(identical(other.to, _this.to) || other.to == _this.to)&&(identical(other.targets, _this.targets) || other.targets == _this.targets)&&(identical(other.consumed, _this.consumed) || other.consumed == _this.consumed)&&(identical(other.totals, _this.totals) || other.totals == _this.totals)&&const DeepCollectionEquality().equals(other.days, _this.days)&&const DeepCollectionEquality().equals(other.meals, _this.meals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,from,to,targets,consumed,totals,const DeepCollectionEquality().hash(days),const DeepCollectionEquality().hash(meals));
+int get hashCode {
+  final _this = this as NutritionProgressReport;
+  return Object.hash(runtimeType,_this.from,_this.to,_this.targets,_this.consumed,_this.totals,const DeepCollectionEquality().hash(_this.days),const DeepCollectionEquality().hash(_this.meals));
+}
 
 @override
 String toString() {
-  return 'NutritionProgressReport(from: $from, to: $to, targets: $targets, consumed: $consumed, totals: $totals, days: $days, meals: $meals)';
+  final _this = this as NutritionProgressReport;
+  return 'NutritionProgressReport(from: ${_this.from}, to: ${_this.to}, targets: ${_this.targets}, consumed: ${_this.consumed}, totals: ${_this.totals}, days: ${_this.days}, meals: ${_this.meals})';
 }
 
 
@@ -8262,7 +8457,7 @@ class _$NutritionProgressReportCopyWithImpl<$Res>
 /// Create a copy of NutritionProgressReport
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? from = null,Object? to = null,Object? targets = null,Object? consumed = null,Object? totals = null,Object? days = null,Object? meals = null,}) {
-  return _then(_self.copyWith(
+  return _then(NutritionProgressReport(
 from: null == from ? _self.from : from // ignore: cast_nullable_to_non_nullable
 as String,to: null == to ? _self.to : to // ignore: cast_nullable_to_non_nullable
 as String,targets: null == targets ? _self.targets : targets // ignore: cast_nullable_to_non_nullable
@@ -8438,7 +8633,7 @@ return $default(_that.from,_that.to,_that.targets,_that.consumed,_that.totals,_t
 @JsonSerializable()
 
 class _NutritionProgressReport implements NutritionProgressReport {
-  const _NutritionProgressReport({required this.from, required this.to, this.targets = const CanonicalNutrition(), this.consumed = const CanonicalNutrition(), this.totals = const NutritionProgressTotals(), final  List<NutritionProgressDay> days = const <NutritionProgressDay>[], final  List<CookedMealSummary> meals = const <CookedMealSummary>[]}): _days = days,_meals = meals;
+  const _NutritionProgressReport({required this.from, required this.to, this.targets = const CanonicalNutrition(), this.consumed = const CanonicalNutrition(), this.totals = const NutritionProgressTotals(),  List<NutritionProgressDay> days = const <NutritionProgressDay>[],  List<CookedMealSummary> meals = const <CookedMealSummary>[]}): _days = days,_meals = meals;
   factory _NutritionProgressReport.fromJson(Map<String, dynamic> json) => _$NutritionProgressReportFromJson(json);
 
 @override final  String from;
@@ -8474,16 +8669,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressReport&&(identical(other.from, from) || other.from == from)&&(identical(other.to, to) || other.to == to)&&(identical(other.targets, targets) || other.targets == targets)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.totals, totals) || other.totals == totals)&&const DeepCollectionEquality().equals(other._days, _days)&&const DeepCollectionEquality().equals(other._meals, _meals));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NutritionProgressReport&&(identical(other.from, from) || other.from == from)&&(identical(other.to, to) || other.to == to)&&(identical(other.targets, targets) || other.targets == targets)&&(identical(other.consumed, consumed) || other.consumed == consumed)&&(identical(other.totals, totals) || other.totals == totals)&&const DeepCollectionEquality().equals(other.days, _days)&&const DeepCollectionEquality().equals(other.meals, _meals));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,from,to,targets,consumed,totals,const DeepCollectionEquality().hash(_days),const DeepCollectionEquality().hash(_meals));
+int get hashCode {
+    return Object.hash(runtimeType,from,to,targets,consumed,totals,const DeepCollectionEquality().hash(_days),const DeepCollectionEquality().hash(_meals));
+}
 
 @override
 String toString() {
-  return 'NutritionProgressReport(from: $from, to: $to, targets: $targets, consumed: $consumed, totals: $totals, days: $days, meals: $meals)';
+    return 'NutritionProgressReport(from: $from, to: $to, targets: $targets, consumed: $consumed, totals: $totals, days: $days, meals: $meals)';
 }
 
 

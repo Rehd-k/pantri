@@ -7,6 +7,7 @@ import '../domain/login_request.dart';
 import '../domain/register_employee_request.dart';
 import '../domain/register_logistics_request.dart';
 import '../domain/register_supplier_request.dart';
+import 'social_sign_in_service.dart';
 
 class AuthApi {
   AuthApi(this._dio);
@@ -58,6 +59,51 @@ class AuthApi {
         data: request.toJson(),
       );
       return AuthResponse.fromJson(response.data!);
+    } on DioException catch (e) {
+      throw mapDioError(e);
+    }
+  }
+
+  Future<AuthResponse> socialLogin(SocialCredential credential) async {
+    try {
+      final response = await _dio.post<Map<String, dynamic>>(
+        '/auth/social',
+        data: {
+          'provider': credential.provider.apiValue,
+          'idToken': credential.idToken,
+          if (credential.firstName?.isNotEmpty == true)
+            'firstName': credential.firstName,
+          if (credential.lastName?.isNotEmpty == true)
+            'lastName': credential.lastName,
+        },
+      );
+      return AuthResponse.fromJson(response.data!);
+    } on DioException catch (e) {
+      throw mapDioError(e);
+    }
+  }
+
+  Future<AuthUser> linkEmployer({
+    required String inviteCode,
+    String? phone,
+  }) async {
+    try {
+      final response = await _dio.post<Map<String, dynamic>>(
+        '/employees/me/link-employer',
+        data: {
+          'inviteCode': inviteCode,
+          if (phone != null && phone.isNotEmpty) 'phone': phone,
+        },
+      );
+      return AuthUser.fromJson(response.data!);
+    } on DioException catch (e) {
+      throw mapDioError(e);
+    }
+  }
+
+  Future<void> deleteAccount() async {
+    try {
+      await _dio.delete<void>('/auth/me');
     } on DioException catch (e) {
       throw mapDioError(e);
     }

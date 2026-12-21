@@ -9,6 +9,7 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/utils/money_kobo.dart';
 import '../../../core/widgets/app_button.dart';
 import '../../../core/widgets/app_empty_state.dart';
+import '../../auth/presentation/widgets/link_employer_sheet.dart';
 import '../../cart/domain/cart.dart';
 import '../../cart/providers/cart_notifier.dart';
 import '../data/checkout_repository.dart';
@@ -74,6 +75,13 @@ class _SelectPickupPointScreenState
       Navigator.of(context).popUntil((route) => route.isFirst);
     } catch (e) {
       if (!mounted) return;
+      if (e is ApiException && e.isEmployerLinkRequired) {
+        setState(() => _submitting = false);
+        if (await showLinkEmployerSheet(context) && mounted) {
+          ref.invalidate(employeePickupPointsProvider);
+        }
+        return;
+      }
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(e is ApiException ? e.message : e.toString())),
       );

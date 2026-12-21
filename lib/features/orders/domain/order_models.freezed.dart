@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'order_models.dart';
@@ -9,6 +9,7 @@ part of 'order_models.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $EmployeeOrderItemCopyWith<EmployeeOrderItem> get copyWith => _$EmployeeOrderIte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeOrderItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.fulfilledQuantity, fulfilledQuantity) || other.fulfilledQuantity == fulfilledQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+  final _this = this as EmployeeOrderItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeOrderItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.brand, _this.brand) || other.brand == _this.brand)&&(identical(other.packageLabel, _this.packageLabel) || other.packageLabel == _this.packageLabel)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.fulfilledQuantity, _this.fulfilledQuantity) || other.fulfilledQuantity == _this.fulfilledQuantity)&&(identical(other.unitPriceKobo, _this.unitPriceKobo) || other.unitPriceKobo == _this.unitPriceKobo)&&(identical(other.lineTotalKobo, _this.lineTotalKobo) || other.lineTotalKobo == _this.lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,quantity,fulfilledQuantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+  final _this = this as EmployeeOrderItem;
+  return Object.hash(runtimeType,_this.id,_this.productId,_this.packId,_this.name,_this.brand,_this.packageLabel,_this.quantity,_this.fulfilledQuantity,_this.unitPriceKobo,_this.lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'EmployeeOrderItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, quantity: $quantity, fulfilledQuantity: $fulfilledQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+  final _this = this as EmployeeOrderItem;
+  return 'EmployeeOrderItem(id: ${_this.id}, productId: ${_this.productId}, packId: ${_this.packId}, name: ${_this.name}, brand: ${_this.brand}, packageLabel: ${_this.packageLabel}, quantity: ${_this.quantity}, fulfilledQuantity: ${_this.fulfilledQuantity}, unitPriceKobo: ${_this.unitPriceKobo}, lineTotalKobo: ${_this.lineTotalKobo})';
 }
 
 
@@ -66,7 +72,7 @@ class _$EmployeeOrderItemCopyWithImpl<$Res>
 /// Create a copy of EmployeeOrderItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? productId = null,Object? packId = freezed,Object? name = null,Object? brand = null,Object? packageLabel = null,Object? quantity = null,Object? fulfilledQuantity = null,Object? unitPriceKobo = null,Object? lineTotalKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(EmployeeOrderItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,packId: freezed == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeOrderItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.fulfilledQuantity, fulfilledQuantity) || other.fulfilledQuantity == fulfilledQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeOrderItem&&(identical(other.id, id) || other.id == id)&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.name, name) || other.name == name)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.fulfilledQuantity, fulfilledQuantity) || other.fulfilledQuantity == fulfilledQuantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,quantity,fulfilledQuantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+    return Object.hash(runtimeType,id,productId,packId,name,brand,packageLabel,quantity,fulfilledQuantity,unitPriceKobo,lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'EmployeeOrderItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, quantity: $quantity, fulfilledQuantity: $fulfilledQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+    return 'EmployeeOrderItem(id: $id, productId: $productId, packId: $packId, name: $name, brand: $brand, packageLabel: $packageLabel, quantity: $quantity, fulfilledQuantity: $fulfilledQuantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
 }
 
 
@@ -318,16 +326,21 @@ $OrderStatusHistoryCopyWith<OrderStatusHistory> get copyWith => _$OrderStatusHis
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is OrderStatusHistory&&(identical(other.id, id) || other.id == id)&&(identical(other.fromStatus, fromStatus) || other.fromStatus == fromStatus)&&(identical(other.toStatus, toStatus) || other.toStatus == toStatus)&&(identical(other.note, note) || other.note == note)&&(identical(other.changedById, changedById) || other.changedById == changedById)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as OrderStatusHistory;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is OrderStatusHistory&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.fromStatus, _this.fromStatus) || other.fromStatus == _this.fromStatus)&&(identical(other.toStatus, _this.toStatus) || other.toStatus == _this.toStatus)&&(identical(other.note, _this.note) || other.note == _this.note)&&(identical(other.changedById, _this.changedById) || other.changedById == _this.changedById)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fromStatus,toStatus,note,changedById,createdAt);
+int get hashCode {
+  final _this = this as OrderStatusHistory;
+  return Object.hash(runtimeType,_this.id,_this.fromStatus,_this.toStatus,_this.note,_this.changedById,_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'OrderStatusHistory(id: $id, fromStatus: $fromStatus, toStatus: $toStatus, note: $note, changedById: $changedById, createdAt: $createdAt)';
+  final _this = this as OrderStatusHistory;
+  return 'OrderStatusHistory(id: ${_this.id}, fromStatus: ${_this.fromStatus}, toStatus: ${_this.toStatus}, note: ${_this.note}, changedById: ${_this.changedById}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -356,7 +369,7 @@ class _$OrderStatusHistoryCopyWithImpl<$Res>
 /// Create a copy of OrderStatusHistory
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? fromStatus = freezed,Object? toStatus = null,Object? note = freezed,Object? changedById = freezed,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(OrderStatusHistory(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,fromStatus: freezed == fromStatus ? _self.fromStatus : fromStatus // ignore: cast_nullable_to_non_nullable
 as String?,toStatus: null == toStatus ? _self.toStatus : toStatus // ignore: cast_nullable_to_non_nullable
@@ -527,16 +540,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _OrderStatusHistory&&(identical(other.id, id) || other.id == id)&&(identical(other.fromStatus, fromStatus) || other.fromStatus == fromStatus)&&(identical(other.toStatus, toStatus) || other.toStatus == toStatus)&&(identical(other.note, note) || other.note == note)&&(identical(other.changedById, changedById) || other.changedById == changedById)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _OrderStatusHistory&&(identical(other.id, id) || other.id == id)&&(identical(other.fromStatus, fromStatus) || other.fromStatus == fromStatus)&&(identical(other.toStatus, toStatus) || other.toStatus == toStatus)&&(identical(other.note, note) || other.note == note)&&(identical(other.changedById, changedById) || other.changedById == changedById)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fromStatus,toStatus,note,changedById,createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,fromStatus,toStatus,note,changedById,createdAt);
+}
 
 @override
 String toString() {
-  return 'OrderStatusHistory(id: $id, fromStatus: $fromStatus, toStatus: $toStatus, note: $note, changedById: $changedById, createdAt: $createdAt)';
+    return 'OrderStatusHistory(id: $id, fromStatus: $fromStatus, toStatus: $toStatus, note: $note, changedById: $changedById, createdAt: $createdAt)';
 }
 
 
@@ -596,16 +611,21 @@ $EmployeeOrderCopyWith<EmployeeOrder> get copyWith => _$EmployeeOrderCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeOrder&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.statusLabel, statusLabel) || other.statusLabel == statusLabel)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.approvedAmountKobo, approvedAmountKobo) || other.approvedAmountKobo == approvedAmountKobo)&&(identical(other.approvalExpiresAt, approvalExpiresAt) || other.approvalExpiresAt == approvalExpiresAt)&&(identical(other.graceInterestStartsAt, graceInterestStartsAt) || other.graceInterestStartsAt == graceInterestStartsAt)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.reservationStatus, reservationStatus) || other.reservationStatus == reservationStatus)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.statusHistory, statusHistory)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as EmployeeOrder;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeOrder&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.employeeId, _this.employeeId) || other.employeeId == _this.employeeId)&&(identical(other.employerId, _this.employerId) || other.employerId == _this.employerId)&&(identical(other.pickupPointId, _this.pickupPointId) || other.pickupPointId == _this.pickupPointId)&&(identical(other.productType, _this.productType) || other.productType == _this.productType)&&(identical(other.fulfillmentStatus, _this.fulfillmentStatus) || other.fulfillmentStatus == _this.fulfillmentStatus)&&(identical(other.statusLabel, _this.statusLabel) || other.statusLabel == _this.statusLabel)&&(identical(other.creditStatus, _this.creditStatus) || other.creditStatus == _this.creditStatus)&&(identical(other.subtotalKobo, _this.subtotalKobo) || other.subtotalKobo == _this.subtotalKobo)&&(identical(other.deliveryFeeKobo, _this.deliveryFeeKobo) || other.deliveryFeeKobo == _this.deliveryFeeKobo)&&(identical(other.serviceFeeKobo, _this.serviceFeeKobo) || other.serviceFeeKobo == _this.serviceFeeKobo)&&(identical(other.totalKobo, _this.totalKobo) || other.totalKobo == _this.totalKobo)&&(identical(other.approvedAmountKobo, _this.approvedAmountKobo) || other.approvedAmountKobo == _this.approvedAmountKobo)&&(identical(other.approvalExpiresAt, _this.approvalExpiresAt) || other.approvalExpiresAt == _this.approvalExpiresAt)&&(identical(other.graceInterestStartsAt, _this.graceInterestStartsAt) || other.graceInterestStartsAt == _this.graceInterestStartsAt)&&(identical(other.reservedKobo, _this.reservedKobo) || other.reservedKobo == _this.reservedKobo)&&(identical(other.reservationStatus, _this.reservationStatus) || other.reservationStatus == _this.reservationStatus)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.statusHistory, _this.statusHistory)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,employeeId,employerId,pickupPointId,productType,fulfillmentStatus,statusLabel,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,approvedAmountKobo,approvalExpiresAt,graceInterestStartsAt,reservedKobo,reservationStatus,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash(statusHistory),createdAt,updatedAt]);
+int get hashCode {
+  final _this = this as EmployeeOrder;
+  return Object.hashAll([runtimeType,_this.id,_this.employeeId,_this.employerId,_this.pickupPointId,_this.productType,_this.fulfillmentStatus,_this.statusLabel,_this.creditStatus,_this.subtotalKobo,_this.deliveryFeeKobo,_this.serviceFeeKobo,_this.totalKobo,_this.approvedAmountKobo,_this.approvalExpiresAt,_this.graceInterestStartsAt,_this.reservedKobo,_this.reservationStatus,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.statusHistory),_this.createdAt,_this.updatedAt]);
+}
 
 @override
 String toString() {
-  return 'EmployeeOrder(id: $id, employeeId: $employeeId, employerId: $employerId, pickupPointId: $pickupPointId, productType: $productType, fulfillmentStatus: $fulfillmentStatus, statusLabel: $statusLabel, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, approvedAmountKobo: $approvedAmountKobo, approvalExpiresAt: $approvalExpiresAt, graceInterestStartsAt: $graceInterestStartsAt, reservedKobo: $reservedKobo, reservationStatus: $reservationStatus, items: $items, statusHistory: $statusHistory, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as EmployeeOrder;
+  return 'EmployeeOrder(id: ${_this.id}, employeeId: ${_this.employeeId}, employerId: ${_this.employerId}, pickupPointId: ${_this.pickupPointId}, productType: ${_this.productType}, fulfillmentStatus: ${_this.fulfillmentStatus}, statusLabel: ${_this.statusLabel}, creditStatus: ${_this.creditStatus}, subtotalKobo: ${_this.subtotalKobo}, deliveryFeeKobo: ${_this.deliveryFeeKobo}, serviceFeeKobo: ${_this.serviceFeeKobo}, totalKobo: ${_this.totalKobo}, approvedAmountKobo: ${_this.approvedAmountKobo}, approvalExpiresAt: ${_this.approvalExpiresAt}, graceInterestStartsAt: ${_this.graceInterestStartsAt}, reservedKobo: ${_this.reservedKobo}, reservationStatus: ${_this.reservationStatus}, items: ${_this.items}, statusHistory: ${_this.statusHistory}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -634,7 +654,7 @@ class _$EmployeeOrderCopyWithImpl<$Res>
 /// Create a copy of EmployeeOrder
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? employeeId = null,Object? employerId = null,Object? pickupPointId = null,Object? productType = null,Object? fulfillmentStatus = null,Object? statusLabel = null,Object? creditStatus = null,Object? subtotalKobo = null,Object? deliveryFeeKobo = null,Object? serviceFeeKobo = null,Object? totalKobo = null,Object? approvedAmountKobo = freezed,Object? approvalExpiresAt = freezed,Object? graceInterestStartsAt = freezed,Object? reservedKobo = freezed,Object? reservationStatus = freezed,Object? items = null,Object? statusHistory = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(EmployeeOrder(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,employeeId: null == employeeId ? _self.employeeId : employeeId // ignore: cast_nullable_to_non_nullable
 as String,employerId: null == employerId ? _self.employerId : employerId // ignore: cast_nullable_to_non_nullable
@@ -797,7 +817,7 @@ return $default(_that.id,_that.employeeId,_that.employerId,_that.pickupPointId,_
 @JsonSerializable()
 
 class _EmployeeOrder implements EmployeeOrder {
-  const _EmployeeOrder({required this.id, required this.employeeId, required this.employerId, required this.pickupPointId, required this.productType, required this.fulfillmentStatus, required this.statusLabel, required this.creditStatus, required this.subtotalKobo, required this.deliveryFeeKobo, required this.serviceFeeKobo, required this.totalKobo, this.approvedAmountKobo, this.approvalExpiresAt, this.graceInterestStartsAt, this.reservedKobo, this.reservationStatus, final  List<EmployeeOrderItem> items = const <EmployeeOrderItem>[], final  List<OrderStatusHistory> statusHistory = const <OrderStatusHistory>[], required this.createdAt, required this.updatedAt}): _items = items,_statusHistory = statusHistory;
+  const _EmployeeOrder({required this.id, required this.employeeId, required this.employerId, required this.pickupPointId, required this.productType, required this.fulfillmentStatus, required this.statusLabel, required this.creditStatus, required this.subtotalKobo, required this.deliveryFeeKobo, required this.serviceFeeKobo, required this.totalKobo, this.approvedAmountKobo, this.approvalExpiresAt, this.graceInterestStartsAt, this.reservedKobo, this.reservationStatus,  List<EmployeeOrderItem> items = const <EmployeeOrderItem>[],  List<OrderStatusHistory> statusHistory = const <OrderStatusHistory>[], required this.createdAt, required this.updatedAt}): _items = items,_statusHistory = statusHistory;
   factory _EmployeeOrder.fromJson(Map<String, dynamic> json) => _$EmployeeOrderFromJson(json);
 
 @override final  String id;
@@ -847,16 +867,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeOrder&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.statusLabel, statusLabel) || other.statusLabel == statusLabel)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.approvedAmountKobo, approvedAmountKobo) || other.approvedAmountKobo == approvedAmountKobo)&&(identical(other.approvalExpiresAt, approvalExpiresAt) || other.approvalExpiresAt == approvalExpiresAt)&&(identical(other.graceInterestStartsAt, graceInterestStartsAt) || other.graceInterestStartsAt == graceInterestStartsAt)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.reservationStatus, reservationStatus) || other.reservationStatus == reservationStatus)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._statusHistory, _statusHistory)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeOrder&&(identical(other.id, id) || other.id == id)&&(identical(other.employeeId, employeeId) || other.employeeId == employeeId)&&(identical(other.employerId, employerId) || other.employerId == employerId)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.statusLabel, statusLabel) || other.statusLabel == statusLabel)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.approvedAmountKobo, approvedAmountKobo) || other.approvedAmountKobo == approvedAmountKobo)&&(identical(other.approvalExpiresAt, approvalExpiresAt) || other.approvalExpiresAt == approvalExpiresAt)&&(identical(other.graceInterestStartsAt, graceInterestStartsAt) || other.graceInterestStartsAt == graceInterestStartsAt)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.reservationStatus, reservationStatus) || other.reservationStatus == reservationStatus)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.statusHistory, _statusHistory)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,id,employeeId,employerId,pickupPointId,productType,fulfillmentStatus,statusLabel,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,approvedAmountKobo,approvalExpiresAt,graceInterestStartsAt,reservedKobo,reservationStatus,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_statusHistory),createdAt,updatedAt]);
+int get hashCode {
+    return Object.hashAll([runtimeType,id,employeeId,employerId,pickupPointId,productType,fulfillmentStatus,statusLabel,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,approvedAmountKobo,approvalExpiresAt,graceInterestStartsAt,reservedKobo,reservationStatus,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_statusHistory),createdAt,updatedAt]);
+}
 
 @override
 String toString() {
-  return 'EmployeeOrder(id: $id, employeeId: $employeeId, employerId: $employerId, pickupPointId: $pickupPointId, productType: $productType, fulfillmentStatus: $fulfillmentStatus, statusLabel: $statusLabel, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, approvedAmountKobo: $approvedAmountKobo, approvalExpiresAt: $approvalExpiresAt, graceInterestStartsAt: $graceInterestStartsAt, reservedKobo: $reservedKobo, reservationStatus: $reservationStatus, items: $items, statusHistory: $statusHistory, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'EmployeeOrder(id: $id, employeeId: $employeeId, employerId: $employerId, pickupPointId: $pickupPointId, productType: $productType, fulfillmentStatus: $fulfillmentStatus, statusLabel: $statusLabel, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, approvedAmountKobo: $approvedAmountKobo, approvalExpiresAt: $approvalExpiresAt, graceInterestStartsAt: $graceInterestStartsAt, reservedKobo: $reservedKobo, reservationStatus: $reservationStatus, items: $items, statusHistory: $statusHistory, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'checkout_models.dart';
@@ -9,6 +9,7 @@ part of 'checkout_models.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $EmployeeLocationCopyWith<EmployeeLocation> get copyWith => _$EmployeeLocationCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeLocation&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isSet, isSet) || other.isSet == isSet));
+  final _this = this as EmployeeLocation;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeLocation&&(identical(other.addressLine, _this.addressLine) || other.addressLine == _this.addressLine)&&(identical(other.city, _this.city) || other.city == _this.city)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.latitude, _this.latitude) || other.latitude == _this.latitude)&&(identical(other.longitude, _this.longitude) || other.longitude == _this.longitude)&&(identical(other.isSet, _this.isSet) || other.isSet == _this.isSet));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,addressLine,city,state,latitude,longitude,isSet);
+int get hashCode {
+  final _this = this as EmployeeLocation;
+  return Object.hash(runtimeType,_this.addressLine,_this.city,_this.state,_this.latitude,_this.longitude,_this.isSet);
+}
 
 @override
 String toString() {
-  return 'EmployeeLocation(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isSet: $isSet)';
+  final _this = this as EmployeeLocation;
+  return 'EmployeeLocation(addressLine: ${_this.addressLine}, city: ${_this.city}, state: ${_this.state}, latitude: ${_this.latitude}, longitude: ${_this.longitude}, isSet: ${_this.isSet})';
 }
 
 
@@ -66,7 +72,7 @@ class _$EmployeeLocationCopyWithImpl<$Res>
 /// Create a copy of EmployeeLocation
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? addressLine = freezed,Object? city = freezed,Object? state = freezed,Object? latitude = freezed,Object? longitude = freezed,Object? isSet = null,}) {
-  return _then(_self.copyWith(
+  return _then(EmployeeLocation(
 addressLine: freezed == addressLine ? _self.addressLine : addressLine // ignore: cast_nullable_to_non_nullable
 as String?,city: freezed == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
 as String?,state: freezed == state ? _self.state : state // ignore: cast_nullable_to_non_nullable
@@ -237,16 +243,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeLocation&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isSet, isSet) || other.isSet == isSet));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeLocation&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isSet, isSet) || other.isSet == isSet));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,addressLine,city,state,latitude,longitude,isSet);
+int get hashCode {
+    return Object.hash(runtimeType,addressLine,city,state,latitude,longitude,isSet);
+}
 
 @override
 String toString() {
-  return 'EmployeeLocation(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isSet: $isSet)';
+    return 'EmployeeLocation(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isSet: $isSet)';
 }
 
 
@@ -306,16 +314,21 @@ $UpdateEmployeeLocationRequestCopyWith<UpdateEmployeeLocationRequest> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateEmployeeLocationRequest&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude));
+  final _this = this as UpdateEmployeeLocationRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateEmployeeLocationRequest&&(identical(other.addressLine, _this.addressLine) || other.addressLine == _this.addressLine)&&(identical(other.city, _this.city) || other.city == _this.city)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.latitude, _this.latitude) || other.latitude == _this.latitude)&&(identical(other.longitude, _this.longitude) || other.longitude == _this.longitude));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,addressLine,city,state,latitude,longitude);
+int get hashCode {
+  final _this = this as UpdateEmployeeLocationRequest;
+  return Object.hash(runtimeType,_this.addressLine,_this.city,_this.state,_this.latitude,_this.longitude);
+}
 
 @override
 String toString() {
-  return 'UpdateEmployeeLocationRequest(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude)';
+  final _this = this as UpdateEmployeeLocationRequest;
+  return 'UpdateEmployeeLocationRequest(addressLine: ${_this.addressLine}, city: ${_this.city}, state: ${_this.state}, latitude: ${_this.latitude}, longitude: ${_this.longitude})';
 }
 
 
@@ -344,7 +357,7 @@ class _$UpdateEmployeeLocationRequestCopyWithImpl<$Res>
 /// Create a copy of UpdateEmployeeLocationRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? addressLine = null,Object? city = null,Object? state = freezed,Object? latitude = null,Object? longitude = null,}) {
-  return _then(_self.copyWith(
+  return _then(UpdateEmployeeLocationRequest(
 addressLine: null == addressLine ? _self.addressLine : addressLine // ignore: cast_nullable_to_non_nullable
 as String,city: null == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
 as String,state: freezed == state ? _self.state : state // ignore: cast_nullable_to_non_nullable
@@ -513,16 +526,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateEmployeeLocationRequest&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateEmployeeLocationRequest&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,addressLine,city,state,latitude,longitude);
+int get hashCode {
+    return Object.hash(runtimeType,addressLine,city,state,latitude,longitude);
+}
 
 @override
 String toString() {
-  return 'UpdateEmployeeLocationRequest(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude)';
+    return 'UpdateEmployeeLocationRequest(addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude)';
 }
 
 
@@ -581,16 +596,21 @@ $CompanyListItemCopyWith<CompanyListItem> get copyWith => _$CompanyListItemCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompanyListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode));
+  final _this = this as CompanyListItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompanyListItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.inviteCode, _this.inviteCode) || other.inviteCode == _this.inviteCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,inviteCode);
+int get hashCode {
+  final _this = this as CompanyListItem;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.inviteCode);
+}
 
 @override
 String toString() {
-  return 'CompanyListItem(id: $id, name: $name, inviteCode: $inviteCode)';
+  final _this = this as CompanyListItem;
+  return 'CompanyListItem(id: ${_this.id}, name: ${_this.name}, inviteCode: ${_this.inviteCode})';
 }
 
 
@@ -619,7 +639,7 @@ class _$CompanyListItemCopyWithImpl<$Res>
 /// Create a copy of CompanyListItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? inviteCode = null,}) {
-  return _then(_self.copyWith(
+  return _then(CompanyListItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,inviteCode: null == inviteCode ? _self.inviteCode : inviteCode // ignore: cast_nullable_to_non_nullable
@@ -784,16 +804,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyListItem&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,inviteCode);
+int get hashCode {
+    return Object.hash(runtimeType,id,name,inviteCode);
+}
 
 @override
 String toString() {
-  return 'CompanyListItem(id: $id, name: $name, inviteCode: $inviteCode)';
+    return 'CompanyListItem(id: $id, name: $name, inviteCode: $inviteCode)';
 }
 
 
@@ -850,16 +872,21 @@ $PickupPointCopyWith<PickupPoint> get copyWith => _$PickupPointCopyWithImpl<Pick
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PickupPoint&&(identical(other.id, id) || other.id == id)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.distanceKm, distanceKm) || other.distanceKm == distanceKm));
+  final _this = this as PickupPoint;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PickupPoint&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.companyId, _this.companyId) || other.companyId == _this.companyId)&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.addressLine, _this.addressLine) || other.addressLine == _this.addressLine)&&(identical(other.city, _this.city) || other.city == _this.city)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.latitude, _this.latitude) || other.latitude == _this.latitude)&&(identical(other.longitude, _this.longitude) || other.longitude == _this.longitude)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.distanceKm, _this.distanceKm) || other.distanceKm == _this.distanceKm));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,companyId,label,addressLine,city,state,latitude,longitude,isActive,updatedAt,distanceKm);
+int get hashCode {
+  final _this = this as PickupPoint;
+  return Object.hash(runtimeType,_this.id,_this.companyId,_this.label,_this.addressLine,_this.city,_this.state,_this.latitude,_this.longitude,_this.isActive,_this.updatedAt,_this.distanceKm);
+}
 
 @override
 String toString() {
-  return 'PickupPoint(id: $id, companyId: $companyId, label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive, updatedAt: $updatedAt, distanceKm: $distanceKm)';
+  final _this = this as PickupPoint;
+  return 'PickupPoint(id: ${_this.id}, companyId: ${_this.companyId}, label: ${_this.label}, addressLine: ${_this.addressLine}, city: ${_this.city}, state: ${_this.state}, latitude: ${_this.latitude}, longitude: ${_this.longitude}, isActive: ${_this.isActive}, updatedAt: ${_this.updatedAt}, distanceKm: ${_this.distanceKm})';
 }
 
 
@@ -888,7 +915,7 @@ class _$PickupPointCopyWithImpl<$Res>
 /// Create a copy of PickupPoint
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? companyId = null,Object? label = null,Object? addressLine = null,Object? city = null,Object? state = freezed,Object? latitude = null,Object? longitude = null,Object? isActive = null,Object? updatedAt = null,Object? distanceKm = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PickupPoint(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,companyId: null == companyId ? _self.companyId : companyId // ignore: cast_nullable_to_non_nullable
 as String,label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
@@ -1069,16 +1096,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PickupPoint&&(identical(other.id, id) || other.id == id)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.distanceKm, distanceKm) || other.distanceKm == distanceKm));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PickupPoint&&(identical(other.id, id) || other.id == id)&&(identical(other.companyId, companyId) || other.companyId == companyId)&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.distanceKm, distanceKm) || other.distanceKm == distanceKm));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,companyId,label,addressLine,city,state,latitude,longitude,isActive,updatedAt,distanceKm);
+int get hashCode {
+    return Object.hash(runtimeType,id,companyId,label,addressLine,city,state,latitude,longitude,isActive,updatedAt,distanceKm);
+}
 
 @override
 String toString() {
-  return 'PickupPoint(id: $id, companyId: $companyId, label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive, updatedAt: $updatedAt, distanceKm: $distanceKm)';
+    return 'PickupPoint(id: $id, companyId: $companyId, label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive, updatedAt: $updatedAt, distanceKm: $distanceKm)';
 }
 
 
@@ -1143,16 +1172,21 @@ $CreatePickupPointRequestCopyWith<CreatePickupPointRequest> get copyWith => _$Cr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+  final _this = this as CreatePickupPointRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreatePickupPointRequest&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.addressLine, _this.addressLine) || other.addressLine == _this.addressLine)&&(identical(other.city, _this.city) || other.city == _this.city)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.latitude, _this.latitude) || other.latitude == _this.latitude)&&(identical(other.longitude, _this.longitude) || other.longitude == _this.longitude)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+int get hashCode {
+  final _this = this as CreatePickupPointRequest;
+  return Object.hash(runtimeType,_this.label,_this.addressLine,_this.city,_this.state,_this.latitude,_this.longitude,_this.isActive);
+}
 
 @override
 String toString() {
-  return 'CreatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
+  final _this = this as CreatePickupPointRequest;
+  return 'CreatePickupPointRequest(label: ${_this.label}, addressLine: ${_this.addressLine}, city: ${_this.city}, state: ${_this.state}, latitude: ${_this.latitude}, longitude: ${_this.longitude}, isActive: ${_this.isActive})';
 }
 
 
@@ -1181,7 +1215,7 @@ class _$CreatePickupPointRequestCopyWithImpl<$Res>
 /// Create a copy of CreatePickupPointRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? label = null,Object? addressLine = null,Object? city = null,Object? state = freezed,Object? latitude = null,Object? longitude = null,Object? isActive = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreatePickupPointRequest(
 label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
 as String,addressLine: null == addressLine ? _self.addressLine : addressLine // ignore: cast_nullable_to_non_nullable
 as String,city: null == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
@@ -1354,16 +1388,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+int get hashCode {
+    return Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+}
 
 @override
 String toString() {
-  return 'CreatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
+    return 'CreatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
 }
 
 
@@ -1424,16 +1460,21 @@ $UpdatePickupPointRequestCopyWith<UpdatePickupPointRequest> get copyWith => _$Up
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+  final _this = this as UpdatePickupPointRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdatePickupPointRequest&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.addressLine, _this.addressLine) || other.addressLine == _this.addressLine)&&(identical(other.city, _this.city) || other.city == _this.city)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.latitude, _this.latitude) || other.latitude == _this.latitude)&&(identical(other.longitude, _this.longitude) || other.longitude == _this.longitude)&&(identical(other.isActive, _this.isActive) || other.isActive == _this.isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+int get hashCode {
+  final _this = this as UpdatePickupPointRequest;
+  return Object.hash(runtimeType,_this.label,_this.addressLine,_this.city,_this.state,_this.latitude,_this.longitude,_this.isActive);
+}
 
 @override
 String toString() {
-  return 'UpdatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
+  final _this = this as UpdatePickupPointRequest;
+  return 'UpdatePickupPointRequest(label: ${_this.label}, addressLine: ${_this.addressLine}, city: ${_this.city}, state: ${_this.state}, latitude: ${_this.latitude}, longitude: ${_this.longitude}, isActive: ${_this.isActive})';
 }
 
 
@@ -1462,7 +1503,7 @@ class _$UpdatePickupPointRequestCopyWithImpl<$Res>
 /// Create a copy of UpdatePickupPointRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? label = freezed,Object? addressLine = freezed,Object? city = freezed,Object? state = freezed,Object? latitude = freezed,Object? longitude = freezed,Object? isActive = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UpdatePickupPointRequest(
 label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
 as String?,addressLine: freezed == addressLine ? _self.addressLine : addressLine // ignore: cast_nullable_to_non_nullable
 as String?,city: freezed == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
@@ -1635,16 +1676,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdatePickupPointRequest&&(identical(other.label, label) || other.label == label)&&(identical(other.addressLine, addressLine) || other.addressLine == addressLine)&&(identical(other.city, city) || other.city == city)&&(identical(other.state, state) || other.state == state)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude)&&(identical(other.isActive, isActive) || other.isActive == isActive));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+int get hashCode {
+    return Object.hash(runtimeType,label,addressLine,city,state,latitude,longitude,isActive);
+}
 
 @override
 String toString() {
-  return 'UpdatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
+    return 'UpdatePickupPointRequest(label: $label, addressLine: $addressLine, city: $city, state: $state, latitude: $latitude, longitude: $longitude, isActive: $isActive)';
 }
 
 
@@ -1705,16 +1748,21 @@ $CheckoutRequestCopyWith<CheckoutRequest> get copyWith => _$CheckoutRequestCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutRequest&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId));
+  final _this = this as CheckoutRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutRequest&&(identical(other.pickupPointId, _this.pickupPointId) || other.pickupPointId == _this.pickupPointId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,pickupPointId);
+int get hashCode {
+  final _this = this as CheckoutRequest;
+  return Object.hash(runtimeType,_this.pickupPointId);
+}
 
 @override
 String toString() {
-  return 'CheckoutRequest(pickupPointId: $pickupPointId)';
+  final _this = this as CheckoutRequest;
+  return 'CheckoutRequest(pickupPointId: ${_this.pickupPointId})';
 }
 
 
@@ -1743,7 +1791,7 @@ class _$CheckoutRequestCopyWithImpl<$Res>
 /// Create a copy of CheckoutRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? pickupPointId = null,}) {
-  return _then(_self.copyWith(
+  return _then(CheckoutRequest(
 pickupPointId: null == pickupPointId ? _self.pickupPointId : pickupPointId // ignore: cast_nullable_to_non_nullable
 as String,
   ));
@@ -1904,16 +1952,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutRequest&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutRequest&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,pickupPointId);
+int get hashCode {
+    return Object.hash(runtimeType,pickupPointId);
+}
 
 @override
 String toString() {
-  return 'CheckoutRequest(pickupPointId: $pickupPointId)';
+    return 'CheckoutRequest(pickupPointId: $pickupPointId)';
 }
 
 
@@ -1968,16 +2018,21 @@ $CheckoutOrderItemCopyWith<CheckoutOrderItem> get copyWith => _$CheckoutOrderIte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutOrderItem&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.name, name) || other.name == name)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+  final _this = this as CheckoutOrderItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutOrderItem&&(identical(other.productId, _this.productId) || other.productId == _this.productId)&&(identical(other.packId, _this.packId) || other.packId == _this.packId)&&(identical(other.brand, _this.brand) || other.brand == _this.brand)&&(identical(other.packageLabel, _this.packageLabel) || other.packageLabel == _this.packageLabel)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.quantity, _this.quantity) || other.quantity == _this.quantity)&&(identical(other.unitPriceKobo, _this.unitPriceKobo) || other.unitPriceKobo == _this.unitPriceKobo)&&(identical(other.lineTotalKobo, _this.lineTotalKobo) || other.lineTotalKobo == _this.lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,productId,packId,brand,packageLabel,name,quantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+  final _this = this as CheckoutOrderItem;
+  return Object.hash(runtimeType,_this.productId,_this.packId,_this.brand,_this.packageLabel,_this.name,_this.quantity,_this.unitPriceKobo,_this.lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'CheckoutOrderItem(productId: $productId, packId: $packId, brand: $brand, packageLabel: $packageLabel, name: $name, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+  final _this = this as CheckoutOrderItem;
+  return 'CheckoutOrderItem(productId: ${_this.productId}, packId: ${_this.packId}, brand: ${_this.brand}, packageLabel: ${_this.packageLabel}, name: ${_this.name}, quantity: ${_this.quantity}, unitPriceKobo: ${_this.unitPriceKobo}, lineTotalKobo: ${_this.lineTotalKobo})';
 }
 
 
@@ -2006,7 +2061,7 @@ class _$CheckoutOrderItemCopyWithImpl<$Res>
 /// Create a copy of CheckoutOrderItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? productId = null,Object? packId = freezed,Object? brand = null,Object? packageLabel = null,Object? name = null,Object? quantity = null,Object? unitPriceKobo = null,Object? lineTotalKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(CheckoutOrderItem(
 productId: null == productId ? _self.productId : productId // ignore: cast_nullable_to_non_nullable
 as String,packId: freezed == packId ? _self.packId : packId // ignore: cast_nullable_to_non_nullable
 as String?,brand: null == brand ? _self.brand : brand // ignore: cast_nullable_to_non_nullable
@@ -2181,16 +2236,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutOrderItem&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.name, name) || other.name == name)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutOrderItem&&(identical(other.productId, productId) || other.productId == productId)&&(identical(other.packId, packId) || other.packId == packId)&&(identical(other.brand, brand) || other.brand == brand)&&(identical(other.packageLabel, packageLabel) || other.packageLabel == packageLabel)&&(identical(other.name, name) || other.name == name)&&(identical(other.quantity, quantity) || other.quantity == quantity)&&(identical(other.unitPriceKobo, unitPriceKobo) || other.unitPriceKobo == unitPriceKobo)&&(identical(other.lineTotalKobo, lineTotalKobo) || other.lineTotalKobo == lineTotalKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,productId,packId,brand,packageLabel,name,quantity,unitPriceKobo,lineTotalKobo);
+int get hashCode {
+    return Object.hash(runtimeType,productId,packId,brand,packageLabel,name,quantity,unitPriceKobo,lineTotalKobo);
+}
 
 @override
 String toString() {
-  return 'CheckoutOrderItem(productId: $productId, packId: $packId, brand: $brand, packageLabel: $packageLabel, name: $name, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
+    return 'CheckoutOrderItem(productId: $productId, packId: $packId, brand: $brand, packageLabel: $packageLabel, name: $name, quantity: $quantity, unitPriceKobo: $unitPriceKobo, lineTotalKobo: $lineTotalKobo)';
 }
 
 
@@ -2253,16 +2310,21 @@ $CheckoutResponseCopyWith<CheckoutResponse> get copyWith => _$CheckoutResponseCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutResponse&&(identical(other.id, id) || other.id == id)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.pickupPointLabel, pickupPointLabel) || other.pickupPointLabel == pickupPointLabel)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as CheckoutResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CheckoutResponse&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.fulfillmentStatus, _this.fulfillmentStatus) || other.fulfillmentStatus == _this.fulfillmentStatus)&&(identical(other.creditStatus, _this.creditStatus) || other.creditStatus == _this.creditStatus)&&(identical(other.subtotalKobo, _this.subtotalKobo) || other.subtotalKobo == _this.subtotalKobo)&&(identical(other.deliveryFeeKobo, _this.deliveryFeeKobo) || other.deliveryFeeKobo == _this.deliveryFeeKobo)&&(identical(other.serviceFeeKobo, _this.serviceFeeKobo) || other.serviceFeeKobo == _this.serviceFeeKobo)&&(identical(other.totalKobo, _this.totalKobo) || other.totalKobo == _this.totalKobo)&&(identical(other.reservedKobo, _this.reservedKobo) || other.reservedKobo == _this.reservedKobo)&&(identical(other.pickupPointId, _this.pickupPointId) || other.pickupPointId == _this.pickupPointId)&&(identical(other.pickupPointLabel, _this.pickupPointLabel) || other.pickupPointLabel == _this.pickupPointLabel)&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fulfillmentStatus,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,reservedKobo,pickupPointId,pickupPointLabel,const DeepCollectionEquality().hash(items),createdAt);
+int get hashCode {
+  final _this = this as CheckoutResponse;
+  return Object.hash(runtimeType,_this.id,_this.fulfillmentStatus,_this.creditStatus,_this.subtotalKobo,_this.deliveryFeeKobo,_this.serviceFeeKobo,_this.totalKobo,_this.reservedKobo,_this.pickupPointId,_this.pickupPointLabel,const DeepCollectionEquality().hash(_this.items),_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'CheckoutResponse(id: $id, fulfillmentStatus: $fulfillmentStatus, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, reservedKobo: $reservedKobo, pickupPointId: $pickupPointId, pickupPointLabel: $pickupPointLabel, items: $items, createdAt: $createdAt)';
+  final _this = this as CheckoutResponse;
+  return 'CheckoutResponse(id: ${_this.id}, fulfillmentStatus: ${_this.fulfillmentStatus}, creditStatus: ${_this.creditStatus}, subtotalKobo: ${_this.subtotalKobo}, deliveryFeeKobo: ${_this.deliveryFeeKobo}, serviceFeeKobo: ${_this.serviceFeeKobo}, totalKobo: ${_this.totalKobo}, reservedKobo: ${_this.reservedKobo}, pickupPointId: ${_this.pickupPointId}, pickupPointLabel: ${_this.pickupPointLabel}, items: ${_this.items}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -2291,7 +2353,7 @@ class _$CheckoutResponseCopyWithImpl<$Res>
 /// Create a copy of CheckoutResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? fulfillmentStatus = null,Object? creditStatus = null,Object? subtotalKobo = null,Object? deliveryFeeKobo = null,Object? serviceFeeKobo = null,Object? totalKobo = null,Object? reservedKobo = null,Object? pickupPointId = null,Object? pickupPointLabel = null,Object? items = null,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(CheckoutResponse(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,fulfillmentStatus: null == fulfillmentStatus ? _self.fulfillmentStatus : fulfillmentStatus // ignore: cast_nullable_to_non_nullable
 as OrderFulfillmentStatus,creditStatus: null == creditStatus ? _self.creditStatus : creditStatus // ignore: cast_nullable_to_non_nullable
@@ -2445,7 +2507,7 @@ return $default(_that.id,_that.fulfillmentStatus,_that.creditStatus,_that.subtot
 @JsonSerializable()
 
 class _CheckoutResponse implements CheckoutResponse {
-  const _CheckoutResponse({required this.id, @JsonKey(fromJson: OrderFulfillmentStatus.fromApi, toJson: _fulfillmentStatusToJson) required this.fulfillmentStatus, @JsonKey(fromJson: OrderCreditStatus.fromApi, toJson: _creditStatusToJson) required this.creditStatus, required this.subtotalKobo, required this.deliveryFeeKobo, required this.serviceFeeKobo, required this.totalKobo, required this.reservedKobo, required this.pickupPointId, required this.pickupPointLabel, required final  List<CheckoutOrderItem> items, required this.createdAt}): _items = items;
+  const _CheckoutResponse({required this.id, @JsonKey(fromJson: OrderFulfillmentStatus.fromApi, toJson: _fulfillmentStatusToJson) required this.fulfillmentStatus, @JsonKey(fromJson: OrderCreditStatus.fromApi, toJson: _creditStatusToJson) required this.creditStatus, required this.subtotalKobo, required this.deliveryFeeKobo, required this.serviceFeeKobo, required this.totalKobo, required this.reservedKobo, required this.pickupPointId, required this.pickupPointLabel, required  List<CheckoutOrderItem> items, required this.createdAt}): _items = items;
   factory _CheckoutResponse.fromJson(Map<String, dynamic> json) => _$CheckoutResponseFromJson(json);
 
 @override final  String id;
@@ -2481,16 +2543,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutResponse&&(identical(other.id, id) || other.id == id)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.pickupPointLabel, pickupPointLabel) || other.pickupPointLabel == pickupPointLabel)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CheckoutResponse&&(identical(other.id, id) || other.id == id)&&(identical(other.fulfillmentStatus, fulfillmentStatus) || other.fulfillmentStatus == fulfillmentStatus)&&(identical(other.creditStatus, creditStatus) || other.creditStatus == creditStatus)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.serviceFeeKobo, serviceFeeKobo) || other.serviceFeeKobo == serviceFeeKobo)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.pickupPointId, pickupPointId) || other.pickupPointId == pickupPointId)&&(identical(other.pickupPointLabel, pickupPointLabel) || other.pickupPointLabel == pickupPointLabel)&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fulfillmentStatus,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,reservedKobo,pickupPointId,pickupPointLabel,const DeepCollectionEquality().hash(_items),createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,fulfillmentStatus,creditStatus,subtotalKobo,deliveryFeeKobo,serviceFeeKobo,totalKobo,reservedKobo,pickupPointId,pickupPointLabel,const DeepCollectionEquality().hash(_items),createdAt);
+}
 
 @override
 String toString() {
-  return 'CheckoutResponse(id: $id, fulfillmentStatus: $fulfillmentStatus, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, reservedKobo: $reservedKobo, pickupPointId: $pickupPointId, pickupPointLabel: $pickupPointLabel, items: $items, createdAt: $createdAt)';
+    return 'CheckoutResponse(id: $id, fulfillmentStatus: $fulfillmentStatus, creditStatus: $creditStatus, subtotalKobo: $subtotalKobo, deliveryFeeKobo: $deliveryFeeKobo, serviceFeeKobo: $serviceFeeKobo, totalKobo: $totalKobo, reservedKobo: $reservedKobo, pickupPointId: $pickupPointId, pickupPointLabel: $pickupPointLabel, items: $items, createdAt: $createdAt)';
 }
 
 

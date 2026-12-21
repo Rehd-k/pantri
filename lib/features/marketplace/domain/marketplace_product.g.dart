@@ -79,11 +79,9 @@ _MarketplaceProduct _$MarketplaceProductFromJson(
           ?.map((e) => ProductAllergen.fromJson(e as Map<String, dynamic>))
           .toList() ??
       const <ProductAllergen>[],
-  perfectFor:
-      (json['perfectFor'] as List<dynamic>?)
-          ?.map((e) => PerfectForItem.fromJson(e as Map<String, dynamic>))
-          .toList() ??
-      const <PerfectForItem>[],
+  perfectFor: json['perfectFor'] == null
+      ? const <PerfectForItem>[]
+      : perfectForFromJson(json['perfectFor']),
   tags: (json['tags'] as List<dynamic>).map((e) => e as String).toList(),
   packs:
       (json['packs'] as List<dynamic>?)

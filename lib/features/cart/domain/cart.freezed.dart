@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'cart.dart';
@@ -9,6 +9,7 @@ part of 'cart.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $CartCopyWith<Cart> get copyWith => _$CartCopyWithImpl<Cart>(this as Cart, _$ide
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Cart&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.freeDeliveryMinKobo, freeDeliveryMinKobo) || other.freeDeliveryMinKobo == freeDeliveryMinKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.appliedDeliveryFeeKobo, appliedDeliveryFeeKobo) || other.appliedDeliveryFeeKobo == appliedDeliveryFeeKobo)&&(identical(other.amountUntilFreeDeliveryKobo, amountUntilFreeDeliveryKobo) || other.amountUntilFreeDeliveryKobo == amountUntilFreeDeliveryKobo)&&(identical(other.qualifiesForFreeDelivery, qualifiesForFreeDelivery) || other.qualifiesForFreeDelivery == qualifiesForFreeDelivery)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as Cart;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Cart&&(identical(other.id, _this.id) || other.id == _this.id)&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.itemCount, _this.itemCount) || other.itemCount == _this.itemCount)&&(identical(other.subtotalKobo, _this.subtotalKobo) || other.subtotalKobo == _this.subtotalKobo)&&(identical(other.freeDeliveryMinKobo, _this.freeDeliveryMinKobo) || other.freeDeliveryMinKobo == _this.freeDeliveryMinKobo)&&(identical(other.deliveryFeeKobo, _this.deliveryFeeKobo) || other.deliveryFeeKobo == _this.deliveryFeeKobo)&&(identical(other.appliedDeliveryFeeKobo, _this.appliedDeliveryFeeKobo) || other.appliedDeliveryFeeKobo == _this.appliedDeliveryFeeKobo)&&(identical(other.amountUntilFreeDeliveryKobo, _this.amountUntilFreeDeliveryKobo) || other.amountUntilFreeDeliveryKobo == _this.amountUntilFreeDeliveryKobo)&&(identical(other.qualifiesForFreeDelivery, _this.qualifiesForFreeDelivery) || other.qualifiesForFreeDelivery == _this.qualifiesForFreeDelivery)&&(identical(other.totalKobo, _this.totalKobo) || other.totalKobo == _this.totalKobo)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(items),itemCount,subtotalKobo,freeDeliveryMinKobo,deliveryFeeKobo,appliedDeliveryFeeKobo,amountUntilFreeDeliveryKobo,qualifiesForFreeDelivery,totalKobo,updatedAt);
+int get hashCode {
+  final _this = this as Cart;
+  return Object.hash(runtimeType,_this.id,const DeepCollectionEquality().hash(_this.items),_this.itemCount,_this.subtotalKobo,_this.freeDeliveryMinKobo,_this.deliveryFeeKobo,_this.appliedDeliveryFeeKobo,_this.amountUntilFreeDeliveryKobo,_this.qualifiesForFreeDelivery,_this.totalKobo,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'Cart(id: $id, items: $items, itemCount: $itemCount, subtotalKobo: $subtotalKobo, freeDeliveryMinKobo: $freeDeliveryMinKobo, deliveryFeeKobo: $deliveryFeeKobo, appliedDeliveryFeeKobo: $appliedDeliveryFeeKobo, amountUntilFreeDeliveryKobo: $amountUntilFreeDeliveryKobo, qualifiesForFreeDelivery: $qualifiesForFreeDelivery, totalKobo: $totalKobo, updatedAt: $updatedAt)';
+  final _this = this as Cart;
+  return 'Cart(id: ${_this.id}, items: ${_this.items}, itemCount: ${_this.itemCount}, subtotalKobo: ${_this.subtotalKobo}, freeDeliveryMinKobo: ${_this.freeDeliveryMinKobo}, deliveryFeeKobo: ${_this.deliveryFeeKobo}, appliedDeliveryFeeKobo: ${_this.appliedDeliveryFeeKobo}, amountUntilFreeDeliveryKobo: ${_this.amountUntilFreeDeliveryKobo}, qualifiesForFreeDelivery: ${_this.qualifiesForFreeDelivery}, totalKobo: ${_this.totalKobo}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$CartCopyWithImpl<$Res>
 /// Create a copy of Cart
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? items = null,Object? itemCount = null,Object? subtotalKobo = null,Object? freeDeliveryMinKobo = null,Object? deliveryFeeKobo = null,Object? appliedDeliveryFeeKobo = null,Object? amountUntilFreeDeliveryKobo = null,Object? qualifiesForFreeDelivery = null,Object? totalKobo = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(Cart(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<CartItem>,itemCount: null == itemCount ? _self.itemCount : itemCount // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.id,_that.items,_that.itemCount,_that.subtotalKobo,_that.fr
 @JsonSerializable()
 
 class _Cart implements Cart {
-  const _Cart({required this.id, required final  List<CartItem> items, required this.itemCount, required this.subtotalKobo, required this.freeDeliveryMinKobo, required this.deliveryFeeKobo, required this.appliedDeliveryFeeKobo, required this.amountUntilFreeDeliveryKobo, required this.qualifiesForFreeDelivery, required this.totalKobo, required this.updatedAt}): _items = items;
+  const _Cart({required this.id, required  List<CartItem> items, required this.itemCount, required this.subtotalKobo, required this.freeDeliveryMinKobo, required this.deliveryFeeKobo, required this.appliedDeliveryFeeKobo, required this.amountUntilFreeDeliveryKobo, required this.qualifiesForFreeDelivery, required this.totalKobo, required this.updatedAt}): _items = items;
   factory _Cart.fromJson(Map<String, dynamic> json) => _$CartFromJson(json);
 
 @override final  String id;
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Cart&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.freeDeliveryMinKobo, freeDeliveryMinKobo) || other.freeDeliveryMinKobo == freeDeliveryMinKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.appliedDeliveryFeeKobo, appliedDeliveryFeeKobo) || other.appliedDeliveryFeeKobo == appliedDeliveryFeeKobo)&&(identical(other.amountUntilFreeDeliveryKobo, amountUntilFreeDeliveryKobo) || other.amountUntilFreeDeliveryKobo == amountUntilFreeDeliveryKobo)&&(identical(other.qualifiesForFreeDelivery, qualifiesForFreeDelivery) || other.qualifiesForFreeDelivery == qualifiesForFreeDelivery)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Cart&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.itemCount, itemCount) || other.itemCount == itemCount)&&(identical(other.subtotalKobo, subtotalKobo) || other.subtotalKobo == subtotalKobo)&&(identical(other.freeDeliveryMinKobo, freeDeliveryMinKobo) || other.freeDeliveryMinKobo == freeDeliveryMinKobo)&&(identical(other.deliveryFeeKobo, deliveryFeeKobo) || other.deliveryFeeKobo == deliveryFeeKobo)&&(identical(other.appliedDeliveryFeeKobo, appliedDeliveryFeeKobo) || other.appliedDeliveryFeeKobo == appliedDeliveryFeeKobo)&&(identical(other.amountUntilFreeDeliveryKobo, amountUntilFreeDeliveryKobo) || other.amountUntilFreeDeliveryKobo == amountUntilFreeDeliveryKobo)&&(identical(other.qualifiesForFreeDelivery, qualifiesForFreeDelivery) || other.qualifiesForFreeDelivery == qualifiesForFreeDelivery)&&(identical(other.totalKobo, totalKobo) || other.totalKobo == totalKobo)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_items),itemCount,subtotalKobo,freeDeliveryMinKobo,deliveryFeeKobo,appliedDeliveryFeeKobo,amountUntilFreeDeliveryKobo,qualifiesForFreeDelivery,totalKobo,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_items),itemCount,subtotalKobo,freeDeliveryMinKobo,deliveryFeeKobo,appliedDeliveryFeeKobo,amountUntilFreeDeliveryKobo,qualifiesForFreeDelivery,totalKobo,updatedAt);
+}
 
 @override
 String toString() {
-  return 'Cart(id: $id, items: $items, itemCount: $itemCount, subtotalKobo: $subtotalKobo, freeDeliveryMinKobo: $freeDeliveryMinKobo, deliveryFeeKobo: $deliveryFeeKobo, appliedDeliveryFeeKobo: $appliedDeliveryFeeKobo, amountUntilFreeDeliveryKobo: $amountUntilFreeDeliveryKobo, qualifiesForFreeDelivery: $qualifiesForFreeDelivery, totalKobo: $totalKobo, updatedAt: $updatedAt)';
+    return 'Cart(id: $id, items: $items, itemCount: $itemCount, subtotalKobo: $subtotalKobo, freeDeliveryMinKobo: $freeDeliveryMinKobo, deliveryFeeKobo: $deliveryFeeKobo, appliedDeliveryFeeKobo: $appliedDeliveryFeeKobo, amountUntilFreeDeliveryKobo: $amountUntilFreeDeliveryKobo, qualifiesForFreeDelivery: $qualifiesForFreeDelivery, totalKobo: $totalKobo, updatedAt: $updatedAt)';
 }
 
 

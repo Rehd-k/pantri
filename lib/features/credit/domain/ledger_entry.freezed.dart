@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'ledger_entry.dart';
@@ -9,6 +9,7 @@ part of 'ledger_entry.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LedgerEntryCopyWith<LedgerEntry> get copyWith => _$LedgerEntryCopyWithImpl<Ledg
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LedgerEntry&&(identical(other.id, id) || other.id == id)&&(identical(other.sequence, sequence) || other.sequence == sequence)&&(identical(other.entryType, entryType) || other.entryType == entryType)&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.balanceAfterKobo, balanceAfterKobo) || other.balanceAfterKobo == balanceAfterKobo)&&(identical(other.reservedAfterKobo, reservedAfterKobo) || other.reservedAfterKobo == reservedAfterKobo)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.referenceType, referenceType) || other.referenceType == referenceType)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as LedgerEntry;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LedgerEntry&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.sequence, _this.sequence) || other.sequence == _this.sequence)&&(identical(other.entryType, _this.entryType) || other.entryType == _this.entryType)&&(identical(other.amountKobo, _this.amountKobo) || other.amountKobo == _this.amountKobo)&&(identical(other.balanceAfterKobo, _this.balanceAfterKobo) || other.balanceAfterKobo == _this.balanceAfterKobo)&&(identical(other.reservedAfterKobo, _this.reservedAfterKobo) || other.reservedAfterKobo == _this.reservedAfterKobo)&&(identical(other.productType, _this.productType) || other.productType == _this.productType)&&(identical(other.referenceType, _this.referenceType) || other.referenceType == _this.referenceType)&&(identical(other.referenceId, _this.referenceId) || other.referenceId == _this.referenceId)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,sequence,entryType,amountKobo,balanceAfterKobo,reservedAfterKobo,productType,referenceType,referenceId,createdAt);
+int get hashCode {
+  final _this = this as LedgerEntry;
+  return Object.hash(runtimeType,_this.id,_this.sequence,_this.entryType,_this.amountKobo,_this.balanceAfterKobo,_this.reservedAfterKobo,_this.productType,_this.referenceType,_this.referenceId,_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'LedgerEntry(id: $id, sequence: $sequence, entryType: $entryType, amountKobo: $amountKobo, balanceAfterKobo: $balanceAfterKobo, reservedAfterKobo: $reservedAfterKobo, productType: $productType, referenceType: $referenceType, referenceId: $referenceId, createdAt: $createdAt)';
+  final _this = this as LedgerEntry;
+  return 'LedgerEntry(id: ${_this.id}, sequence: ${_this.sequence}, entryType: ${_this.entryType}, amountKobo: ${_this.amountKobo}, balanceAfterKobo: ${_this.balanceAfterKobo}, reservedAfterKobo: ${_this.reservedAfterKobo}, productType: ${_this.productType}, referenceType: ${_this.referenceType}, referenceId: ${_this.referenceId}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LedgerEntryCopyWithImpl<$Res>
 /// Create a copy of LedgerEntry
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? sequence = null,Object? entryType = null,Object? amountKobo = null,Object? balanceAfterKobo = null,Object? reservedAfterKobo = null,Object? productType = freezed,Object? referenceType = freezed,Object? referenceId = freezed,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(LedgerEntry(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,sequence: null == sequence ? _self.sequence : sequence // ignore: cast_nullable_to_non_nullable
 as int,entryType: null == entryType ? _self.entryType : entryType // ignore: cast_nullable_to_non_nullable
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LedgerEntry&&(identical(other.id, id) || other.id == id)&&(identical(other.sequence, sequence) || other.sequence == sequence)&&(identical(other.entryType, entryType) || other.entryType == entryType)&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.balanceAfterKobo, balanceAfterKobo) || other.balanceAfterKobo == balanceAfterKobo)&&(identical(other.reservedAfterKobo, reservedAfterKobo) || other.reservedAfterKobo == reservedAfterKobo)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.referenceType, referenceType) || other.referenceType == referenceType)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LedgerEntry&&(identical(other.id, id) || other.id == id)&&(identical(other.sequence, sequence) || other.sequence == sequence)&&(identical(other.entryType, entryType) || other.entryType == entryType)&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.balanceAfterKobo, balanceAfterKobo) || other.balanceAfterKobo == balanceAfterKobo)&&(identical(other.reservedAfterKobo, reservedAfterKobo) || other.reservedAfterKobo == reservedAfterKobo)&&(identical(other.productType, productType) || other.productType == productType)&&(identical(other.referenceType, referenceType) || other.referenceType == referenceType)&&(identical(other.referenceId, referenceId) || other.referenceId == referenceId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,sequence,entryType,amountKobo,balanceAfterKobo,reservedAfterKobo,productType,referenceType,referenceId,createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,sequence,entryType,amountKobo,balanceAfterKobo,reservedAfterKobo,productType,referenceType,referenceId,createdAt);
+}
 
 @override
 String toString() {
-  return 'LedgerEntry(id: $id, sequence: $sequence, entryType: $entryType, amountKobo: $amountKobo, balanceAfterKobo: $balanceAfterKobo, reservedAfterKobo: $reservedAfterKobo, productType: $productType, referenceType: $referenceType, referenceId: $referenceId, createdAt: $createdAt)';
+    return 'LedgerEntry(id: $id, sequence: $sequence, entryType: $entryType, amountKobo: $amountKobo, balanceAfterKobo: $balanceAfterKobo, reservedAfterKobo: $reservedAfterKobo, productType: $productType, referenceType: $referenceType, referenceId: $referenceId, createdAt: $createdAt)';
 }
 
 

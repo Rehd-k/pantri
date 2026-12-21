@@ -1,0 +1,10 @@
+{
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Pantri",
+        "supportEmail": "coolmirth35@gmail.com"
+      }
+    }
+  }
+}

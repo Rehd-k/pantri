@@ -20,8 +20,12 @@ abstract final class AuthValidators {
     return null;
   }
 
+  /// Invite codes are optional at sign-up; only checked when one is entered.
   static String? inviteCode(String value) {
-    if (value.trim().isEmpty) return 'Invite code is required.';
+    final trimmed = value.trim();
+    if (trimmed.isNotEmpty && trimmed.length < 6) {
+      return 'Invite codes are at least 6 characters.';
+    }
     return null;
   }
 }

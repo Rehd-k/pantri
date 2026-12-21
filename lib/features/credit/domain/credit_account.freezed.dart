@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'credit_account.dart';
@@ -9,6 +9,7 @@ part of 'credit_account.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $CreditAccountCopyWith<CreditAccount> get copyWith => _$CreditAccountCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreditAccount&&(identical(other.id, id) || other.id == id)&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.manualLimitOverrideKobo, manualLimitOverrideKobo) || other.manualLimitOverrideKobo == manualLimitOverrideKobo)&&(identical(other.effectiveLimitKobo, effectiveLimitKobo) || other.effectiveLimitKobo == effectiveLimitKobo)&&(identical(other.principalOutstandingKobo, principalOutstandingKobo) || other.principalOutstandingKobo == principalOutstandingKobo)&&(identical(other.postedInterestKobo, postedInterestKobo) || other.postedInterestKobo == postedInterestKobo)&&(identical(other.postedFeesKobo, postedFeesKobo) || other.postedFeesKobo == postedFeesKobo)&&(identical(other.postedPenaltiesKobo, postedPenaltiesKobo) || other.postedPenaltiesKobo == postedPenaltiesKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.accruedInterestUnpostedKobo, accruedInterestUnpostedKobo) || other.accruedInterestUnpostedKobo == accruedInterestUnpostedKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.totalOwedKobo, totalOwedKobo) || other.totalOwedKobo == totalOwedKobo)&&(identical(other.status, status) || other.status == status)&&(identical(other.consecutiveMissedDeductions, consecutiveMissedDeductions) || other.consecutiveMissedDeductions == consecutiveMissedDeductions)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as CreditAccount;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreditAccount&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.creditLimitKobo, _this.creditLimitKobo) || other.creditLimitKobo == _this.creditLimitKobo)&&(identical(other.manualLimitOverrideKobo, _this.manualLimitOverrideKobo) || other.manualLimitOverrideKobo == _this.manualLimitOverrideKobo)&&(identical(other.effectiveLimitKobo, _this.effectiveLimitKobo) || other.effectiveLimitKobo == _this.effectiveLimitKobo)&&(identical(other.principalOutstandingKobo, _this.principalOutstandingKobo) || other.principalOutstandingKobo == _this.principalOutstandingKobo)&&(identical(other.postedInterestKobo, _this.postedInterestKobo) || other.postedInterestKobo == _this.postedInterestKobo)&&(identical(other.postedFeesKobo, _this.postedFeesKobo) || other.postedFeesKobo == _this.postedFeesKobo)&&(identical(other.postedPenaltiesKobo, _this.postedPenaltiesKobo) || other.postedPenaltiesKobo == _this.postedPenaltiesKobo)&&(identical(other.reservedKobo, _this.reservedKobo) || other.reservedKobo == _this.reservedKobo)&&(identical(other.accruedInterestUnpostedKobo, _this.accruedInterestUnpostedKobo) || other.accruedInterestUnpostedKobo == _this.accruedInterestUnpostedKobo)&&(identical(other.availableKobo, _this.availableKobo) || other.availableKobo == _this.availableKobo)&&(identical(other.totalOwedKobo, _this.totalOwedKobo) || other.totalOwedKobo == _this.totalOwedKobo)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.consecutiveMissedDeductions, _this.consecutiveMissedDeductions) || other.consecutiveMissedDeductions == _this.consecutiveMissedDeductions)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,creditLimitKobo,manualLimitOverrideKobo,effectiveLimitKobo,principalOutstandingKobo,postedInterestKobo,postedFeesKobo,postedPenaltiesKobo,reservedKobo,accruedInterestUnpostedKobo,availableKobo,totalOwedKobo,status,consecutiveMissedDeductions,updatedAt);
+int get hashCode {
+  final _this = this as CreditAccount;
+  return Object.hash(runtimeType,_this.id,_this.creditLimitKobo,_this.manualLimitOverrideKobo,_this.effectiveLimitKobo,_this.principalOutstandingKobo,_this.postedInterestKobo,_this.postedFeesKobo,_this.postedPenaltiesKobo,_this.reservedKobo,_this.accruedInterestUnpostedKobo,_this.availableKobo,_this.totalOwedKobo,_this.status,_this.consecutiveMissedDeductions,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'CreditAccount(id: $id, creditLimitKobo: $creditLimitKobo, manualLimitOverrideKobo: $manualLimitOverrideKobo, effectiveLimitKobo: $effectiveLimitKobo, principalOutstandingKobo: $principalOutstandingKobo, postedInterestKobo: $postedInterestKobo, postedFeesKobo: $postedFeesKobo, postedPenaltiesKobo: $postedPenaltiesKobo, reservedKobo: $reservedKobo, accruedInterestUnpostedKobo: $accruedInterestUnpostedKobo, availableKobo: $availableKobo, totalOwedKobo: $totalOwedKobo, status: $status, consecutiveMissedDeductions: $consecutiveMissedDeductions, updatedAt: $updatedAt)';
+  final _this = this as CreditAccount;
+  return 'CreditAccount(id: ${_this.id}, creditLimitKobo: ${_this.creditLimitKobo}, manualLimitOverrideKobo: ${_this.manualLimitOverrideKobo}, effectiveLimitKobo: ${_this.effectiveLimitKobo}, principalOutstandingKobo: ${_this.principalOutstandingKobo}, postedInterestKobo: ${_this.postedInterestKobo}, postedFeesKobo: ${_this.postedFeesKobo}, postedPenaltiesKobo: ${_this.postedPenaltiesKobo}, reservedKobo: ${_this.reservedKobo}, accruedInterestUnpostedKobo: ${_this.accruedInterestUnpostedKobo}, availableKobo: ${_this.availableKobo}, totalOwedKobo: ${_this.totalOwedKobo}, status: ${_this.status}, consecutiveMissedDeductions: ${_this.consecutiveMissedDeductions}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$CreditAccountCopyWithImpl<$Res>
 /// Create a copy of CreditAccount
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? creditLimitKobo = null,Object? manualLimitOverrideKobo = freezed,Object? effectiveLimitKobo = null,Object? principalOutstandingKobo = null,Object? postedInterestKobo = null,Object? postedFeesKobo = null,Object? postedPenaltiesKobo = null,Object? reservedKobo = null,Object? accruedInterestUnpostedKobo = null,Object? availableKobo = null,Object? totalOwedKobo = null,Object? status = null,Object? consecutiveMissedDeductions = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreditAccount(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,creditLimitKobo: null == creditLimitKobo ? _self.creditLimitKobo : creditLimitKobo // ignore: cast_nullable_to_non_nullable
 as int,manualLimitOverrideKobo: freezed == manualLimitOverrideKobo ? _self.manualLimitOverrideKobo : manualLimitOverrideKobo // ignore: cast_nullable_to_non_nullable
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreditAccount&&(identical(other.id, id) || other.id == id)&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.manualLimitOverrideKobo, manualLimitOverrideKobo) || other.manualLimitOverrideKobo == manualLimitOverrideKobo)&&(identical(other.effectiveLimitKobo, effectiveLimitKobo) || other.effectiveLimitKobo == effectiveLimitKobo)&&(identical(other.principalOutstandingKobo, principalOutstandingKobo) || other.principalOutstandingKobo == principalOutstandingKobo)&&(identical(other.postedInterestKobo, postedInterestKobo) || other.postedInterestKobo == postedInterestKobo)&&(identical(other.postedFeesKobo, postedFeesKobo) || other.postedFeesKobo == postedFeesKobo)&&(identical(other.postedPenaltiesKobo, postedPenaltiesKobo) || other.postedPenaltiesKobo == postedPenaltiesKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.accruedInterestUnpostedKobo, accruedInterestUnpostedKobo) || other.accruedInterestUnpostedKobo == accruedInterestUnpostedKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.totalOwedKobo, totalOwedKobo) || other.totalOwedKobo == totalOwedKobo)&&(identical(other.status, status) || other.status == status)&&(identical(other.consecutiveMissedDeductions, consecutiveMissedDeductions) || other.consecutiveMissedDeductions == consecutiveMissedDeductions)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreditAccount&&(identical(other.id, id) || other.id == id)&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.manualLimitOverrideKobo, manualLimitOverrideKobo) || other.manualLimitOverrideKobo == manualLimitOverrideKobo)&&(identical(other.effectiveLimitKobo, effectiveLimitKobo) || other.effectiveLimitKobo == effectiveLimitKobo)&&(identical(other.principalOutstandingKobo, principalOutstandingKobo) || other.principalOutstandingKobo == principalOutstandingKobo)&&(identical(other.postedInterestKobo, postedInterestKobo) || other.postedInterestKobo == postedInterestKobo)&&(identical(other.postedFeesKobo, postedFeesKobo) || other.postedFeesKobo == postedFeesKobo)&&(identical(other.postedPenaltiesKobo, postedPenaltiesKobo) || other.postedPenaltiesKobo == postedPenaltiesKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo)&&(identical(other.accruedInterestUnpostedKobo, accruedInterestUnpostedKobo) || other.accruedInterestUnpostedKobo == accruedInterestUnpostedKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.totalOwedKobo, totalOwedKobo) || other.totalOwedKobo == totalOwedKobo)&&(identical(other.status, status) || other.status == status)&&(identical(other.consecutiveMissedDeductions, consecutiveMissedDeductions) || other.consecutiveMissedDeductions == consecutiveMissedDeductions)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,creditLimitKobo,manualLimitOverrideKobo,effectiveLimitKobo,principalOutstandingKobo,postedInterestKobo,postedFeesKobo,postedPenaltiesKobo,reservedKobo,accruedInterestUnpostedKobo,availableKobo,totalOwedKobo,status,consecutiveMissedDeductions,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,creditLimitKobo,manualLimitOverrideKobo,effectiveLimitKobo,principalOutstandingKobo,postedInterestKobo,postedFeesKobo,postedPenaltiesKobo,reservedKobo,accruedInterestUnpostedKobo,availableKobo,totalOwedKobo,status,consecutiveMissedDeductions,updatedAt);
+}
 
 @override
 String toString() {
-  return 'CreditAccount(id: $id, creditLimitKobo: $creditLimitKobo, manualLimitOverrideKobo: $manualLimitOverrideKobo, effectiveLimitKobo: $effectiveLimitKobo, principalOutstandingKobo: $principalOutstandingKobo, postedInterestKobo: $postedInterestKobo, postedFeesKobo: $postedFeesKobo, postedPenaltiesKobo: $postedPenaltiesKobo, reservedKobo: $reservedKobo, accruedInterestUnpostedKobo: $accruedInterestUnpostedKobo, availableKobo: $availableKobo, totalOwedKobo: $totalOwedKobo, status: $status, consecutiveMissedDeductions: $consecutiveMissedDeductions, updatedAt: $updatedAt)';
+    return 'CreditAccount(id: $id, creditLimitKobo: $creditLimitKobo, manualLimitOverrideKobo: $manualLimitOverrideKobo, effectiveLimitKobo: $effectiveLimitKobo, principalOutstandingKobo: $principalOutstandingKobo, postedInterestKobo: $postedInterestKobo, postedFeesKobo: $postedFeesKobo, postedPenaltiesKobo: $postedPenaltiesKobo, reservedKobo: $reservedKobo, accruedInterestUnpostedKobo: $accruedInterestUnpostedKobo, availableKobo: $availableKobo, totalOwedKobo: $totalOwedKobo, status: $status, consecutiveMissedDeductions: $consecutiveMissedDeductions, updatedAt: $updatedAt)';
 }
 
 

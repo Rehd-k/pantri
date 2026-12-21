@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/config/app_config.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/widgets/app_card.dart';
 import '../auth/domain/auth_user.dart';
+import '../auth/presentation/widgets/delete_account_dialog.dart';
+import '../auth/presentation/widgets/legal_links.dart';
 import '../auth/domain/user_role.dart';
 import '../auth/providers/auth_notifier.dart';
 import '../auth/providers/auth_state.dart';
@@ -39,6 +42,23 @@ class RoleHomeShell extends ConsumerWidget {
             tooltip: 'Log out',
             onPressed: () => ref.read(authNotifierProvider.notifier).logout(),
             icon: const Icon(Icons.logout),
+          ),
+          PopupMenuButton<String>(
+            onSelected: (value) {
+              switch (value) {
+                case 'privacy':
+                  openExternalUrl(AppConfig.privacyPolicyUrl);
+                case 'terms':
+                  openExternalUrl(AppConfig.termsUrl);
+                case 'delete':
+                  confirmDeleteAccount(context, ref);
+              }
+            },
+            itemBuilder: (_) => const [
+              PopupMenuItem(value: 'privacy', child: Text('Privacy policy')),
+              PopupMenuItem(value: 'terms', child: Text('Terms of service')),
+              PopupMenuItem(value: 'delete', child: Text('Delete account')),
+            ],
           ),
         ],
       ),

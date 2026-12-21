@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../config/app_config.dart';
@@ -20,7 +21,9 @@ final sessionInvalidationProvider = NotifierProvider<SessionInvalidation, int>(
 );
 
 bool _isCredentialPath(String path) {
-  return path.contains('/auth/login') || path.contains('/auth/register');
+  return path.contains('/auth/login') ||
+      path.contains('/auth/register') ||
+      path.contains('/auth/social');
 }
 
 final dioProvider = Provider<Dio>((ref) {
@@ -34,7 +37,9 @@ final dioProvider = Provider<Dio>((ref) {
     ),
   );
 
-  dio.interceptors.add(DevHostFallbackInterceptor(dio));
+  if (kDebugMode) {
+    dio.interceptors.add(DevHostFallbackInterceptor(dio));
+  }
   dio.interceptors.add(
     InterceptorsWrapper(
       onRequest: (options, handler) async {
@@ -63,8 +68,11 @@ ApiException mapDioError(DioException error) {
   final statusCode = error.response?.statusCode;
   final data = error.response?.data;
   String message = 'Something went wrong. Please try again.';
+  String? code;
 
   if (data is Map<String, dynamic>) {
+    final rawCode = data['code'];
+    if (rawCode is String) code = rawCode;
     final raw = data['message'];
     if (raw is String && raw.isNotEmpty) {
       message = raw;
@@ -83,6 +91,7 @@ ApiException mapDioError(DioException error) {
   return ApiException(
     message: message,
     statusCode: statusCode,
+    code: code,
     isPendingApproval: isPending,
   );
 }

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'employee_dashboard.dart';
@@ -9,6 +9,7 @@ part of 'employee_dashboard.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $CreditSummaryCopyWith<CreditSummary> get copyWith => _$CreditSummaryCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreditSummary&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.outstandingKobo, outstandingKobo) || other.outstandingKobo == outstandingKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo));
+  final _this = this as CreditSummary;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreditSummary&&(identical(other.creditLimitKobo, _this.creditLimitKobo) || other.creditLimitKobo == _this.creditLimitKobo)&&(identical(other.outstandingKobo, _this.outstandingKobo) || other.outstandingKobo == _this.outstandingKobo)&&(identical(other.availableKobo, _this.availableKobo) || other.availableKobo == _this.availableKobo)&&(identical(other.reservedKobo, _this.reservedKobo) || other.reservedKobo == _this.reservedKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,creditLimitKobo,outstandingKobo,availableKobo,reservedKobo);
+int get hashCode {
+  final _this = this as CreditSummary;
+  return Object.hash(runtimeType,_this.creditLimitKobo,_this.outstandingKobo,_this.availableKobo,_this.reservedKobo);
+}
 
 @override
 String toString() {
-  return 'CreditSummary(creditLimitKobo: $creditLimitKobo, outstandingKobo: $outstandingKobo, availableKobo: $availableKobo, reservedKobo: $reservedKobo)';
+  final _this = this as CreditSummary;
+  return 'CreditSummary(creditLimitKobo: ${_this.creditLimitKobo}, outstandingKobo: ${_this.outstandingKobo}, availableKobo: ${_this.availableKobo}, reservedKobo: ${_this.reservedKobo})';
 }
 
 
@@ -66,7 +72,7 @@ class _$CreditSummaryCopyWithImpl<$Res>
 /// Create a copy of CreditSummary
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? creditLimitKobo = null,Object? outstandingKobo = null,Object? availableKobo = null,Object? reservedKobo = null,}) {
-  return _then(_self.copyWith(
+  return _then(CreditSummary(
 creditLimitKobo: null == creditLimitKobo ? _self.creditLimitKobo : creditLimitKobo // ignore: cast_nullable_to_non_nullable
 as int,outstandingKobo: null == outstandingKobo ? _self.outstandingKobo : outstandingKobo // ignore: cast_nullable_to_non_nullable
 as int,availableKobo: null == availableKobo ? _self.availableKobo : availableKobo // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreditSummary&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.outstandingKobo, outstandingKobo) || other.outstandingKobo == outstandingKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreditSummary&&(identical(other.creditLimitKobo, creditLimitKobo) || other.creditLimitKobo == creditLimitKobo)&&(identical(other.outstandingKobo, outstandingKobo) || other.outstandingKobo == outstandingKobo)&&(identical(other.availableKobo, availableKobo) || other.availableKobo == availableKobo)&&(identical(other.reservedKobo, reservedKobo) || other.reservedKobo == reservedKobo));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,creditLimitKobo,outstandingKobo,availableKobo,reservedKobo);
+int get hashCode {
+    return Object.hash(runtimeType,creditLimitKobo,outstandingKobo,availableKobo,reservedKobo);
+}
 
 @override
 String toString() {
-  return 'CreditSummary(creditLimitKobo: $creditLimitKobo, outstandingKobo: $outstandingKobo, availableKobo: $availableKobo, reservedKobo: $reservedKobo)';
+    return 'CreditSummary(creditLimitKobo: $creditLimitKobo, outstandingKobo: $outstandingKobo, availableKobo: $availableKobo, reservedKobo: $reservedKobo)';
 }
 
 
@@ -300,16 +308,21 @@ $NextDeductionCopyWith<NextDeduction> get copyWith => _$NextDeductionCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NextDeduction&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.scheduledFor, scheduledFor) || other.scheduledFor == scheduledFor));
+  final _this = this as NextDeduction;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NextDeduction&&(identical(other.amountKobo, _this.amountKobo) || other.amountKobo == _this.amountKobo)&&(identical(other.scheduledFor, _this.scheduledFor) || other.scheduledFor == _this.scheduledFor));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,amountKobo,scheduledFor);
+int get hashCode {
+  final _this = this as NextDeduction;
+  return Object.hash(runtimeType,_this.amountKobo,_this.scheduledFor);
+}
 
 @override
 String toString() {
-  return 'NextDeduction(amountKobo: $amountKobo, scheduledFor: $scheduledFor)';
+  final _this = this as NextDeduction;
+  return 'NextDeduction(amountKobo: ${_this.amountKobo}, scheduledFor: ${_this.scheduledFor})';
 }
 
 
@@ -338,7 +351,7 @@ class _$NextDeductionCopyWithImpl<$Res>
 /// Create a copy of NextDeduction
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? amountKobo = null,Object? scheduledFor = null,}) {
-  return _then(_self.copyWith(
+  return _then(NextDeduction(
 amountKobo: null == amountKobo ? _self.amountKobo : amountKobo // ignore: cast_nullable_to_non_nullable
 as int,scheduledFor: null == scheduledFor ? _self.scheduledFor : scheduledFor // ignore: cast_nullable_to_non_nullable
 as String,
@@ -501,16 +514,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NextDeduction&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.scheduledFor, scheduledFor) || other.scheduledFor == scheduledFor));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NextDeduction&&(identical(other.amountKobo, amountKobo) || other.amountKobo == amountKobo)&&(identical(other.scheduledFor, scheduledFor) || other.scheduledFor == scheduledFor));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,amountKobo,scheduledFor);
+int get hashCode {
+    return Object.hash(runtimeType,amountKobo,scheduledFor);
+}
 
 @override
 String toString() {
-  return 'NextDeduction(amountKobo: $amountKobo, scheduledFor: $scheduledFor)';
+    return 'NextDeduction(amountKobo: $amountKobo, scheduledFor: $scheduledFor)';
 }
 
 
@@ -566,16 +581,21 @@ $EmployeeDashboardCopyWith<EmployeeDashboard> get copyWith => _$EmployeeDashboar
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeDashboard&&(identical(other.credit, credit) || other.credit == credit)&&(identical(other.nextDeduction, nextDeduction) || other.nextDeduction == nextDeduction));
+  final _this = this as EmployeeDashboard;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmployeeDashboard&&(identical(other.credit, _this.credit) || other.credit == _this.credit)&&(identical(other.nextDeduction, _this.nextDeduction) || other.nextDeduction == _this.nextDeduction));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,credit,nextDeduction);
+int get hashCode {
+  final _this = this as EmployeeDashboard;
+  return Object.hash(runtimeType,_this.credit,_this.nextDeduction);
+}
 
 @override
 String toString() {
-  return 'EmployeeDashboard(credit: $credit, nextDeduction: $nextDeduction)';
+  final _this = this as EmployeeDashboard;
+  return 'EmployeeDashboard(credit: ${_this.credit}, nextDeduction: ${_this.nextDeduction})';
 }
 
 
@@ -604,7 +624,7 @@ class _$EmployeeDashboardCopyWithImpl<$Res>
 /// Create a copy of EmployeeDashboard
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? credit = null,Object? nextDeduction = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmployeeDashboard(
 credit: null == credit ? _self.credit : credit // ignore: cast_nullable_to_non_nullable
 as CreditSummary,nextDeduction: freezed == nextDeduction ? _self.nextDeduction : nextDeduction // ignore: cast_nullable_to_non_nullable
 as NextDeduction?,
@@ -788,16 +808,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeDashboard&&(identical(other.credit, credit) || other.credit == credit)&&(identical(other.nextDeduction, nextDeduction) || other.nextDeduction == nextDeduction));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmployeeDashboard&&(identical(other.credit, credit) || other.credit == credit)&&(identical(other.nextDeduction, nextDeduction) || other.nextDeduction == nextDeduction));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,credit,nextDeduction);
+int get hashCode {
+    return Object.hash(runtimeType,credit,nextDeduction);
+}
 
 @override
 String toString() {
-  return 'EmployeeDashboard(credit: $credit, nextDeduction: $nextDeduction)';
+    return 'EmployeeDashboard(credit: $credit, nextDeduction: $nextDeduction)';
 }
 
 

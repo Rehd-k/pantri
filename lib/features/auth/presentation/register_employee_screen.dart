@@ -15,6 +15,8 @@ import '../providers/auth_state.dart';
 import 'widgets/auth_password_field.dart';
 import 'widgets/auth_scaffold.dart';
 import 'widgets/auth_validators.dart';
+import 'widgets/legal_links.dart';
+import 'widgets/social_sign_in_buttons.dart';
 
 @RoutePage()
 class RegisterEmployeeScreen extends ConsumerStatefulWidget {
@@ -138,30 +140,15 @@ class _RegisterEmployeeScreenState
               const SizedBox(height: AppSpacing.lg),
             ],
             const AuthScreenHeader(
-              title: 'Join your company',
+              title: 'Create your account',
               subtitle:
-                  'Use the invite your employer sent. Your email must match the invite.',
+                  'Browse and plan your pantry right away. Add your employer '
+                  'invite code to unlock payroll checkout, now or later.',
             ),
-            const SizedBox(height: AppSpacing.xxl),
-            AppTextField(
-              controller: _inviteCode,
-              label: 'Invite code',
-              hint: 'From your employer',
-              enabled: !loading,
-              errorText: _inviteError,
-              textCapitalization: TextCapitalization.characters,
-              autocorrect: false,
-              enableSuggestions: false,
-              textInputAction: TextInputAction.next,
-              prefixIcon: const Icon(Icons.vpn_key_outlined),
-              inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'[A-Za-z0-9]')),
-                _UpperCaseTextFormatter(),
-              ],
-              onChanged: (_) {
-                if (_inviteError != null) setState(() => _inviteError = null);
-              },
-            ),
+            const SizedBox(height: AppSpacing.xl),
+            const SocialSignInButtons(showDivider: false),
+            const SizedBox(height: AppSpacing.lg),
+            const _SignUpWithEmailDivider(),
             const SizedBox(height: AppSpacing.lg),
             AppTextField(
               controller: _firstName,
@@ -229,10 +216,30 @@ class _RegisterEmployeeScreenState
               label: 'Phone (optional)',
               hint: 'Required if the invite was issued to a number',
               keyboardType: TextInputType.phone,
-              textInputAction: TextInputAction.done,
+              textInputAction: TextInputAction.next,
               autofillHints: const [AutofillHints.telephoneNumber],
               enabled: !loading,
               prefixIcon: const Icon(Icons.phone_outlined),
+            ),
+            const SizedBox(height: AppSpacing.lg),
+            AppTextField(
+              controller: _inviteCode,
+              label: 'Employer invite code (optional)',
+              hint: 'Unlocks checkout with payroll credit',
+              enabled: !loading,
+              errorText: _inviteError,
+              textCapitalization: TextCapitalization.characters,
+              autocorrect: false,
+              enableSuggestions: false,
+              textInputAction: TextInputAction.done,
+              prefixIcon: const Icon(Icons.vpn_key_outlined),
+              inputFormatters: [
+                FilteringTextInputFormatter.allow(RegExp(r'[A-Za-z0-9]')),
+                _UpperCaseTextFormatter(),
+              ],
+              onChanged: (_) {
+                if (_inviteError != null) setState(() => _inviteError = null);
+              },
               onSubmitted: (_) => _submit(),
             ),
             if (error != null) ...[
@@ -241,14 +248,41 @@ class _RegisterEmployeeScreenState
             ],
             const SizedBox(height: AppSpacing.xxl),
             AppButton(
-              label: 'Join company',
+              label: 'Create account',
               expanded: true,
               loading: loading,
               onPressed: loading ? null : _submit,
             ),
+            const SizedBox(height: AppSpacing.lg),
+            const LegalLinks(),
           ],
         ),
       ),
+    );
+  }
+}
+
+class _SignUpWithEmailDivider extends StatelessWidget {
+  const _SignUpWithEmailDivider();
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final color = theme.colorScheme.outlineVariant;
+    return Row(
+      children: [
+        Expanded(child: Divider(color: color)),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+          child: Text(
+            'or sign up with email',
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: theme.colorScheme.onSurface.withValues(alpha: 0.6),
+            ),
+          ),
+        ),
+        Expanded(child: Divider(color: color)),
+      ],
     );
   }
 }

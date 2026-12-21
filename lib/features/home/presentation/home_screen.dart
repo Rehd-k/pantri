@@ -4,12 +4,16 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/network/api_exception.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/widgets/app_empty_state.dart';
+import '../../auth/domain/auth_user.dart';
+import '../../auth/presentation/widgets/link_employer_sheet.dart';
 import '../../auth/providers/auth_notifier.dart';
 import '../../auth/providers/auth_state.dart';
 import '../../inventory/presentation/restock_sheet.dart';
 import '../../inventory/providers/inventory_providers.dart';
 import '../../marketplace/presentation/widgets/banner_carousel.dart';
 import '../../marketplace/providers/marketplace_providers.dart';
+import '../../notifications/presentation/notifications_screen.dart';
+import '../../notifications/providers/notifications_providers.dart';
 import '../../nutrition/presentation/progress_report_screen.dart';
 import '../../nutrition/providers/nutrition_providers.dart';
 import '../../packages/presentation/packages_screen.dart';
@@ -104,10 +108,12 @@ class HomeScreen extends ConsumerWidget {
                   HomeHeader(
                     user: user,
                     onProfileTap: () => _openProfileTab(ref),
+                    unreadCount: ref.watch(unreadNotificationCountProvider),
                     onNotificationsTap: () {
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(
-                          content: Text('Notifications coming soon'),
+                      ref.read(notificationsProvider.notifier).refresh();
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const NotificationsScreen(),
                         ),
                       );
                     },
@@ -153,7 +159,10 @@ class HomeScreen extends ConsumerWidget {
                   //     ),
                   //   ),
                   // ),
-                  if (user?.verificationStatus != null &&
+                  if (user != null && user.needsEmployerLink) ...[
+                    const SizedBox(height: AppSpacing.md),
+                    const LinkEmployerBanner(),
+                  ] else if (user?.verificationStatus != null &&
                       user!.verificationStatus != 'APPROVED') ...[
                     const SizedBox(height: AppSpacing.md),
                     Container(

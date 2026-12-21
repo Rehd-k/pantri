@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'rating_distribution.dart';
@@ -9,6 +9,7 @@ part of 'rating_distribution.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RatingDistributionCopyWith<RatingDistribution> get copyWith => _$RatingDistribu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RatingDistribution&&(identical(other.star1, star1) || other.star1 == star1)&&(identical(other.star2, star2) || other.star2 == star2)&&(identical(other.star3, star3) || other.star3 == star3)&&(identical(other.star4, star4) || other.star4 == star4)&&(identical(other.star5, star5) || other.star5 == star5));
+  final _this = this as RatingDistribution;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RatingDistribution&&(identical(other.star1, _this.star1) || other.star1 == _this.star1)&&(identical(other.star2, _this.star2) || other.star2 == _this.star2)&&(identical(other.star3, _this.star3) || other.star3 == _this.star3)&&(identical(other.star4, _this.star4) || other.star4 == _this.star4)&&(identical(other.star5, _this.star5) || other.star5 == _this.star5));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,star1,star2,star3,star4,star5);
+int get hashCode {
+  final _this = this as RatingDistribution;
+  return Object.hash(runtimeType,_this.star1,_this.star2,_this.star3,_this.star4,_this.star5);
+}
 
 @override
 String toString() {
-  return 'RatingDistribution(star1: $star1, star2: $star2, star3: $star3, star4: $star4, star5: $star5)';
+  final _this = this as RatingDistribution;
+  return 'RatingDistribution(star1: ${_this.star1}, star2: ${_this.star2}, star3: ${_this.star3}, star4: ${_this.star4}, star5: ${_this.star5})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RatingDistributionCopyWithImpl<$Res>
 /// Create a copy of RatingDistribution
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? star1 = null,Object? star2 = null,Object? star3 = null,Object? star4 = null,Object? star5 = null,}) {
-  return _then(_self.copyWith(
+  return _then(RatingDistribution(
 star1: null == star1 ? _self.star1 : star1 // ignore: cast_nullable_to_non_nullable
 as int,star2: null == star2 ? _self.star2 : star2 // ignore: cast_nullable_to_non_nullable
 as int,star3: null == star3 ? _self.star3 : star3 // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RatingDistribution&&(identical(other.star1, star1) || other.star1 == star1)&&(identical(other.star2, star2) || other.star2 == star2)&&(identical(other.star3, star3) || other.star3 == star3)&&(identical(other.star4, star4) || other.star4 == star4)&&(identical(other.star5, star5) || other.star5 == star5));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RatingDistribution&&(identical(other.star1, star1) || other.star1 == star1)&&(identical(other.star2, star2) || other.star2 == star2)&&(identical(other.star3, star3) || other.star3 == star3)&&(identical(other.star4, star4) || other.star4 == star4)&&(identical(other.star5, star5) || other.star5 == star5));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,star1,star2,star3,star4,star5);
+int get hashCode {
+    return Object.hash(runtimeType,star1,star2,star3,star4,star5);
+}
 
 @override
 String toString() {
-  return 'RatingDistribution(star1: $star1, star2: $star2, star3: $star3, star4: $star4, star5: $star5)';
+    return 'RatingDistribution(star1: $star1, star2: $star2, star3: $star3, star4: $star4, star5: $star5)';
 }
 
 
